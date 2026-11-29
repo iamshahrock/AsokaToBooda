@@ -27,6 +27,7 @@
 .version-panel h1{font-family:var(--display);font-size:34px;line-height:1.15;text-transform:none;margin:0 0 12px;color:#f5f1ed}
 .version-panel .fan-sub{font-family:"Cormorant Garamond",serif;font-size:38px;font-weight:600;font-style:normal;text-transform:none;color:#d99a00;margin:0 0 14px}
 .audio-embed{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:8px;margin:0 0 18px;background:#000}
+.audio-player{display:block;width:100%;height:54px;margin:0 0 18px;accent-color:var(--red)}
 .audio-placeholder{width:100%;height:auto;aspect-ratio:16/9;margin:0 0 18px;visibility:hidden}
 .poster-link{display:block;margin:0 0 18px}
 .poster{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#000}
@@ -55,6 +56,10 @@
       <section class="version-panel">
         <h1>KING’S Version - SHAH RUKH KHAN</h1>
         <iframe class="audio-embed" src="https://www.youtube-nocookie.com/embed/2pIRdpQhvpU?rel=0" title="Shah Rukh Khan — Daddy Cool version" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <audio class="audio-player" controls preload="metadata">
+          <source src="Daddy_Cool_King.mp3" type="audio/mpeg">
+          Your browser does not support the audio player.
+        </audio>
         <p class="vtitle"><span class="vt-d">DADDY</span> <span class="vt-w">COOL</span></p>
         <p class="vtag">Daddy Cool is a state of mind.</p>
         <ul class="credits">
