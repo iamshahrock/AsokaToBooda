@@ -1,0 +1,126 @@
+{
+ "date": "2026-11-29",
+ "record_id": "KING-2026-11-29",
+ "role": "DAILY UPDATE",
+ "metrics": [
+  {
+   "series_id": "king_title_reveal_views",
+   "value": 53568486,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-11-29 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_date_announcement_views",
+   "value": 33270646,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-11-29 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "doomsday_official_trailer_views",
+   "value": 92479879,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-11-29 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_tu_mil_jaaye_views",
+   "value": 109185173,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-11-29 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_daddy_cool_views",
+   "value": 33217625,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-11-29 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srk_instagram_posts",
+   "value": 7800000,
+   "unit": "Instagram #srk posts",
+   "source": "Instagram search box, read 07:08 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srkking_instagram_posts",
+   "value": 135000,
+   "unit": "Instagram #srkking posts",
+   "source": "Instagram search box, read 07:08 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_logged",
+   "value": 86,
+   "unit": "fan-made AI works about KING",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (86 works)",
+   "method": "public posts found and linked by the daily scan",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_views",
+   "value": 5661046,
+   "unit": "views",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (YouTube views re-read 24 Nov)",
+   "method": "sum of public view counts on the logged works that show views",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "iamsrk_instagram_followers",
+   "value": 48497267,
+   "unit": "followers",
+   "source": "https://www.instagram.com/iamsrk/ count from the profile's follower tooltip (48,497,267 as shown), read 2026-11-29 07:05 IST in the owner's signed-in browser",
+   "method": "count shown in the profile follower tooltip",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_public_observable_posts",
+   "value": null,
+   "unit": "posts",
+   "source": "No verified 29 Nov total located",
+   "method": "not reported",
+   "confidence": "unavailable",
+   "status": "missing"
+  }
+ ],
+ "topics": [
+  "Daddy Cool (KING Version) reached 33,217,625 YouTube views and 225,946 likes by 07:03 IST on 29 Nov, about 35 hours after T-Series posted it (7,494,167 at 07:03 IST on 28 Nov: +25,723,458 in 24 hours)",
+  "At Meta's House of Instagram on 27 Nov Shah Rukh Khan said he chose KING to play his age ('I started feeling I should play my age, which is 61 now'), that the film has 'lots of drama, lots and lots of action' and many stars, and that in a commercial film 'logic can go haywire' (as reported by the Indian Express, 28 Nov 19:10 IST); widely reported on 28 Nov",
+  "@iamsrk's Daddy Cool post on X: 1,715,764 views, 20,111 likes at 07:09 IST; the Instagram reel 946.8K likes, 24.1K comments at 07:13 IST; @RedChilliesEnt posted three more Daddy Cool / launch posts on X on 28 Nov (03:21, 11:30 and 22:49 IST)",
+  "Box Office Worldwide on X (28 Nov 17:55 IST): trailer release-date rumours are false; the date is locked and the launch plan will be revealed closer to it",
+  "Press: 150 articles on 28 Nov found by 10 Google News searches (SRK's remarks at the launch on age, logic and AbRam's 'aura farming'; Daddy Cool; box-office opening predictions)",
+  "X sweep (Top, since 28 Nov): 150 posts dated 28 Nov IST, 687,796 views; official handles not counted",
+  "YouTube: 90 KING videos posted 28 Nov found by 12 searches (22 reactions, 7 reviews, 8 dance, 6 fan-made trailers labelled not official), 1,661,975 views at reading",
+  "KING's four official videos 229,241,930 at 07:03 IST (Title Reveal 53,568,486 + Date Announcement 33,270,646 + Tu Mil Jaaye 109,185,173 + Daddy Cool 33,217,625), +28,421,371 in 24 h",
+  "RAMAYANA to KING at 07:03 IST: KING's 4 official videos 229,241,930 vs Ramayana's 7 at 154,447,764 (KING +74,794,166; three-video gap +41,576,541)",
+  "Tu Mil Jaaye 109,185,173 (+2,530,867 in 24 h); Doomsday trailer 92,479,879 (+229,721); Doomsday final trailer 72,643,590, Hindi final trailer 18,744,934; Maatrubhumi 8 videos 173,543,780",
+  "Ramayana day 24 (Sat 28 Nov): Rs 14.65 crore India net (up 73.4%); 24 days Rs 1,015.20 crore net, Rs 1,212.55 crore India gross, Rs 1,814.55 crore worldwide (Sacnilk, updated 28 Nov 10:14 PM IST); Sacnilk reports it is the first Indian film past $30 million in North America",
+  "Instagram search: #srk 7.8M posts, #srkking 135K",
+  "@iamsrk Instagram 48,497,267 followers at 07:05 IST (14,179 more than on 28 Nov)"
+ ],
+ "notes": [
+  "YouTube read by Claude from the public watch pages at 07:03 IST; Instagram in the owner's session at 07:05-07:13 IST; X in the owner's Chrome at 07:08-07:11 IST.",
+  "Box office as reported by Sacnilk.",
+  "Posts are not people."
+ ]
+}
