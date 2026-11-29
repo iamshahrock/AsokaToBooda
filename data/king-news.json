@@ -1,35 +1,31 @@
 {
  "about": "Top of /king-intelligence/: the latest KING news (owner, 27 Oct 2026) and every official KING release by Shah Rukh Khan / Red Chillies Entertainment. Video views are read live from the daily ledger (series_id). Update 'latest' when a new official asset drops. Posters on Instagram have no public view count: shown as N/A, never estimated.",
  "latest": {
-  "date": "2026-11-28",
-  "kicker": "News · The second song",
-  "headline": "Daddy Cool, KING's second song, is out: Shah Rukh Khan and Kareena Kapoor Khan together again after 15 years",
-  "deck": "T-Series posted Daddy Cool (KING Version) on 27 Nov at 19:57 IST. It drew 7,494,167 views on YouTube by 07:04 IST on 28 Nov. Shah Rukh Khan unveiled it at Meta's House of Instagram in Mumbai, in conversation with Karan Johar.",
-  "quote": "Back with Bebo... song Old School... but still Cool!",
-  "quote_by": "Shah Rukh Khan, on X, 27 Nov 2026",
-  "image": "/assets/srk-daily/2026-11-28-daddy-cool.jpg",
-  "image_alt": "Shah Rukh Khan and Kareena Kapoor Khan in Daddy Cool",
-  "image_credit": "Frame from the official video (T-Series)",
+  "date": "2026-11-29",
+  "kicker": "News · In his words",
+  "headline": "Shah Rukh Khan on KING: 'I started feeling I should play my age, which is 61 now'",
+  "deck": "At the Daddy Cool launch at House of Instagram, he gave two reasons for making KING and promised 'lots of drama, lots and lots of action', as reported by the Indian Express. Daddy Cool reached 33,217,625 YouTube views by 07:03 IST on 29 Nov, about 35 hours after release.",
+  "quote": "It's a film which has lots of drama, lots and lots of action which I didn't show.",
+  "quote_by": "Shah Rukh Khan at House of Instagram, as reported by the Indian Express",
+  "image": "https://i.ytimg.com/vi/x7o84YHcaCk/maxresdefault.jpg",
+  "image_alt": "Shah Rukh Khan speaking on stage at House of Instagram",
+  "image_credit": "Filmfare's video of the event (YouTube)",
   "sources": [
    {
-    "name": "SRK DAILY · Issue 24",
-    "url": "/srk-daily/?p=2026-11-28-daddy-cool"
+    "name": "SRK DAILY · Issue 25",
+    "url": "/srk-daily/?p=2026-11-29-srk-on-king"
+   },
+   {
+    "name": "The Indian Express",
+    "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-on-expectations-from-king-logic-upar-niche-hoga-10982529/"
    },
    {
     "name": "Daddy Cool (KING Version) on YouTube",
     "url": "https://www.youtube.com/watch?v=2pIRdpQhvpU"
    },
    {
-    "name": "Shah Rukh Khan on X",
-    "url": "https://x.com/iamsrk/status/2126322313167798724"
-   },
-   {
-    "name": "The Indian Express",
-    "url": "https://indianexpress.com/article/entertainment/bollywood/what-shah-rukh-khan-said-at-king-song-daddy-cool-launch-10981543/"
-   },
-   {
-    "name": "KING Buzz · 28 Nov",
-    "url": "/king-intelligence/daily.html?date=2026-11-28"
+    "name": "KING Buzz · 29 Nov",
+    "url": "/king-intelligence/daily.html?date=2026-11-29"
    }
   ]
  },

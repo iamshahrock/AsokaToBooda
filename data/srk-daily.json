@@ -2,6 +2,348 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-11-29-srk-on-king",
+   "n": 1,
+   "date": "2026-11-29",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 25 · In his words",
+   "title": "Shah Rukh Khan on KING: 'I started feeling I should play my age, which is 61 now'",
+   "deck": "At the Daddy Cool launch he gave two reasons for making KING, promised 'lots of drama, lots and lots of action', and said that in a commercial film logic can go haywire.",
+   "img": "https://i.ytimg.com/vi/x7o84YHcaCk/maxresdefault.jpg",
+   "img_url": "https://www.youtube.com/watch?v=x7o84YHcaCk",
+   "img_alt": "Shah Rukh Khan speaking on stage at House of Instagram in Mumbai",
+   "img_credit": "Shah Rukh Khan at House of Instagram, from Filmfare's video. Tap the picture to watch it.",
+   "blocks": [
+    {
+     "p": "Shah Rukh Khan has explained why he chose KING. Speaking to Karan Johar and a hall of content creators at Meta's House of Instagram in Mumbai on Friday, where Daddy Cool was launched, he gave two reasons, the Indian Express reports. The first went back to his start in films: he did not think he was good-looking, and when he was offered a hero's part he took it 'very personally'. He has always wanted, he said, to play a hero like a hero."
+    },
+    {
+     "p": "The second reason was his age. He recalled a scene in an earlier film, which he did not name, in which he was confessing his love to a much younger heroine and felt like asking whether she had finished her maths homework for the next day. 'I started feeling I should play my age, which is 61 now. And be as cool as a 61-year-old can be,' he said, as reported by the Indian Express. With his daughter Suhana in the film, he said he wanted every girl watching to think: my father should be like this."
+    },
+    {
+     "quote": {
+      "q": "It's a film which has lots of drama, lots and lots of action which I didn't show.",
+      "by": "Shah Rukh Khan on KING, at House of Instagram, as reported by the Indian Express"
+     }
+    },
+    {
+     "h": "What to expect"
+    },
+    {
+     "p": "Asked what audiences should expect, he called KING a film people can watch with their families, with so many stars that 'if I start counting, we will be banned for over-consumption'. He did not name them. It is a commercial film, he said, so 'logic upar niche bhi ho toh chalega', logic can go up and down, but it has 'some very good points'. For those who ask why he does not make a 'thinking film', his answer was: 'That's okay. I'll do that also.' Bollywood Hungama and the Hindustan Times both led on that line."
+    },
+    {
+     "p": "He also told the audience that his younger son AbRam had watched Tu Mil Jaaye and told him he was 'aura farming', and that AbRam teaches him Gen-Z words, Bollywood Hungama and the Hindustan Times report. KING also stars Suhana Khan, Deepika Padukone, Abhishek Bachchan, Arshad Warsi, Rani Mukerji and Anil Kapoor, as listed by the Indian Express."
+    },
+    {
+     "p": "Casting for the film ended only this week. At a masterclass at IFFI in Goa, casting director Mukesh Chhabra said he finished casting KING on 25 November, because the directors keep writing scenes and adding characters, Bollywood Hungama reports."
+    },
+    {
+     "stats": [
+      [
+       "Press stories on 28 Nov",
+       "143",
+       "found by our Google News searches"
+      ],
+      [
+       "About his age in KING",
+       "40",
+       "of those stories"
+      ],
+      [
+       "About what to expect",
+       "19",
+       "logic, drama, action, stars"
+      ],
+      [
+       "Casting finished",
+       "25 Nov",
+       "Mukesh Chhabra at IFFI, as reported by Bollywood Hungama"
+      ],
+      [
+       "Days to KING",
+       "25",
+       "opens 24 December 2026"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "The Indian Express · his two reasons for KING",
+       "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-on-expectations-from-king-logic-upar-niche-hoga-10982529/"
+      ],
+      [
+       "Hindustan Times · 'logic will go out the window'",
+       "https://www.hindustantimes.com/entertainment/bollywood/logic-will-go-out-the-window-in-king-says-shah-rukh-khan-promising-to-make-a-thinking-film-for-the-woke-people-101795852073181.html"
+      ],
+      [
+       "Bollywood Hungama · AbRam and 'aura farming'",
+       "https://www.bollywoodhungama.com/news/features/youre-aura-farming-shah-rukh-khan-reveals-son-abrams-reaction-to-tu-mil-jaaye/"
+      ],
+      [
+       "Bollywood Hungama · Mukesh Chhabra at IFFI",
+       "https://www.bollywoodhungama.com/news/features/iffi-2026-mukesh-chhabra-makes-big-revelation-about-king-reveals-casting-continued-until-november-25-just-29-days-before-its-release-also-says-shah-rukh-khan-ya-manoj-bajpayee-ke-saamne/"
+      ],
+      [
+       "Filmfare · his video from the event",
+       "https://www.youtube.com/watch?v=x7o84YHcaCk"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#ShahRukhKhan",
+    "#HouseOfInstagram",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-11-29-daddy-cool-33m",
+   "n": 2,
+   "date": "2026-11-29",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 25 · The second song",
+   "title": "Daddy Cool reaches 33.2 million YouTube views in its first 35 hours",
+   "deck": "KING's second song added 25.7 million views in a day. Shah Rukh Khan's Instagram reel for it passed 946,000 likes, and Red Chillies posted three more clips on Saturday.",
+   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+   "img_alt": "Kareena Kapoor Khan in a red outfit in Daddy Cool",
+   "img_credit": "A frame from Daddy Cool (KING Version), T-Series.",
+   "blocks": [
+    {
+     "p": "Daddy Cool (KING Version) had 33,217,625 views on YouTube at 07:03 IST on Sunday, about 35 hours after T-Series posted it on Friday evening. A day earlier, at 07:04 IST on Saturday, it stood at 7,494,167, so the song gained 25,723,458 views in 24 hours. It had 225,946 likes."
+    },
+    {
+     "stats": [
+      [
+       "YouTube views",
+       "33,217,625",
+       "read 29 Nov 07:03 IST"
+      ],
+      [
+       "Gained in 24 hours",
+       "25,723,458",
+       "7,494,167 on 28 Nov"
+      ],
+      [
+       "YouTube likes",
+       "225,946",
+       "same reading"
+      ],
+      [
+       "SRK's reel on Instagram",
+       "946.8K likes",
+       "24.1K comments; read 07:13 IST"
+      ],
+      [
+       "SRK's post on X",
+       "1,715,764 views",
+       "20,111 likes; read 07:09 IST"
+      ],
+      [
+       "Fan videos on YouTube, 28 Nov",
+       "90",
+       "found by our searches; 1,661,975 views"
+      ]
+     ]
+    },
+    {
+     "p": "Shah Rukh Khan's own posts kept climbing: his Instagram reel for the song had 946.8K likes and 24.1K comments on Sunday morning, up from 751.6K likes a day earlier, and his post on X 1,715,764 views. Red Chillies Entertainment posted three more Daddy Cool clips on X on Saturday, one of him recreating a creator's reel at the launch, one on the pair's chemistry and one calling the song 'a COOL takeover'."
+    },
+    {
+     "h": "What the fans said"
+    },
+    {
+     "p": "Our X search of Saturday's posts on KING and Daddy Cool read 150 posts with 687,796 views between them, not counting the official accounts. The most-viewed were clips of Shah Rukh Khan at the launch talking about Suhana and about what to expect from KING. Most posts praised the pair and the reels the song has set off on Instagram; a smaller group questioned the song or Siddharth Anand's direction. Trade handle Box Office Worldwide said that day that rumours about the trailer's release date were false and that the date has been locked."
+    },
+    {
+     "p": "On YouTube, our searches found 90 new videos about KING posted on Saturday: 22 reactions, 7 reviews, 8 dance videos and 4 covers among them, with 1,661,975 views between them at the time of reading."
+    },
+    {
+     "links": [
+      [
+       "Watch Daddy Cool (KING Version)",
+       "https://www.youtube.com/watch?v=2pIRdpQhvpU"
+      ],
+      [
+       "Daddy Cool is out (28 Nov)",
+       "?p=2026-11-28-daddy-cool"
+      ],
+      [
+       "KING Buzz · 29 Nov",
+       "/king-intelligence/daily.html?date=2026-11-29"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#DaddyCool",
+    "#ShahRukhKhan",
+    "#KareenaKapoorKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-11-29-king-buzz",
+   "n": 3,
+   "date": "2026-11-29",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 25 · KING Buzz",
+   "title": "KING's four official videos reach 229.2 million views, 74.8 million ahead of Ramayana's seven",
+   "deck": "Daddy Cool lifted KING's official YouTube total by 28.4 million in a day. Tu Mil Jaaye added 2.5 million and now leads the Doomsday trailer by 16.7 million.",
+   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres3.jpg",
+   "img_url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+   "img_alt": "Kareena Kapoor Khan in a black hat in Daddy Cool",
+   "img_credit": "A frame from Daddy Cool (KING Version), T-Series.",
+   "blocks": [
+    {
+     "p": "KING's official videos on YouTube stood at 229,241,930 views at 07:03 IST on Sunday, up 28,421,371 in 24 hours: Title Reveal 53,568,486, Date Announcement 33,270,646, Tu Mil Jaaye 109,185,173 and Daddy Cool 33,217,625. Ramayana's seven official videos stood at 154,447,764, so KING leads by 74,794,166, up from 46,677,027 a day earlier. Counting only the three KING videos compared until Friday, the lead is 41,576,541."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "229,241,930",
+       "read 29 Nov 07:03 IST"
+      ],
+      [
+       "MAATRUBHUMI · 8 videos",
+       "173,543,780",
+       "opens 4 Dec"
+      ],
+      [
+       "RAMAYANA · 7 videos",
+       "154,447,764",
+       "in cinemas since 5 Nov"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "92,479,879",
+       "final trailer 72,643,590"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "109,185,173",
+       "+2,530,867 in 24 hours"
+      ],
+      [
+       "@iamsrk on Instagram",
+       "48,497,267",
+       "followers, read 07:05 IST"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye added 2,530,867 views in 24 hours, up from 2,005,227 the day before, and leads the Doomsday official trailer by 16,705,294. The Doomsday trailer is 5,640,747 views ahead of KING's two teasers. Marvel's final trailer for Doomsday reached 72,643,590 views, and its Hindi version 18,744,934."
+    },
+    {
+     "p": "Shah Rukh Khan's Instagram account gained 14,179 followers in a day, to 48,497,267. The #srk hashtag showed 7.8 million posts and #srkking 135,000."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · competition",
+       "/king-intelligence/#competition"
+      ],
+      [
+       "KING Buzz · 29 Nov",
+       "/king-intelligence/daily.html?date=2026-11-29"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBuzz",
+    "#Ramayana",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-11-29-ramayana-day-24",
+   "n": 4,
+   "date": "2026-11-29",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 25 · Box office",
+   "title": "Ramayana rises 73% on its fourth Saturday, and passes $30 million in North America",
+   "deck": "Nitesh Tiwari's film made ₹14.65 crore on Saturday, taking its India net to ₹1,015.20 crore and its worldwide gross to ₹1,814.55 crore, as reported by Sacnilk.",
+   "img": "https://i.ytimg.com/vi/1zip1rNaNYs/maxres2.jpg",
+   "img_url": "https://www.youtube.com/watch?v=1zip1rNaNYs",
+   "img_alt": "Ranbir Kapoor and Sai Pallavi in the Ramayana trailer",
+   "img_credit": "A frame from Ramayana's official trailer, Sony Pictures.",
+   "blocks": [
+    {
+     "p": "Ramayana made ₹14.65 crore net in India on Saturday, its 24th day, up 73.4% from Friday's ₹8.45 crore, Sacnilk reports. Its India total is now ₹1,015.20 crore net and ₹1,212.55 crore gross, and its worldwide gross ₹1,814.55 crore. The Hindi version brought in ₹9.50 crore of Saturday's total."
+    },
+    {
+     "stats": [
+      [
+       "Day 24 · Sat 28 Nov",
+       "₹14.65 crore",
+       "India net, all languages, up 73.4%"
+      ],
+      [
+       "Hindi, day 24",
+       "₹9.50 crore",
+       "5,252 shows"
+      ],
+      [
+       "India net · 24 days",
+       "₹1,015.20 crore",
+       "Hindi ₹767.15 crore, 75.6%"
+      ],
+      [
+       "India gross · 24 days",
+       "₹1,212.55 crore",
+       ""
+      ],
+      [
+       "Worldwide gross",
+       "₹1,814.55 crore",
+       "Sacnilk, updated 28 Nov 10:14 PM IST"
+      ],
+      [
+       "Footfalls so far",
+       "4,24,22,130",
+       "as reported by Sacnilk"
+      ]
+     ]
+    },
+    {
+     "p": "Sacnilk also reports that Ramayana has become the first Indian film to pass $30 million at the box office in the United States and Canada, a market where 3 Idiots first crossed $5 million in 2009. KING opens on 24 December, in 25 days."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 24",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_24"
+      ],
+      [
+       "RAMAYANA to KING",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#BoxOffice",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-11-28-daddy-cool",
    "n": 1,
    "date": "2026-11-28",
@@ -9470,39 +9812,39 @@
   }
  ],
  "poll": {
-  "id": "daddy-cool-2026-11-28",
-  "q": "Daddy Cool (KING Version) is out. Your verdict?",
+  "id": "age-2026-11-29",
+  "q": "Shah Rukh Khan says he wants to play his age in KING. Your take?",
   "o": [
-   "Banger, on repeat",
-   "SRK and Kareena steal it",
-   "I prefer Tu Mil Jaaye",
-   "Waiting for the title track"
+   "Yes: a cool 61-year-old hero",
+   "I miss the romantic hero",
+   "Just give me the action",
+   "Logic optional, fun guaranteed"
   ]
  },
  "beat": [
   {
-   "t": "Daddy Cool: 7.49M views",
-   "d": "KING's second song, in its first 11 hours.",
-   "img": "/assets/srk-daily/2026-11-28-daddy-cool.jpg",
-   "url": "?p=2026-11-28-daddy-cool"
+   "t": "'I should play my age'",
+   "d": "SRK's two reasons for making KING.",
+   "img": "https://i.ytimg.com/vi/x7o84YHcaCk/maxresdefault.jpg",
+   "url": "?p=2026-11-29-srk-on-king"
   },
   {
-   "t": "'A kingdom of love'",
-   "d": "SRK at House of Instagram, Mumbai.",
-   "img": "https://i.ytimg.com/vi/wEDlSyF4cUo/maxresdefault.jpg",
-   "url": "?p=2026-11-28-house-of-instagram"
+   "t": "Daddy Cool: 33.2M views",
+   "d": "In its first 35 hours on YouTube.",
+   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres1.jpg",
+   "url": "?p=2026-11-29-daddy-cool-33m"
   },
   {
-   "t": "KING: 200.8M views",
-   "d": "Four official videos, 46.7M ahead of Ramayana's seven.",
-   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres2.jpg",
-   "url": "?p=2026-11-28-king-buzz"
+   "t": "KING: 229.2M views",
+   "d": "Four official videos, 74.8M ahead of Ramayana's seven.",
+   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres3.jpg",
+   "url": "?p=2026-11-29-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,000.55 cr",
-   "d": "Past ₹1,000 crore net in India on day 23.",
-   "img": "https://i.ytimg.com/vi/Ju092MU7aW8/maxresdefault.jpg",
-   "url": "?p=2026-11-28-ramayana-1000-crore"
+   "t": "Ramayana: ₹1,015.20 cr",
+   "d": "Up 73% on day 24; past $30M in North America.",
+   "img": "https://i.ytimg.com/vi/1zip1rNaNYs/maxres2.jpg",
+   "url": "?p=2026-11-29-ramayana-day-24"
   }
  ],
  "fanverse": {

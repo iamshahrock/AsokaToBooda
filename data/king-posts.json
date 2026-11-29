@@ -1553,6 +1553,15 @@
       "likes": 10379,
       "views": 741585
      }
+    },
+    {
+     "at": "2026-11-29T07:09:00+05:30",
+     "metrics": {
+      "replies": 685,
+      "reposts": 1996,
+      "likes": 10437,
+      "views": 747396
+     }
     }
    ]
   },
@@ -1573,6 +1582,15 @@
       "likes": 16548,
       "views": 1146180
      }
+    },
+    {
+     "at": "2026-11-29T07:09:00+05:30",
+     "metrics": {
+      "replies": 1252,
+      "reposts": 5449,
+      "likes": 20111,
+      "views": 1715764
+     }
     }
    ]
   },
@@ -1590,6 +1608,13 @@
      "metrics": {
       "likes": 751600,
       "comments": 20100
+     }
+    },
+    {
+     "at": "2026-11-29T07:13:00+05:30",
+     "metrics": {
+      "likes": 946800,
+      "comments": 24100
      }
     }
    ]
@@ -1610,6 +1635,75 @@
       "reposts": 881,
       "likes": 2710,
       "views": 34232
+     }
+    },
+    {
+     "at": "2026-11-29T07:10:00+05:30",
+     "metrics": {
+      "replies": 57,
+      "reposts": 954,
+      "likes": 3115,
+      "views": 45770
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-house-of-instagram-2026-11-28",
+   "release": "daddy-cool-2026-11-27",
+   "title": "Recreating this with the KING himself? That's a moment for the books!",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2126433861706096802",
+   "posted_at": "2026-11-28T03:21:54+05:30",
+   "readings": [
+    {
+     "at": "2026-11-29T07:10:00+05:30",
+     "metrics": {
+      "replies": 8,
+      "reposts": 193,
+      "likes": 724,
+      "views": 8879
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-daddy-cool-chemistry-2026-11-28",
+   "release": "daddy-cool-2026-11-27",
+   "title": "The chemistry is chemistry-ing in every frame! Daddy Cool (King version) out now!",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2126556876456579310",
+   "posted_at": "2026-11-28T11:30:43+05:30",
+   "readings": [
+    {
+     "at": "2026-11-29T07:10:00+05:30",
+     "metrics": {
+      "replies": 21,
+      "reposts": 307,
+      "likes": 1271,
+      "views": 19609
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-daddy-cool-takeover-2026-11-28",
+   "release": "daddy-cool-2026-11-27",
+   "title": "Now that's what we call a COOL takeover! Daddy Cool (King version) song out now!",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2126727642204574077",
+   "posted_at": "2026-11-28T22:49:17+05:30",
+   "readings": [
+    {
+     "at": "2026-11-29T07:10:00+05:30",
+     "metrics": {
+      "replies": 24,
+      "reposts": 462,
+      "likes": 1903,
+      "views": 18642
      }
     }
    ]
