@@ -8,8 +8,17 @@ static page per post, srk-daily/s/<id>/index.html, with that issue's title, deck
 forwards readers to the story. Share https://agarmainkinghota.com/srk-daily/s/<id>/
 
   python3 tools/srk-daily-share.py      # (re)writes a page for every post in data/srk-daily.json
+
+WhatsApp shows no preview for a WebP og:image (owner, 30 Nov 2026: 'there is no preview card coming for
+whatsapp'). So a post whose picture is a local .webp (or any non-JPEG/PNG) gets a 1200x630 JPEG card,
+assets/srk-daily/share/<id>.jpg: the whole picture on a blurred copy of itself, nothing cropped. Needs Pillow
+(pip install pillow); without it the page falls back to the general SRK Daily card, never to a WebP.
 """
 import json, html, os
+try:
+    from PIL import Image, ImageFilter
+except ImportError:
+    Image = None
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://agarmainkinghota.com'
@@ -20,12 +29,39 @@ def e(s):
     return html.escape(str(s or ''), quote=True)
 
 
+def card(p):
+    """JPEG 1200x630 share picture for a post, made once from its local picture; returns (url, w, h)."""
+    img = p.get('img') or ''
+    if not img or img.startswith('http') or img.lower().endswith(('.jpg', '.jpeg', '.png')):
+        return None
+    out = os.path.join(ROOT, 'assets', 'srk-daily', 'share', p['id'] + '.jpg')
+    if not os.path.exists(out):
+        src = os.path.join(ROOT, img.lstrip('/').split('?')[0])
+        if Image is None or not os.path.exists(src):
+            return (CARD, 1200, 630)
+        im = Image.open(src).convert('RGB')
+        W, H = 1200, 630
+        bg = im.copy(); r = max(W / bg.width, H / bg.height)
+        bg = bg.resize((round(bg.width * r), round(bg.height * r)))
+        bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
+        bg = bg.filter(ImageFilter.GaussianBlur(28)).point(lambda v: int(v * 0.45))
+        fg = im.copy(); fg.thumbnail((W, H))
+        bg.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2))
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        bg.save(out, 'JPEG', quality=82, optimize=True, progressive=True)
+    return (f'{SITE}/assets/srk-daily/share/{p["id"]}.jpg', 1200, 630)
+
+
 def page(p):
     story = f'{SITE}/srk-daily/?p={p["id"]}'
     share = f'{SITE}/srk-daily/s/{p["id"]}/'
     img = p.get('img') or CARD
     if not img.startswith('http'):
         img = SITE + img
+    c = card(p)
+    if c:
+        img = c[0]
+    dims = f'\n<meta property="og:image:type" content="image/jpeg">\n<meta property="og:image:width" content="{c[1]}">\n<meta property="og:image:height" content="{c[2]}">' if c else ''
     title = f'SRK DAILY · {p["title"]}'
     desc = p.get('deck') or 'The news about the King, every day. Real numbers, read by hand.'
     return f'''<!doctype html>
@@ -42,6 +78,7 @@ def page(p):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(share)}">
 <meta property="og:image" content="{e(img)}">
+<meta property="og:image:secure_url" content="{e(img)}">{dims}
 <meta property="og:image:alt" content="{e(p.get('img_alt') or title)}">
 <meta property="article:published_time" content="{e(p['date'])}">
 <meta name="twitter:card" content="summary_large_image">
