@@ -308,6 +308,8 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
   function short(t,n){t=String(t||'');return t.length>n?t.slice(0,t.lastIndexOf(' ',n))+'…':t;}
   function beat(D){return '<section class="bx"><h2>The Beat</h2>'+D.beat.map(function(b){return '<a class="bt" href="'+esc(b.url)+'"><img src="'+esc(b.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer"><div><h3>'+esc(b.t)+'</h3><p>'+esc(b.d)+'</p><span>More</span></div></a>';}).join('')+'</section>';}
 
+  // KINGNAMA feature (owner, 30 Nov 2026: Elaan-e-Hung had no link anywhere on the site)
+  function feat(){return '<section class="bx r"><h2>From KINGNAMA</h2><a class="bt" href="/kingnama/elaan-e-hung/"><img src="/kingnama/elaan-e-hung/img/Hung_poster.jpg" alt="" loading="lazy"><div><h3>Elaan-e-Hung · The Daddy Edition</h3><p>Five AIs blushed at SRK\'s Daddy Cool. 28.4 million views didn\'t.</p><span>Read the article</span></div></a><a class="bt" href="/kingnama/elaan-e-hung/numbers/"><img src="/kingnama/elaan-e-hung/img/DaddyCool_YouTube_cover.jpg" alt="" loading="lazy"><div><h3>Daddy Cool · the numbers</h3><p>Views, likes and plays, read every day at 22:00 IST.</p><span>Live numbers</span></div></a></section>';}
   function sideL(D){
     var p=D.poll;
     return '<section class="bx"><h2>Poll Station</h2><div class="in"><form class="pl" id="poll"><small>This week\'s question</small><p>'+esc(p.q)+'</p>'+
@@ -328,7 +330,7 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
     c+='<div id="hlBox"></div><div id="kuBox"></div>';
     // the index shows the latest 8; the rest open on request, so the right column never runs far past the others (owner, 17 Nov 2026)
     var ixA=function(x){return '<a href="?p='+esc(x.id)+'"><small>'+fmt(x.date)+'</small>'+esc(x.title)+'</a>';};
-    var r=cal(P)+beat(D)+'<section class="bx r"><h2>All the stories</h2><div class="in ix">'+P.slice(0,8).map(ixA).join('')+'<a class="np-btn f ixall" href="?archive=1">Past issues · all '+P.length+' stories, date-wise →</a></div></section>';
+    var r=cal(P)+feat()+beat(D)+'<section class="bx r"><h2>All the stories</h2><div class="in ix">'+P.slice(0,8).map(ixA).join('')+'<a class="np-btn f ixall" href="?archive=1">Past issues · all '+P.length+' stories, date-wise →</a></div></section>';
     return '<div class="np-grid"><div class="np-l">'+sideL(D)+'</div><div class="np-c">'+c+'</div><div class="np-r">'+r+'</div></div>';
   }
   // Calendar (owner, 18 Nov 2026: 'the calendar not being there on the SRK DAILY page'): every date with an issue opens that day's paper
