@@ -105,6 +105,12 @@ button.np-btn{cursor:pointer}
 .bt p{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
 .bt span{display:block;text-align:right;font:italic 12px 'Libre Baskerville',serif;color:var(--maroon);margin-top:2px}
 
+.ehf{display:block;padding:10px 12px;border-bottom:1px solid var(--rule);text-decoration:none}
+.ehf img{display:block;width:100%;height:auto;border:1px solid #b9ad99;margin:0 0 8px}
+.ehf h3{margin:0 0 4px;font:400 17px/1.25 'Libre Baskerville',serif;color:var(--maroon)}
+.ehf p{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+.ehf span{display:block;text-align:right;font:italic 12px 'Libre Baskerville',serif;color:var(--maroon);margin-top:2px}
+
 /* side boxes */
 .cd{text-align:center}
 .cd b{display:block;font:900 54px/1 'Playfair Display',Georgia,serif;color:var(--red)}
@@ -309,7 +315,7 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
   function beat(D){return '<section class="bx"><h2>The Beat</h2>'+D.beat.map(function(b){return '<a class="bt" href="'+esc(b.url)+'"><img src="'+esc(b.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer"><div><h3>'+esc(b.t)+'</h3><p>'+esc(b.d)+'</p><span>More</span></div></a>';}).join('')+'</section>';}
 
   // KINGNAMA feature (owner, 30 Nov 2026: Elaan-e-Hung had no link anywhere on the site)
-  function feat(){return '<section class="bx r"><h2>From KINGNAMA</h2><a class="bt" href="/kingnama/elaan-e-hung/"><img src="/kingnama/elaan-e-hung/img/Hung_poster.jpg" alt="" loading="lazy"><div><h3>Elaan-e-Hung · The Daddy Edition</h3><p>Five AIs blushed at SRK\'s Daddy Cool. 28.4 million views didn\'t.</p><span>Read the article</span></div></a><a class="bt" href="/kingnama/elaan-e-hung/numbers/"><img src="/kingnama/elaan-e-hung/img/DaddyCool_YouTube_cover.jpg" alt="" loading="lazy"><div><h3>Daddy Cool · the numbers</h3><p>Views, likes and plays, read every day at 22:00 IST.</p><span>Live numbers</span></div></a></section>';}
+  function feat(){return '<section class="bx r"><h2>From KINGNAMA</h2><a class="ehf" href="/kingnama/elaan-e-hung/"><img src="/kingnama/elaan-e-hung/img/Elaan_E_Hung.jpg" width="1920" height="1345" alt="Parody poster titled Elaan-e-Hung, The Daddy Edition: Ray Drecker and SRK side by side on a white fur rug among women\'s legs" loading="lazy"><h3>Elaan-e-Hung · The Daddy Edition</h3><p>Five AIs blushed at SRK\'s Daddy Cool. 28.4 million views didn\'t.</p><span>Read the article</span></a><a class="bt" href="/kingnama/elaan-e-hung/numbers/"><img src="/kingnama/elaan-e-hung/img/DaddyCool_YouTube_cover.jpg" alt="" loading="lazy"><div><h3>Daddy Cool · the numbers</h3><p>Views, likes and plays, read every day at 22:00 IST.</p><span>Live numbers</span></div></a></section>';}
   function sideL(D){
     var p=D.poll;
     return '<section class="bx"><h2>Poll Station</h2><div class="in"><form class="pl" id="poll"><small>This week\'s question</small><p>'+esc(p.q)+'</p>'+
