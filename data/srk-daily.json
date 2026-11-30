@@ -2,6 +2,308 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-11-30-daddy-cool-big-screen",
+   "n": 1,
+   "date": "2026-11-30",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 26 · The second song",
+   "title": "Daddy Cool's full song will be seen only in cinemas, says Siddharth Anand",
+   "deck": "KING's director told fans on X that the song on YouTube is not the whole of it. The KING Version reached 36.1 million views in its first 59 hours.",
+   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres2.jpg",
+   "img_url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+   "img_alt": "Shah Rukh Khan and Kareena Kapoor Khan in Daddy Cool",
+   "img_credit": "A frame from Daddy Cool (KING Version), T-Series. Tap the picture to watch it.",
+   "blocks": [
+    {
+     "p": "The Daddy Cool that fans have been watching on YouTube since Friday is not the whole song. KING's director Siddharth Anand wrote on X in the early hours of Sunday, at 2:04 IST, that the full song will be seen only on the big screen, in the film. His post had 156,214 views and 6,090 likes by Monday morning."
+    },
+    {
+     "quote": {
+      "q": "So happy with all the love Daddy Cool is getting! Watch the full song only on the BIG SCREEN in the film!",
+      "by": "Siddharth Anand, on X, 29 Nov 2026"
+     }
+    },
+    {
+     "p": "Moneycontrol, NDTV India, ABP News, Prabhat Khabar and Bollywood Bubble were among the outlets that carried the news on Sunday. Our Google News searches found 73 articles about KING published that day, in English and Hindi; most of them were about the song or about Shah Rukh Khan's remark at the launch that in KING 'logic can go haywire'."
+    },
+    {
+     "stats": [
+      [
+       "YouTube views",
+       "36,123,844",
+       "read 30 Nov 07:03 IST"
+      ],
+      [
+       "Gained in 24 hours",
+       "2,906,219",
+       "33,217,625 on 29 Nov"
+      ],
+      [
+       "YouTube likes",
+       "251,781",
+       "same reading"
+      ],
+      [
+       "SRK's post on X",
+       "1,765,669 views",
+       "20,663 likes; read 07:06 IST"
+      ],
+      [
+       "Siddharth Anand's post",
+       "156,214 views",
+       "6,090 likes"
+      ],
+      [
+       "Articles on 29 Nov",
+       "73",
+       "found by our searches"
+      ]
+     ]
+    },
+    {
+     "p": "Daddy Cool (KING Version) had 36,123,844 views at 07:03 IST on Monday, 2,906,219 more than a day earlier. After the 25.7 million views it drew on its first full day, the pace has settled to the level Tu Mil Jaaye, KING's first song, kept in its fourth week: that song added 2,632,574 views in the same 24 hours."
+    },
+    {
+     "h": "Behind the scenes"
+    },
+    {
+     "p": "Producer and stylist Rhea Kapoor posted pictures from the shoot on Sunday under the title 'The Making of a Moment', showing Kareena Kapoor Khan's looks for the song, from a red outfit to a cowboy hat and a silver gown, as reported by India Forums and News18. Katrina Kaif and Janhvi Kapoor were among those who praised the look, and Suhana Khan called it 'unbelievable', the Hindustan Times reports. Red Chillies Entertainment posted three more Daddy Cool clips on X during the day."
+    },
+    {
+     "p": "Not every review was warm. The Telugu film site Gulte asked on Sunday night whether KING's songs were 'making noise'. On X, one account claimed the creators at Friday's launch had been paid to attend; most of the most-viewed posts about the song were pictures from its set and fans' reels."
+    },
+    {
+     "links": [
+      [
+       "Siddharth Anand on X",
+       "https://x.com/justSidAnand/status/2126776661156954487"
+      ],
+      [
+       "Daddy Cool (KING Version) on YouTube",
+       "https://www.youtube.com/watch?v=2pIRdpQhvpU"
+      ],
+      [
+       "Daddy Cool / Daddy Drool",
+       "/daddy-drool/"
+      ],
+      [
+       "KING Buzz · 30 Nov",
+       "/king-intelligence/daily.html?date=2026-11-30"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#DaddyCool",
+    "#SiddharthAnand",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-11-30-ludo-king",
+   "n": 2,
+   "date": "2026-11-30",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 26 · Brands",
+   "title": "Ludo King posts a crown teaser tagged with Red Chillies Entertainment",
+   "deck": "'Ab har roll pe goonjega usi ka naam': the Indian game app put a red crown on its board with the words 'Coming Soon'. Fan clubs called it a KING collaboration.",
+   "img": "/assets/srk-daily/2026-11-30-ludo-king.jpg",
+   "img_url": "https://x.com/LudoKingGame/status/2126899770879049891",
+   "img_alt": "A red dripping crown above a Ludo board, with the words Ab har Roll pe Goonjega usi ka naam",
+   "img_credit": "Ludo King's picture on X, 29 Nov 2026. Tap the picture to see the post.",
+   "blocks": [
+    {
+     "p": "Ludo King, the board-game app, posted a seven-second video on X at 10:13 IST on Sunday with a single line, 'Ab har roll pe goonjega usi ka naam' (now his name will echo on every roll), and a crown emoji. The video shows the words 'Coming Soon' and a die marked with a crown; a picture in the same thread shows a red crown dripping onto a Ludo board. The post is tagged with Red Chillies Entertainment, Shah Rukh Khan's production company, which is making KING."
+    },
+    {
+     "p": "Ludo King describes itself on X as the first Indian game to cross one billion downloads. Its post had 24,345 views by Monday morning. SRK Universe, one of the largest Shah Rukh Khan fan clubs, shared it as 'KING × LUDO KING, Official Collaboration'. Neither Shah Rukh Khan nor Red Chillies had posted about it by 07:10 IST on Monday, and the app has not said what is coming."
+    },
+    {
+     "p": "KING's marketing has already reached beyond cinema: this month Golden Goose's D'YAVOL X film closed on a cinema marquee for KING, and Cinépolis India partnered Red Chillies on a food offering for the film."
+    },
+    {
+     "links": [
+      [
+       "Ludo King on X",
+       "https://x.com/LudoKingGame/status/2126899770879049891"
+      ],
+      [
+       "SRK Universe on X",
+       "https://x.com/SRKUniverse/status/2127042071366340758"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#LudoKing",
+    "#RedChillies",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-11-30-king-buzz",
+   "n": 3,
+   "date": "2026-11-30",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 26 · KING Buzz",
+   "title": "KING's four official videos reach 234.9 million views, 80.2 million ahead of Ramayana's seven",
+   "deck": "KING added 5.7 million views in a day. Tu Mil Jaaye passed 111.8 million and leads the Doomsday trailer by 19.1 million.",
+   "img": "https://i.ytimg.com/vi/BPZkZpGMpXA/maxres1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=BPZkZpGMpXA",
+   "img_alt": "Shah Rukh Khan in sunglasses and a printed shirt in Tu Mil Jaaye",
+   "img_credit": "A frame from Tu Mil Jaaye, T-Series.",
+   "blocks": [
+    {
+     "p": "KING's official videos on YouTube stood at 234,924,538 views at 07:03 IST on Monday, up 5,682,608 in 24 hours: Title Reveal 53,696,231, Date Announcement 33,286,716, Tu Mil Jaaye 111,817,747 and Daddy Cool 36,123,844. Ramayana's seven official videos stood at 154,736,060, so KING leads by 80,188,478, up from 74,794,166 a day earlier. Counting only the three KING videos compared until Friday, the lead is 44,064,634."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "234,924,538",
+       "read 30 Nov 07:03 IST"
+      ],
+      [
+       "MAATRUBHUMI · 8 videos",
+       "174,647,680",
+       "opens 4 Dec"
+      ],
+      [
+       "RAMAYANA · 7 videos",
+       "154,736,060",
+       "in cinemas since 5 Nov"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "92,680,601",
+       "final trailer 77,407,217"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "111,817,747",
+       "+2,632,574 in 24 hours"
+      ],
+      [
+       "@iamsrk on Instagram",
+       "48,500,588",
+       "followers, read 07:11 IST"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye added 2,632,574 views in 24 hours and leads the Doomsday official trailer by 19,137,146. The Doomsday trailer is 5,697,654 views ahead of KING's two teasers. Marvel's final trailer for Doomsday reached 77,407,217 views, and its Hindi version 20,242,811. Maatrubhumi, which opens on Friday, has 174,647,680 across its eight official videos."
+    },
+    {
+     "p": "Shah Rukh Khan's Instagram account gained 3,321 followers in a day, to 48,500,588. The #srk hashtag showed 7.8 million posts and #srkking 135,000. Our X search of Sunday's posts on KING and Daddy Cool read 287 posts with 1,098,402 views between them, not counting the official accounts, and our YouTube searches found 51 new videos about KING posted that day, 11 of them reactions, with 441,391 views."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · competition",
+       "/king-intelligence/#competition"
+      ],
+      [
+       "KING Buzz · 30 Nov",
+       "/king-intelligence/daily.html?date=2026-11-30"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBuzz",
+    "#Ramayana",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-11-30-ramayana-day-25",
+   "n": 4,
+   "date": "2026-11-30",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 26 · Box office",
+   "title": "Ramayana passes Baahubali 2's lifetime to become the third-highest grossing film in India",
+   "deck": "Nitesh Tiwari's film made ₹17.50 crore on its fourth Sunday, taking its India net to ₹1,032.70 crore and its worldwide gross to ₹1,841.35 crore, as reported by Sacnilk.",
+   "img": "https://i.ytimg.com/vi/1zip1rNaNYs/maxres3.jpg",
+   "img_url": "https://www.youtube.com/watch?v=1zip1rNaNYs",
+   "img_alt": "Two women walking through a torch-lit palace corridor in the Ramayana trailer",
+   "img_credit": "A frame from Ramayana's official trailer, Sony Pictures.",
+   "blocks": [
+    {
+     "p": "Ramayana made ₹17.50 crore net in India on Sunday, its 25th day, up 19.5% from Saturday's ₹14.65 crore, Sacnilk reports. That took its India net to ₹1,032.70 crore, past the ₹1,030.42 crore lifetime of Baahubali 2: The Conclusion (2017), and moved it from fourth to third on Sacnilk's all-time list of films in India. Dhurandhar 2: The Revenge, at ₹1,149.30 crore, is ₹116.60 crore ahead."
+    },
+    {
+     "stats": [
+      [
+       "Day 25 · Sun 29 Nov",
+       "₹17.50 crore",
+       "India net, all languages, up 19.5%"
+      ],
+      [
+       "Hindi, day 25",
+       "₹11.50 crore",
+       "5,623 shows"
+      ],
+      [
+       "Fourth weekend",
+       "₹40.60 crore",
+       "Fri-Sun, India net"
+      ],
+      [
+       "India net · 25 days",
+       "₹1,032.70 crore",
+       "No. 3 in India"
+      ],
+      [
+       "Worldwide gross",
+       "₹1,841.35 crore",
+       "Sacnilk, updated 29 Nov 10:17 PM IST"
+      ],
+      [
+       "Footfalls so far",
+       "4,32,65,816",
+       "as reported by Sacnilk"
+      ]
+     ]
+    },
+    {
+     "p": "Its India gross now stands at ₹1,233.35 crore and its overseas gross at ₹608.00 crore, Sacnilk's estimates show. Maatrubhumi opens on Friday, 4 December; KING follows on 24 December, in 24 days."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 25",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_25"
+      ],
+      [
+       "Sacnilk · the record",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_Beats_Baahubali_2_The_Conclusions_Lifetime_Now_3rd_Highest_Grosser_In_India_Record"
+      ],
+      [
+       "RAMAYANA to KING",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#BoxOffice",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-11-29-srk-on-king",
    "n": 1,
    "date": "2026-11-29",
@@ -9812,39 +10114,39 @@
   }
  ],
  "poll": {
-  "id": "age-2026-11-29",
-  "q": "Shah Rukh Khan says he wants to play his age in KING. Your take?",
+  "id": "bigscreen-2026-11-30",
+  "q": "Daddy Cool's full song will be seen only in cinemas. Your plan?",
   "o": [
-   "Yes: a cool 61-year-old hero",
-   "I miss the romantic hero",
-   "Just give me the action",
-   "Logic optional, fun guaranteed"
+   "Wait for the big screen",
+   "I want it on YouTube now",
+   "First day, first show",
+   "Watching KING twice anyway"
   ]
  },
  "beat": [
   {
-   "t": "'I should play my age'",
-   "d": "SRK's two reasons for making KING.",
-   "img": "https://i.ytimg.com/vi/x7o84YHcaCk/maxresdefault.jpg",
-   "url": "?p=2026-11-29-srk-on-king"
+   "t": "Full song only in cinemas",
+   "d": "Siddharth Anand on Daddy Cool.",
+   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres2.jpg",
+   "url": "?p=2026-11-30-daddy-cool-big-screen"
   },
   {
-   "t": "Daddy Cool: 33.2M views",
-   "d": "In its first 35 hours on YouTube.",
-   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres1.jpg",
-   "url": "?p=2026-11-29-daddy-cool-33m"
+   "t": "Ludo King's crown teaser",
+   "d": "'Coming Soon', tagged with Red Chillies.",
+   "img": "/assets/srk-daily/2026-11-30-ludo-king.jpg",
+   "url": "?p=2026-11-30-ludo-king"
   },
   {
-   "t": "KING: 229.2M views",
-   "d": "Four official videos, 74.8M ahead of Ramayana's seven.",
-   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres3.jpg",
-   "url": "?p=2026-11-29-king-buzz"
+   "t": "KING: 234.9M views",
+   "d": "Four official videos, 80.2M ahead of Ramayana's seven.",
+   "img": "https://i.ytimg.com/vi/BPZkZpGMpXA/maxres1.jpg",
+   "url": "?p=2026-11-30-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,015.20 cr",
-   "d": "Up 73% on day 24; past $30M in North America.",
-   "img": "https://i.ytimg.com/vi/1zip1rNaNYs/maxres2.jpg",
-   "url": "?p=2026-11-29-ramayana-day-24"
+   "t": "Ramayana: No. 3 in India",
+   "d": "₹1,032.70 cr net, past Baahubali 2.",
+   "img": "https://i.ytimg.com/vi/1zip1rNaNYs/maxres3.jpg",
+   "url": "?p=2026-11-30-ramayana-day-25"
   }
  ],
  "fanverse": {
