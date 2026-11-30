@@ -1591,6 +1591,15 @@
       "likes": 20111,
       "views": 1715764
      }
+    },
+    {
+     "at": "2026-11-30T07:06:00+05:30",
+     "metrics": {
+      "replies": 1280,
+      "reposts": 5570,
+      "likes": 20663,
+      "views": 1765669
+     }
     }
    ]
   },
@@ -1704,6 +1713,66 @@
       "reposts": 462,
       "likes": 1903,
       "views": 18642
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-daddy-cool-897998-2026-11-29",
+   "release": "daddy-cool-2026-11-27",
+   "title": "Too COOL, too charming! Daddy Cool (King version) song out now!",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2126926803654897998",
+   "posted_at": "2026-11-29T12:00:41+05:30",
+   "readings": [
+    {
+     "at": "2026-11-30T07:07:00+05:30",
+     "metrics": {
+      "replies": 30,
+      "reposts": 317,
+      "likes": 1349,
+      "views": 16537
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-daddy-cool-866611-2026-11-29",
+   "release": "daddy-cool-2026-11-27",
+   "title": "Har haseena ke dil mein sirf ek hi naam. Daddy Cool (King version) song out now!",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2127003472096866611",
+   "posted_at": "2026-11-29T17:05:20+05:30",
+   "readings": [
+    {
+     "at": "2026-11-30T07:07:00+05:30",
+     "metrics": {
+      "replies": 13,
+      "reposts": 253,
+      "likes": 1045,
+      "views": 10198
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-daddy-cool-077156-2026-11-29",
+   "release": "daddy-cool-2026-11-27",
+   "title": "Same iconic duo, a whole lot COOL-er! Daddy Cool (King version) song out now!",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2127018529040077156",
+   "posted_at": "2026-11-29T18:05:10+05:30",
+   "readings": [
+    {
+     "at": "2026-11-30T07:07:00+05:30",
+     "metrics": {
+      "replies": 13,
+      "reposts": 254,
+      "likes": 1269,
+      "views": 13649
      }
     }
    ]
