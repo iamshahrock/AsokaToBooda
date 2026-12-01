@@ -4934,6 +4934,132 @@
         "Box office as reported by Sacnilk.",
         "Posts are not people."
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "record_id": "KING-2026-12-01",
+      "role": "DAILY UPDATE",
+      "metrics": [
+        {
+          "series_id": "king_title_reveal_views",
+          "value": 53783205,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-12-01 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_date_announcement_views",
+          "value": 33299799,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-12-01 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "doomsday_official_trailer_views",
+          "value": 92841656,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-12-01 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_tu_mil_jaaye_views",
+          "value": 114010043,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-12-01 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_daddy_cool_views",
+          "value": 38937580,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-12-01 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "srk_instagram_posts",
+          "value": 7800000,
+          "unit": "Instagram #srk posts",
+          "source": "Instagram search box on /explore/, read 07:12 IST",
+          "method": "post count as displayed by Instagram search (rounded)",
+          "confidence": "rounded public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "srkking_instagram_posts",
+          "value": 135000,
+          "unit": "Instagram #srkking posts",
+          "source": "Instagram search box on /explore/, read 07:12 IST",
+          "method": "post count as displayed by Instagram search (rounded)",
+          "confidence": "rounded public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "fan_ai_works_logged",
+          "value": 86,
+          "unit": "fan-made AI works about KING",
+          "source": "data/ai-creator-log.json as of 2026-11-24 (86 works)",
+          "method": "public posts found and linked by the daily scan",
+          "confidence": "verified/linked",
+          "status": "usable"
+        },
+        {
+          "series_id": "fan_ai_works_views",
+          "value": 5661046,
+          "unit": "views",
+          "source": "data/ai-creator-log.json as of 2026-11-24 (YouTube views re-read 24 Nov)",
+          "method": "sum of public view counts on the logged works that show views",
+          "confidence": "verified/linked",
+          "status": "usable"
+        },
+        {
+          "series_id": "iamsrk_instagram_followers",
+          "value": 48495728,
+          "unit": "followers",
+          "source": "https://www.instagram.com/iamsrk/ count from the profile's follower tooltip (48,495,728 as shown), read 2026-12-01 07:11 IST in the owner's signed-in browser",
+          "method": "count shown in the profile follower tooltip",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_public_observable_posts",
+          "value": null,
+          "unit": "posts",
+          "source": "No verified 1 Dec total located",
+          "method": "not reported",
+          "confidence": "unavailable",
+          "status": "missing"
+        }
+      ],
+      "topics": [
+        "@RedChilliesEnt on X, 30 Nov: the KING Lens on Snapchat ('Collect the KING's crowns and snap a selfie', 10:01 IST, 52,202 views by 07:09 IST on 1 Dec) and 'The KING of Bollywood has arrived on Ludo King!' with limited-edition KING-themed inventory (17:01 IST, 16,009 views); a third post (13:34 IST) on Daddy Cool",
+        "Daddy Cool (KING Version) 38,937,580 YouTube views and 265,112 likes at 07:03 IST on 1 Dec (+2,813,736 in 24 hours)",
+        "Rhea Kapoor's behind-the-scenes post on Kareena Kapoor Khan's Daddy Cool looks widely reported on 30 Nov (NDTV, Khaleej Times, Mid-Day, Hindustan Times and others); Pakistani actor Durefishan Saleem's Daddy Cool post reported by NDTV, Aaj Tak and others",
+        "Sacnilk (30 Nov, 4:13 PM IST): KING has a chance at Dangal's Christmas records, Rs 387.38 crore India net and Rs 42.41 crore on Christmas Day; SRK's four Christmas releases since 2011 made Rs 580.54 crore net together",
+        "KING's four official videos 240,030,627 at 07:03 IST (Title Reveal 53,783,205 + Date Announcement 33,299,799 + Tu Mil Jaaye 114,010,043 + Daddy Cool 38,937,580), +5,106,089 in 24 h",
+        "RAMAYANA to KING at 07:03 IST: KING's 4 official videos 240,030,627 vs Ramayana's 7 at 154,939,362 (KING +85,091,265; three-video gap +46,153,685)",
+        "Tu Mil Jaaye 114,010,043 (+2,192,296 in 24 h); Doomsday trailer 92,841,656 (+161,055); Doomsday final trailer 79,787,869, Hindi final trailer 21,573,134; Maatrubhumi 8 videos 175,827,686",
+        "Ramayana day 26 (Mon 30 Nov): Rs 5.45 crore India net (down 68.9%); 26 days Rs 1,038.15 crore net, Rs 1,239.85 crore India gross, Rs 1,854.85 crore worldwide (Sacnilk, updated 30 Nov 10:14 PM IST)",
+        "Press: 73 articles on 30 Nov found by 19 Google News searches (English and Hindi; Kareena's Daddy Cool looks, Durefishan Saleem's post, Sacnilk on KING's Christmas, Ludo King)",
+        "X sweep (Top, since 30 Nov): 172 posts dated 30 Nov IST, 2,609,570 views; official handles not counted",
+        "YouTube: 53 KING videos posted 30 Nov found by 32 searches (10 reactions, 2 reviews, 10 fan-made trailers labelled not official), 445,299 views at reading",
+        "Instagram search: #srk 7.8M posts, #srkking 135K",
+        "@iamsrk Instagram 48,495,728 followers at 07:11 IST (4,860 fewer than on 30 Nov)"
+      ],
+      "notes": [
+        "YouTube read by Claude from the public watch pages at 07:03 IST; Instagram in the owner's session at 07:11-07:12 IST; X in the owner's Chrome at 07:05-07:15 IST.",
+        "Box office as reported by Sacnilk.",
+        "Posts are not people."
+      ]
     }
   ],
   "source_rules": {
