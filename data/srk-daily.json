@@ -2,6 +2,344 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-01-king-ludo-snapchat",
+   "n": 1,
+   "date": "2026-12-01",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 27 · KING on your phone",
+   "title": "Red Chillies takes KING to Ludo King and Snapchat",
+   "deck": "Fans can now play Ludo with KING-themed pieces and take a selfie with the King's crown. Red Chillies Entertainment announced both on Monday, 24 days before the film opens.",
+   "img": "/assets/srk-daily/2026-12-01-king-ludo-snapchat.jpg",
+   "img_url": "https://x.com/RedChilliesEnt/status/2127364836925505541",
+   "img_alt": "A gold crown on a Ludo board, beside KING's red dripping crown",
+   "img_credit": "Frames from Red Chillies Entertainment's two posts on X, 30 Nov 2026. Tap the picture to see the Ludo King post.",
+   "blocks": [
+    {
+     "p": "KING reached two of India's most-used phone apps on Monday. At 10:01 IST Red Chillies Entertainment, Shah Rukh Khan's production company, announced a KING Lens on Snapchat that lets fans collect the King's crowns and take a selfie 'with the one and only'. At 17:01 IST it followed with Ludo King: 'The KING of Bollywood has arrived on Ludo King!', with limited-edition KING-themed inventory for players."
+    },
+    {
+     "quote": {
+      "q": "The KING of Bollywood has arrived on Ludo King! Unlock exclusive, limited-edition KING-themed inventory and rule the board like a KING!",
+      "by": "Red Chillies Entertainment, on X, 30 Nov 2026"
+     }
+    },
+    {
+     "p": "The Ludo King announcement settles what the game app had only hinted at on Sunday, when it posted a red dripping crown on its board with the words 'Coming Soon', tagged with Red Chillies. Mayapuri and Punjab Kesari reported the partnership on Monday evening. Fan clubs on X had already tried the Snapchat filter by the morning; SRK Universe wrote that Meta had made the first move and Snapchat had now joined, referring to Friday's House of Instagram launch of Daddy Cool."
+    },
+    {
+     "stats": [
+      [
+       "KING Lens post on X",
+       "52,202 views",
+       "1,213 likes; read 1 Dec 07:09 IST"
+      ],
+      [
+       "Ludo King post on X",
+       "16,009 views",
+       "899 likes"
+      ],
+      [
+       "Daddy Cool on YouTube",
+       "38,937,580",
+       "+2,813,736 in 24 hours"
+      ],
+      [
+       "Daddy Cool likes",
+       "265,112",
+       "read 1 Dec 07:03 IST"
+      ],
+      [
+       "SRK's Daddy Cool post on X",
+       "1,781,674 views",
+       "20,723 likes"
+      ],
+      [
+       "Articles on 30 Nov",
+       "73",
+       "found by our searches"
+      ]
+     ]
+    },
+    {
+     "h": "Daddy Cool, day four"
+    },
+    {
+     "p": "Daddy Cool (KING Version) had 38,937,580 views at 07:03 IST on Tuesday, 2,813,736 more than a day earlier, and 265,112 likes. Red Chillies posted another clip of the song on Monday under the line 'The world has caught the Daddy Cool fever'."
+    },
+    {
+     "p": "The song's look was Monday's most-covered KING story. Producer and stylist Rhea Kapoor shared how Kareena Kapoor Khan's looks for the song came together, including the ones that did not make the cut, as reported by NDTV, Khaleej Times, Mid-Day and the Hindustan Times. Pakistani actor Durefishan Saleem posted a clip set to Daddy Cool on Instagram, NDTV and Aaj Tak reported, as the debate over Pakistani shows in India continued."
+    },
+    {
+     "links": [
+      [
+       "Red Chillies on X · Ludo King",
+       "https://x.com/RedChilliesEnt/status/2127364836925505541"
+      ],
+      [
+       "Red Chillies on X · KING Lens",
+       "https://x.com/RedChilliesEnt/status/2127259305527349296"
+      ],
+      [
+       "Daddy Cool (KING Version) on YouTube",
+       "https://www.youtube.com/watch?v=2pIRdpQhvpU"
+      ],
+      [
+       "NDTV · Rhea Kapoor on Kareena's looks",
+       "https://www.ndtv.com/lifestyle/rhea-kapoor-shares-kareena-kapoors-4-looks-for-daddy-cool-see-what-didnt-make-the-cut-12394739"
+      ],
+      [
+       "KING Buzz · 1 Dec",
+       "/king-intelligence/daily.html?date=2026-12-01"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#LudoKing",
+    "#Snapchat",
+    "#DaddyCool",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-01-christmas-record",
+   "n": 2,
+   "date": "2026-12-01",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 27 · Box office",
+   "title": "Dangal's Christmas record has stood for a decade. Sacnilk asks if KING can break it",
+   "deck": "No Hindi film released at Christmas has passed Dangal's ₹387.38 crore India net since 2016. KING opens on Thursday, 24 December, with Christmas on its second day.",
+   "img": "https://i.ytimg.com/vi/Uu2QK9Z9X5E/maxres3.jpg",
+   "img_url": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "img_alt": "A frame from KING's Title Reveal",
+   "img_credit": "A frame from KING | Title Reveal, Red Chillies Entertainment.",
+   "blocks": [
+    {
+     "p": "Christmas has belonged to Aamir Khan at the Hindi box office, and KING is the strongest chance in years to change that, Sacnilk wrote on Monday. Between 2008 and 2016 his five Christmas releases, from Ghajini to Dangal, made ₹1,328.92 crore net in India between them. Dangal, released on 23 December 2016, still holds the season's record at ₹387.38 crore India net and ₹2,070.30 crore worldwide."
+    },
+    {
+     "stats": [
+      [
+       "Dangal · 2016",
+       "₹387.38 crore",
+       "India net, the Christmas record"
+      ],
+      [
+       "PK · 2014",
+       "₹340.80 crore",
+       "India net"
+      ],
+      [
+       "Tiger Zinda Hai · 2017",
+       "₹339.16 crore",
+       "last Christmas film past ₹300 crore"
+      ],
+      [
+       "Dunki · 2023",
+       "₹227.00 crore",
+       "SRK's best Christmas so far"
+      ],
+      [
+       "SRK's four Christmas films",
+       "₹580.54 crore",
+       "Don 2, Dilwale, Zero, Dunki, combined"
+      ],
+      [
+       "Christmas Day record",
+       "₹42.41 crore",
+       "Dangal, 25 Dec 2016"
+      ]
+     ]
+    },
+    {
+     "p": "Shah Rukh Khan's own Christmas record is thinner. Don 2 (2011), Dilwale (2015), Zero (2018) and Dunki (2023) made ₹580.54 crore India net together, Sacnilk's figures show; Jawan alone made ₹640.25 crore in 2023. KING, an action film that reunites him with his Pathaan director Siddharth Anand, is the first of his Christmas releases in that mould."
+    },
+    {
+     "p": "The calendar helps. KING opens on a Thursday, Christmas falls on its second day, a Friday, and New Year's Day 2027 is also a Friday, giving it two holiday weekends in a row. The competition is Hollywood: Avengers: Doomsday and Dune: Part Three open before it and Jumanji: Open World over Christmas, and Sacnilk notes that premium-format screens could matter, especially overseas. The site also lists the Christmas Day record KING will chase on 25 December: Dangal's ₹42.41 crore."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · KING and the Christmas record",
+       "https://www.sacnilk.com/news/king-box-office-will-shah-rukh-khan-bring-an-end-to-aamir-khans-decade-old-christmas-record"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "RAMAYANA to KING",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#BoxOffice",
+    "#Christmas",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-01-king-buzz",
+   "n": 3,
+   "date": "2026-12-01",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 27 · KING Buzz",
+   "title": "KING's four official videos pass 240 million views, 85.1 million ahead of Ramayana's seven",
+   "deck": "KING added 5.1 million views in a day. Tu Mil Jaaye passed 114 million and leads the Doomsday trailer by 21.2 million.",
+   "img": "https://i.ytimg.com/vi/M3mfut2RdHk/maxres1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=M3mfut2RdHk",
+   "img_alt": "A frame from KING's Date Announcement",
+   "img_credit": "A frame from KING | Date Announcement, Red Chillies Entertainment.",
+   "blocks": [
+    {
+     "p": "KING's official videos on YouTube stood at 240,030,627 views at 07:03 IST on Tuesday, up 5,106,089 in 24 hours: Title Reveal 53,783,205, Date Announcement 33,299,799, Tu Mil Jaaye 114,010,043 and Daddy Cool 38,937,580. Ramayana's seven official videos stood at 154,939,362, so KING leads by 85,091,265, up from 80,188,478 a day earlier. Counting only the three KING videos compared until Friday, the lead is 46,153,685."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "240,030,627",
+       "read 1 Dec 07:03 IST"
+      ],
+      [
+       "MAATRUBHUMI · 8 videos",
+       "175,827,686",
+       "opens 4 Dec"
+      ],
+      [
+       "RAMAYANA · 7 videos",
+       "154,939,362",
+       "in cinemas since 5 Nov"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "92,841,656",
+       "final trailer 79,787,869"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "114,010,043",
+       "+2,192,296 in 24 hours"
+      ],
+      [
+       "@iamsrk on Instagram",
+       "48,495,728",
+       "followers, read 07:11 IST"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye added 2,192,296 views in 24 hours and leads the Doomsday official trailer by 21,168,387. The Doomsday trailer is 5,758,652 views ahead of KING's two teasers. Marvel's final trailer for Doomsday reached 79,787,869 views, and its Hindi version 21,573,134. Maatrubhumi, which opens on Friday, has 175,827,686 across its eight official videos; its song Madirapan added 622,812 in a day."
+    },
+    {
+     "p": "Shah Rukh Khan's Instagram account showed 48,495,728 followers, 4,860 fewer than on Monday. The #srk hashtag showed 7.8 million posts and #srkking 135,000. Our X search of Monday's posts on KING read 172 posts with 2,609,570 views between them, not counting the official accounts; two posts by one viral account about an Ambani event made up 2.3 million of those views. Our YouTube searches found 53 new videos about KING posted that day, 10 of them reactions, with 445,299 views."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · competition",
+       "/king-intelligence/#competition"
+      ],
+      [
+       "KING Buzz · 1 Dec",
+       "/king-intelligence/daily.html?date=2026-12-01"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBuzz",
+    "#Ramayana",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-01-ramayana-day-26",
+   "n": 4,
+   "date": "2026-12-01",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 27 · Box office",
+   "title": "Ramayana makes ₹5.45 crore on its fourth Monday and nears ₹1,855 crore worldwide",
+   "deck": "Nitesh Tiwari's film fell 68.9% from Sunday, taking its India net to ₹1,038.15 crore in 26 days, as reported by Sacnilk.",
+   "img": "https://i.ytimg.com/vi/1zip1rNaNYs/maxres1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=1zip1rNaNYs",
+   "img_alt": "A frame from Ramayana's official trailer",
+   "img_credit": "A frame from Ramayana's official trailer, Sony Pictures.",
+   "blocks": [
+    {
+     "p": "Ramayana made ₹5.45 crore net in India on Monday, its 26th day, down 68.9% from Sunday's ₹17.50 crore, Sacnilk reports. The Hindi version brought in ₹3.50 crore of it from 6,010 shows. The film's India net now stands at ₹1,038.15 crore and its India gross at ₹1,239.85 crore."
+    },
+    {
+     "stats": [
+      [
+       "Day 26 · Mon 30 Nov",
+       "₹5.45 crore",
+       "India net, all languages, down 68.9%"
+      ],
+      [
+       "Hindi, day 26",
+       "₹3.50 crore",
+       "6,010 shows"
+      ],
+      [
+       "India net · 26 days",
+       "₹1,038.15 crore",
+       "No. 3 in India"
+      ],
+      [
+       "India gross · 26 days",
+       "₹1,239.85 crore",
+       "Sacnilk"
+      ],
+      [
+       "Worldwide gross",
+       "₹1,854.85 crore",
+       "Sacnilk, updated 30 Nov 10:14 PM IST"
+      ],
+      [
+       "Footfalls so far",
+       "4,35,61,805",
+       "as reported by Sacnilk"
+      ]
+     ]
+    },
+    {
+     "p": "Overseas, the film added ₹3 crore on Monday for an overseas gross of ₹615 crore, by Sacnilk's estimates, which takes its worldwide gross to ₹1,854.85 crore. Maatrubhumi opens on Friday, 4 December; KING follows on 24 December, in 23 days."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 26",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_26"
+      ],
+      [
+       "RAMAYANA to KING",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#BoxOffice",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-11-30-daddy-cool-big-screen",
    "n": 1,
    "date": "2026-11-30",
@@ -10114,39 +10452,39 @@
   }
  ],
  "poll": {
-  "id": "bigscreen-2026-11-30",
-  "q": "Daddy Cool's full song will be seen only in cinemas. Your plan?",
+  "id": "phone-2026-12-01",
+  "q": "KING is now on Ludo King and Snapchat. What will you try first?",
   "o": [
-   "Wait for the big screen",
-   "I want it on YouTube now",
-   "First day, first show",
-   "Watching KING twice anyway"
+   "The KING Lens on Snapchat",
+   "KING on Ludo King",
+   "Both, today",
+   "Saving it all for 24 December"
   ]
  },
  "beat": [
   {
-   "t": "Full song only in cinemas",
-   "d": "Siddharth Anand on Daddy Cool.",
-   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres2.jpg",
-   "url": "?p=2026-11-30-daddy-cool-big-screen"
+   "t": "KING on Ludo King and Snapchat",
+   "d": "Two Red Chillies tie-ins in one day.",
+   "img": "/assets/srk-daily/2026-12-01-king-ludo-snapchat.jpg",
+   "url": "?p=2026-12-01-king-ludo-snapchat"
   },
   {
-   "t": "Ludo King's crown teaser",
-   "d": "'Coming Soon', tagged with Red Chillies.",
-   "img": "/assets/srk-daily/2026-11-30-ludo-king.jpg",
-   "url": "?p=2026-11-30-ludo-king"
+   "t": "Dangal's Christmas record",
+   "d": "₹387.38 cr net. Sacnilk asks if KING can beat it.",
+   "img": "https://i.ytimg.com/vi/Uu2QK9Z9X5E/maxres3.jpg",
+   "url": "?p=2026-12-01-christmas-record"
   },
   {
-   "t": "KING: 234.9M views",
-   "d": "Four official videos, 80.2M ahead of Ramayana's seven.",
-   "img": "https://i.ytimg.com/vi/BPZkZpGMpXA/maxres1.jpg",
-   "url": "?p=2026-11-30-king-buzz"
+   "t": "KING: 240.0M views",
+   "d": "Four official videos, 85.1M ahead of Ramayana's seven.",
+   "img": "https://i.ytimg.com/vi/M3mfut2RdHk/maxres1.jpg",
+   "url": "?p=2026-12-01-king-buzz"
   },
   {
-   "t": "Ramayana: No. 3 in India",
-   "d": "₹1,032.70 cr net, past Baahubali 2.",
-   "img": "https://i.ytimg.com/vi/1zip1rNaNYs/maxres3.jpg",
-   "url": "?p=2026-11-30-ramayana-day-25"
+   "t": "Ramayana: ₹1,854.85 cr",
+   "d": "₹5.45 cr on its fourth Monday.",
+   "img": "https://i.ytimg.com/vi/1zip1rNaNYs/maxres1.jpg",
+   "url": "?p=2026-12-01-ramayana-day-26"
   }
  ],
  "fanverse": {

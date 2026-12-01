@@ -1,35 +1,72 @@
 {
  "about": "Top of /king-intelligence/: the latest KING news (owner, 27 Oct 2026) and every official KING release by Shah Rukh Khan / Red Chillies Entertainment. Video views are read live from the daily ledger (series_id). Update 'latest' when a new official asset drops. Posters on Instagram have no public view count: shown as N/A, never estimated.",
  "latest": {
-  "date": "2026-11-30",
-  "kicker": "News · The second song",
-  "headline": "Daddy Cool's full song will be seen only in cinemas, says Siddharth Anand",
-  "deck": "KING's director said on X that the full song plays only in the film. The KING Version on YouTube reached 36,123,844 views by 07:03 IST on 30 Nov, and KING's four official videos 234,924,538.",
-  "quote": "So happy with all the love Daddy Cool is getting! Watch the full song only on the BIG SCREEN in the film!",
-  "quote_by": "Siddharth Anand, on X, 29 Nov 2026",
-  "image": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxres2.jpg",
-  "image_alt": "Shah Rukh Khan and Kareena Kapoor Khan in Daddy Cool",
-  "image_credit": "A frame from Daddy Cool (KING Version), T-Series",
+  "date": "2026-12-01",
+  "kicker": "News · KING on your phone",
+  "headline": "Red Chillies takes KING to Ludo King and Snapchat",
+  "deck": "On 30 Nov Red Chillies Entertainment launched a KING Lens on Snapchat and KING-themed inventory on Ludo King. Daddy Cool (KING Version) reached 38,937,580 views by 07:03 IST on 1 Dec, and KING's four official videos 240,030,627.",
+  "quote": "The KING of Bollywood has arrived on Ludo King!",
+  "quote_by": "Red Chillies Entertainment, on X, 30 Nov 2026",
+  "image": "/assets/srk-daily/2026-12-01-king-ludo-snapchat.jpg",
+  "image_alt": "A gold crown on a Ludo board, and KING's red dripping crown",
+  "image_credit": "Frames from Red Chillies Entertainment's posts on X, 30 Nov 2026",
   "sources": [
    {
-    "name": "SRK DAILY · Issue 26",
-    "url": "/srk-daily/?p=2026-11-30-daddy-cool-big-screen"
+    "name": "SRK DAILY · Issue 27",
+    "url": "/srk-daily/?p=2026-12-01-king-ludo-snapchat"
    },
    {
-    "name": "Siddharth Anand on X",
-    "url": "https://x.com/justSidAnand/status/2126776661156954487"
+    "name": "Red Chillies on X · Ludo King",
+    "url": "https://x.com/RedChilliesEnt/status/2127364836925505541"
    },
    {
-    "name": "Daddy Cool (KING Version) on YouTube",
-    "url": "https://www.youtube.com/watch?v=2pIRdpQhvpU"
+    "name": "Red Chillies on X · KING Lens",
+    "url": "https://x.com/RedChilliesEnt/status/2127259305527349296"
    },
    {
-    "name": "KING Buzz · 30 Nov",
-    "url": "/king-intelligence/daily.html?date=2026-11-30"
+    "name": "KING Buzz · 1 Dec",
+    "url": "/king-intelligence/daily.html?date=2026-12-01"
    }
   ]
  },
  "releases": [
+  {
+   "date": "2026-11-30",
+   "time": "17:01 IST",
+   "type": "Game",
+   "title": "KING on Ludo King · limited-edition KING-themed inventory",
+   "by": "Red Chillies Entertainment · Ludo King",
+   "platform": "X",
+   "thumb": "/assets/srk-daily/2026-12-01-king-ludo-snapchat.jpg",
+   "links": [
+    {
+     "name": "X",
+     "url": "https://x.com/RedChilliesEnt/status/2127364836925505541"
+    },
+    {
+     "name": "Ludo King's teaser",
+     "url": "https://x.com/LudoKingGame/status/2126899770879049891"
+    }
+   ],
+   "release": "ludo-king-2026-11-30",
+   "note": "Ludo King posted a 'Coming Soon' crown teaser tagged with Red Chillies on 29 Nov"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "10:01 IST",
+   "type": "Lens",
+   "title": "The KING Lens on Snapchat · collect the KING's crowns",
+   "by": "Red Chillies Entertainment · Snapchat",
+   "platform": "X",
+   "thumb": "",
+   "links": [
+    {
+     "name": "X",
+     "url": "https://x.com/RedChilliesEnt/status/2127259305527349296"
+    }
+   ],
+   "release": "snapchat-lens-2026-11-30"
+  },
   {
    "date": "2026-11-27",
    "time": "19:57 IST",

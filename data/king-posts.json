@@ -1600,6 +1600,15 @@
       "likes": 20663,
       "views": 1765669
      }
+    },
+    {
+     "at": "2026-12-01T07:10:00+05:30",
+     "metrics": {
+      "replies": 1285,
+      "reposts": 5585,
+      "likes": 20723,
+      "views": 1781674
+     }
     }
    ]
   },
@@ -1773,6 +1782,66 @@
       "reposts": 254,
       "likes": 1269,
       "views": 13649
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-snapchat-lens-349296-2026-11-30",
+   "release": "snapchat-lens-2026-11-30",
+   "title": "The selfie you've been manifesting is now a Snap away! Collect the KING's crowns and snap a selfie with the one and only using the KING Lens on Snapchat.",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2127259305527349296",
+   "posted_at": "2026-11-30T10:01:55+05:30",
+   "readings": [
+    {
+     "at": "2026-12-01T07:09:00+05:30",
+     "metrics": {
+      "replies": 27,
+      "reposts": 342,
+      "likes": 1213,
+      "views": 52202
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-daddy-cool-241007-2026-11-30",
+   "release": "daddy-cool-2026-11-27",
+   "title": "The world has caught the Daddy Cool (King Version) fever! Song out now!",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2127312922519241007",
+   "posted_at": "2026-11-30T13:34:58+05:30",
+   "readings": [
+    {
+     "at": "2026-12-01T07:09:00+05:30",
+     "metrics": {
+      "replies": 25,
+      "reposts": 417,
+      "likes": 1829,
+      "views": 17608
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-ludo-king-505541-2026-11-30",
+   "release": "ludo-king-2026-11-30",
+   "title": "The KING of Bollywood has arrived on Ludo King! Unlock exclusive, limited-edition KING-themed inventory and rule the board like a KING!",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2127364836925505541",
+   "posted_at": "2026-11-30T17:01:16+05:30",
+   "readings": [
+    {
+     "at": "2026-12-01T07:09:00+05:30",
+     "metrics": {
+      "replies": 22,
+      "reposts": 291,
+      "likes": 899,
+      "views": 16009
      }
     }
    ]
