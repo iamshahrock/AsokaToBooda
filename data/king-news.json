@@ -1,31 +1,31 @@
 {
  "about": "Top of /king-intelligence/: the latest KING news (owner, 27 Oct 2026) and every official KING release by Shah Rukh Khan / Red Chillies Entertainment. Video views are read live from the daily ledger (series_id). Update 'latest' when a new official asset drops. Posters on Instagram have no public view count: shown as N/A, never estimated.",
  "latest": {
-  "date": "2026-12-01",
-  "kicker": "News · KING on your phone",
-  "headline": "Red Chillies takes KING to Ludo King and Snapchat",
-  "deck": "On 30 Nov Red Chillies Entertainment launched a KING Lens on Snapchat and KING-themed inventory on Ludo King. Daddy Cool (KING Version) reached 38,937,580 views by 07:03 IST on 1 Dec, and KING's four official videos 240,030,627.",
-  "quote": "The KING of Bollywood has arrived on Ludo King!",
-  "quote_by": "Red Chillies Entertainment, on X, 30 Nov 2026",
-  "image": "/assets/srk-daily/2026-12-01-king-ludo-snapchat.jpg",
-  "image_alt": "A gold crown on a Ludo board, and KING's red dripping crown",
-  "image_credit": "Frames from Red Chillies Entertainment's posts on X, 30 Nov 2026",
+  "date": "2026-12-02",
+  "kicker": "News · Box office forecast",
+  "headline": "Pinkvilla forecasts a ₹40 crore first day for KING",
+  "deck": "Pinkvilla's first tracking of KING (1 Dec) puts its opening at ₹36-44 crore nett, with the trailer expected in a week or two. Kareena Kapoor Khan shared Daddy Cool BTS pictures with SRK the same day; Daddy Cool reached 41,538,651 views by 07:04 IST on 2 Dec, and KING's four official videos 244,868,559.",
+  "quote": "If the trailer manages to sell the film right, there is potential for significant upside.",
+  "quote_by": "Pinkvilla Predicts, 1 Dec 2026",
+  "image": "/assets/srk-daily/2026-12-02-daddy-cool-haseena.jpg",
+  "image_alt": "Kareena Kapoor Khan in a red gown in Daddy Cool",
+  "image_credit": "Red Chillies Entertainment on X, 1 Dec 2026",
   "sources": [
    {
-    "name": "SRK DAILY · Issue 27",
-    "url": "/srk-daily/?p=2026-12-01-king-ludo-snapchat"
+    "name": "SRK DAILY · Issue 28",
+    "url": "/srk-daily/?p=2026-12-02-king-forecast"
    },
    {
-    "name": "Red Chillies on X · Ludo King",
-    "url": "https://x.com/RedChilliesEnt/status/2127364836925505541"
+    "name": "Pinkvilla Predicts",
+    "url": "https://www.pinkvilla.com/entertainment/box-office/pinkvilla-predicts-first-day-box-office-forecast-for-shah-rukh-khans-king-final-update-of-maatrubhumi-and-eetha-1406740"
    },
    {
-    "name": "Red Chillies on X · KING Lens",
-    "url": "https://x.com/RedChilliesEnt/status/2127259305527349296"
+    "name": "Red Chillies on X · Daddy Cool",
+    "url": "https://x.com/RedChilliesEnt/status/2127651540311962060"
    },
    {
-    "name": "KING Buzz · 1 Dec",
-    "url": "/king-intelligence/daily.html?date=2026-12-01"
+    "name": "KING Buzz · 2 Dec",
+    "url": "/king-intelligence/daily.html?date=2026-12-02"
    }
   ]
  },

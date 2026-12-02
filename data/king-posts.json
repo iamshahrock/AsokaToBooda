@@ -1783,6 +1783,15 @@
       "likes": 1269,
       "views": 13649
      }
+    },
+    {
+     "at": "2026-12-02T07:15:00+05:30",
+     "metrics": {
+      "replies": 16,
+      "reposts": 328,
+      "likes": 1787,
+      "views": 21426
+     }
     }
    ]
   },
@@ -1802,6 +1811,15 @@
       "reposts": 342,
       "likes": 1213,
       "views": 52202
+     }
+    },
+    {
+     "at": "2026-12-02T07:15:00+05:30",
+     "metrics": {
+      "replies": 29,
+      "reposts": 353,
+      "likes": 1291,
+      "views": 56560
      }
     }
    ]
@@ -1823,6 +1841,15 @@
       "likes": 1829,
       "views": 17608
      }
+    },
+    {
+     "at": "2026-12-02T07:15:00+05:30",
+     "metrics": {
+      "replies": 30,
+      "reposts": 461,
+      "likes": 2071,
+      "views": 21397
+     }
     }
    ]
   },
@@ -1842,6 +1869,35 @@
       "reposts": 291,
       "likes": 899,
       "views": 16009
+     }
+    },
+    {
+     "at": "2026-12-02T07:15:00+05:30",
+     "metrics": {
+      "replies": 23,
+      "reposts": 330,
+      "likes": 1018,
+      "views": 19639
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-daddy-cool-962060-2026-12-01",
+   "release": "daddy-cool-2026-11-27",
+   "title": "One look at this haseena and we become crazy like fools! Daddy Cool (King version) song out now! #KING in cinemas on 24.12.26",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2127651540311962060",
+   "posted_at": "2026-12-01T12:00:31+05:30",
+   "readings": [
+    {
+     "at": "2026-12-02T07:15:00+05:30",
+     "metrics": {
+      "replies": 19,
+      "reposts": 243,
+      "likes": 1224,
+      "views": 16706
      }
     }
    ]

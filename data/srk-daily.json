@@ -2,6 +2,351 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-02-king-forecast",
+   "n": 1,
+   "date": "2026-12-02",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 28 · Box office",
+   "title": "Pinkvilla forecasts a ₹40 crore first day for KING",
+   "deck": "The trade site's first tracking of the film puts its opening between ₹36 crore and ₹44 crore nett, and says the trailer, due in a week or two, could push it higher. Avengers: Doomsday, a week earlier, is forecast at ₹100 crore.",
+   "img": "https://i.ytimg.com/vi/M3mfut2RdHk/maxres2.jpg",
+   "img_url": "https://www.youtube.com/watch?v=M3mfut2RdHk",
+   "img_alt": "A frame from KING's Date Announcement",
+   "img_credit": "A frame from KING | Date Announcement, Red Chillies Entertainment.",
+   "blocks": [
+    {
+     "p": "KING entered Pinkvilla's weekly box-office tracking on Tuesday with a first-day forecast of ₹36 crore to ₹44 crore nett in India, and a pinpoint figure of ₹40 crore. The film opens on Thursday, 24 December, 22 days from today."
+    },
+    {
+     "stats": [
+      [
+       "KING · 24 Dec",
+       "₹40 crore",
+       "pinpoint forecast; range ₹36-44 crore nett"
+      ],
+      [
+       "Avengers: Doomsday · 17 Dec",
+       "₹100 crore",
+       "range ₹95-110 crore; ₹65 crore already in presales"
+      ],
+      [
+       "Eetha · 4 Dec",
+       "₹6 crore",
+       "range ₹4.50-7.50 crore"
+      ],
+      [
+       "Maatrubhumi · 4 Dec",
+       "₹5 crore",
+       "range ₹4-7 crore"
+      ],
+      [
+       "Days to KING",
+       "22",
+       "from 2 Dec"
+      ],
+      [
+       "Forecast published",
+       "1 Dec, 16:53 IST",
+       "Pinkvilla Predicts"
+      ]
+     ]
+    },
+    {
+     "p": "Pinkvilla names pent-up demand for Shah Rukh Khan, back in cinemas after three years, as a key driver, along with a proven director in Siddharth Anand. It expects the Christmas holiday on Friday, the film's second day, to lift evening and night shows on the Thursday opening."
+    },
+    {
+     "p": "The site also points to a gap in the campaign so far: for a big-budget action film, KING has yet to sell its action, with two songs released and no trailer. Pinkvilla adds that the trailer is expected in the next week or two."
+    },
+    {
+     "quote": {
+      "q": "If the trailer manages to sell the film right, there is potential for significant upside.",
+      "by": "Pinkvilla Predicts, 1 Dec 2026"
+     }
+    },
+    {
+     "h": "The month's other openers"
+    },
+    {
+     "p": "Avengers: Doomsday, which opens in India a week before KING, already has ₹65 crore in presales, Pinkvilla reports, and its first day will be limited only by the number of screens. Advance bookings for Friday's two Hindi releases, Salman Khan's Maatrubhumi and Shraddha Kapoor's Eetha, opened on Monday to a slow start, with both tracking at around ₹5 crore on day one."
+    },
+    {
+     "p": "Fan accounts on X greeted 1 December as 'KING month'. A post sharing Pinkvilla's forecast was the most-viewed KING post in our X search of the day, with 54,276 views by Wednesday morning."
+    },
+    {
+     "links": [
+      [
+       "Pinkvilla · Pinkvilla Predicts: KING",
+       "https://www.pinkvilla.com/entertainment/box-office/pinkvilla-predicts-first-day-box-office-forecast-for-shah-rukh-khans-king-final-update-of-maatrubhumi-and-eetha-1406740"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · 2 Dec",
+       "/king-intelligence/daily.html?date=2026-12-02"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#BoxOffice",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-02-daddy-cool-bts",
+   "n": 2,
+   "date": "2026-12-02",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 28 · The second song",
+   "title": "Kareena Kapoor Khan shares Daddy Cool pictures with Shah Rukh Khan: 'Another one for the books'",
+   "deck": "Her behind-the-scenes post from the song's set drew Hrithik Roshan's 'Too good' and more than 40 news stories in a day. Daddy Cool passed 41.5 million YouTube views on Wednesday morning.",
+   "img": "/assets/srk-daily/2026-12-02-daddy-cool-haseena.jpg",
+   "img_url": "https://x.com/RedChilliesEnt/status/2127651540311962060",
+   "img_alt": "Kareena Kapoor Khan in a red gown in Daddy Cool",
+   "img_credit": "Red Chillies Entertainment on X, 1 Dec 2026. Tap the picture to see the post.",
+   "blocks": [
+    {
+     "p": "Kareena Kapoor Khan posted a set of behind-the-scenes pictures from the Daddy Cool shoot on Instagram on Tuesday. The first shows her and Shah Rukh Khan holding hands and laughing; others show her in the song's red gown and in a fringed, cowboy-style outfit on its set, as reported by Hindustan Times and India Today."
+    },
+    {
+     "quote": {
+      "q": "Another one for the books! 2009-2026",
+      "by": "Kareena Kapoor Khan, on Instagram, 1 Dec 2026"
+     }
+    },
+    {
+     "p": "In the same caption she added a word she had picked up from choreographer Vaibhavi Merchant: 'ZALZALLLLA BABY'. Hrithik Roshan commented 'Too good', Karisma Kapoor wrote 'That's my sistaaa', and Amrita Arora and Navya Nanda also replied, Hindustan Times reported. Daddy Cool (KING Version) reunites the two on screen 15 years after Ra.One; they also worked together in Asoka and Kabhi Khushi Kabhie Gham in 2001."
+    },
+    {
+     "p": "Red Chillies Entertainment followed at noon with its own post of Kareena in the song: 'One look at this haseena and we become crazy like fools!' It had 16,706 views on X by 07:15 IST on Wednesday."
+    },
+    {
+     "stats": [
+      [
+       "Daddy Cool on YouTube",
+       "41,538,651",
+       "read 2 Dec 07:04 IST"
+      ],
+      [
+       "In 24 hours",
+       "+2,601,071",
+       "views"
+      ],
+      [
+       "Likes",
+       "275,634",
+       "on YouTube"
+      ],
+      [
+       "Articles on the BTS pictures",
+       "41",
+       "of 72 on KING, 1 Dec"
+      ],
+      [
+       "Red Chillies' 'haseena' post",
+       "16,706 views",
+       "1,224 likes on X"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "116,150,691",
+       "+2,140,648 in 24 hours"
+      ]
+     ]
+    },
+    {
+     "p": "Of the 72 articles about KING that our searches found on Tuesday, 41 were about Kareena's pictures. After Pinkvilla's forecast, the two most-viewed KING posts in our X search were a Kareena fan club's shares of the same pictures, with 32,939 and 17,784 views."
+    },
+    {
+     "links": [
+      [
+       "Daddy Cool (KING Version) on YouTube",
+       "https://www.youtube.com/watch?v=2pIRdpQhvpU"
+      ],
+      [
+       "Hindustan Times · Kareena's BTS photos",
+       "https://www.hindustantimes.com/entertainment/bollywood/kareena-kapoor-laughs-with-shah-rukh-khan-on-massive-daddy-cool-set-as-they-reunite-for-king-after-15-years-shares-bts-photos-101796116959837.html"
+      ],
+      [
+       "India Today · Zalzalla baby",
+       "https://www.indiatoday.in/movies/bollywood/story/kareena-kapoor-shah-rukh-khan-daddy-cool-bts-zalzalla-baby-3050961-2026-12-01"
+      ],
+      [
+       "Red Chillies on X",
+       "https://x.com/RedChilliesEnt/status/2127651540311962060"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#DaddyCool",
+    "#KING",
+    "#KareenaKapoorKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-02-king-buzz",
+   "n": 3,
+   "date": "2026-12-02",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 28 · KING Buzz",
+   "title": "KING's four official videos reach 244.9 million views, 89.7 million ahead of Ramayana's seven",
+   "deck": "KING added 4.8 million views in a day. Tu Mil Jaaye passed 116 million and leads the Doomsday trailer by 23.2 million.",
+   "img": "https://i.ytimg.com/vi/BPZkZpGMpXA/maxres3.jpg",
+   "img_url": "https://www.youtube.com/watch?v=BPZkZpGMpXA",
+   "img_alt": "A frame from Tu Mil Jaaye",
+   "img_credit": "A frame from Tu Mil Jaaye, T-Series.",
+   "blocks": [
+    {
+     "p": "KING's official videos on YouTube stood at 244,868,559 views at 07:04 IST on Wednesday, up 4,837,932 in 24 hours: Title Reveal 53,866,542, Date Announcement 33,312,675, Tu Mil Jaaye 116,150,691 and Daddy Cool 41,538,651. Ramayana's seven official videos stood at 155,127,568, so KING leads by 89,740,991, up from 85,091,265 a day earlier. Counting only the three KING videos compared until 27 November, the lead is 48,202,340."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "244,868,559",
+       "read 2 Dec 07:04 IST"
+      ],
+      [
+       "MAATRUBHUMI · 8 videos",
+       "177,010,500",
+       "opens 4 Dec"
+      ],
+      [
+       "RAMAYANA · 7 videos",
+       "155,127,568",
+       "in cinemas since 5 Nov"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "92,993,483",
+       "final trailer 81,751,891"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "116,150,691",
+       "+2,140,648 in 24 hours"
+      ],
+      [
+       "@iamsrk on Instagram",
+       "48,493,246",
+       "followers, read 07:06 IST"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye added 2,140,648 views in 24 hours and leads the Doomsday official trailer by 23,157,208. The Doomsday trailer is 5,814,266 views ahead of KING's two teasers. Marvel's final trailer for Doomsday reached 81,751,891 views, and its Hindi version 22,738,830. Maatrubhumi, which opens on Friday, has 177,010,500 across its eight official videos; its song Madirapan added 638,781 in a day."
+    },
+    {
+     "p": "Shah Rukh Khan's Instagram account showed 48,493,246 followers, 2,482 fewer than on Tuesday. The #srk hashtag showed 7.8 million posts and #srkking 135,000. Our X search of Tuesday's posts on KING read 69 posts with 214,481 views between them, not counting the official accounts. Our YouTube searches found 59 new videos about KING posted that day, 11 of them fan-made trailers and 6 reactions, with 2,208,228 views."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · competition",
+       "/king-intelligence/#competition"
+      ],
+      [
+       "KING Buzz · 2 Dec",
+       "/king-intelligence/daily.html?date=2026-12-02"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBuzz",
+    "#TuMilJaaye",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-02-ramayana-day-27",
+   "n": 4,
+   "date": "2026-12-02",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 28 · Box office",
+   "title": "Ramayana rises 23.9% on its fourth Tuesday and passes ₹1,865 crore worldwide",
+   "deck": "Nitesh Tiwari's film made ₹6.75 crore in India on its 27th day, taking its India net to ₹1,044.90 crore, as reported by Sacnilk.",
+   "img": "https://i.ytimg.com/vi/AYkPRN874m8/maxres1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=AYkPRN874m8",
+   "img_alt": "A frame from Ramayana: Rise of a Legend's new trailer",
+   "img_credit": "A frame from Ramayana: Rise of a Legend · New Trailer, Sony Pictures.",
+   "blocks": [
+    {
+     "p": "Ramayana made ₹6.75 crore net in India on Tuesday, its 27th day, up 23.9% from Monday's ₹5.45 crore, Sacnilk reports. The Hindi version brought in ₹4.75 crore of it from 6,084 shows, with Malayalam ₹70 lakh, Tamil ₹65 lakh, Kannada ₹50 lakh and Telugu ₹15 lakh. The film's India net now stands at ₹1,044.90 crore and its India gross at ₹1,247.75 crore."
+    },
+    {
+     "stats": [
+      [
+       "Day 27 · Tue 1 Dec",
+       "₹6.75 crore",
+       "India net, all languages, up 23.9%"
+      ],
+      [
+       "Hindi, day 27",
+       "₹4.75 crore",
+       "6,084 shows"
+      ],
+      [
+       "India net · 27 days",
+       "₹1,044.90 crore",
+       "Sacnilk"
+      ],
+      [
+       "India gross · 27 days",
+       "₹1,247.75 crore",
+       "Sacnilk"
+      ],
+      [
+       "Worldwide gross",
+       "₹1,865.75 crore",
+       "Sacnilk, updated 1 Dec 10:10 PM IST"
+      ],
+      [
+       "Footfalls so far",
+       "4,40,12,875",
+       "as reported by Sacnilk"
+      ]
+     ]
+    },
+    {
+     "p": "Overseas, the film added ₹3 crore on Tuesday for an overseas gross of ₹618 crore, by Sacnilk's estimates, which takes its worldwide gross to ₹1,865.75 crore. Its fourth week has brought ₹62.45 crore so far. Maatrubhumi opens on Friday, 4 December; KING follows on 24 December, in 22 days."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 27",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_27"
+      ],
+      [
+       "RAMAYANA to KING",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#BoxOffice",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-01-king-ludo-snapchat",
    "n": 1,
    "date": "2026-12-01",
@@ -10452,39 +10797,39 @@
   }
  ],
  "poll": {
-  "id": "phone-2026-12-01",
-  "q": "KING is now on Ludo King and Snapchat. What will you try first?",
+  "id": "forecast-2026-12-02",
+  "q": "Pinkvilla forecasts ₹40 crore on KING's first day. Where will it land?",
   "o": [
-   "The KING Lens on Snapchat",
-   "KING on Ludo King",
-   "Both, today",
-   "Saving it all for 24 December"
+   "Under ₹40 crore",
+   "₹40-60 crore",
+   "₹60-80 crore",
+   "Over ₹80 crore"
   ]
  },
  "beat": [
   {
-   "t": "KING on Ludo King and Snapchat",
-   "d": "Two Red Chillies tie-ins in one day.",
-   "img": "/assets/srk-daily/2026-12-01-king-ludo-snapchat.jpg",
-   "url": "?p=2026-12-01-king-ludo-snapchat"
+   "t": "KING: ₹40 cr day one?",
+   "d": "Pinkvilla's first forecast: ₹36-44 cr nett.",
+   "img": "https://i.ytimg.com/vi/M3mfut2RdHk/maxres2.jpg",
+   "url": "?p=2026-12-02-king-forecast"
   },
   {
-   "t": "Dangal's Christmas record",
-   "d": "₹387.38 cr net. Sacnilk asks if KING can beat it.",
-   "img": "https://i.ytimg.com/vi/Uu2QK9Z9X5E/maxres3.jpg",
-   "url": "?p=2026-12-01-christmas-record"
+   "t": "'Another one for the books'",
+   "d": "Kareena's Daddy Cool BTS with SRK.",
+   "img": "/assets/srk-daily/2026-12-02-daddy-cool-haseena.jpg",
+   "url": "?p=2026-12-02-daddy-cool-bts"
   },
   {
-   "t": "KING: 240.0M views",
-   "d": "Four official videos, 85.1M ahead of Ramayana's seven.",
-   "img": "https://i.ytimg.com/vi/M3mfut2RdHk/maxres1.jpg",
-   "url": "?p=2026-12-01-king-buzz"
+   "t": "KING: 244.9M views",
+   "d": "Four official videos, 89.7M ahead of Ramayana's seven.",
+   "img": "https://i.ytimg.com/vi/BPZkZpGMpXA/maxres3.jpg",
+   "url": "?p=2026-12-02-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,854.85 cr",
-   "d": "₹5.45 cr on its fourth Monday.",
-   "img": "https://i.ytimg.com/vi/1zip1rNaNYs/maxres1.jpg",
-   "url": "?p=2026-12-01-ramayana-day-26"
+   "t": "Ramayana: ₹1,865.75 cr",
+   "d": "₹6.75 cr on its fourth Tuesday, up 23.9%.",
+   "img": "https://i.ytimg.com/vi/AYkPRN874m8/maxres1.jpg",
+   "url": "?p=2026-12-02-ramayana-day-27"
   }
  ],
  "fanverse": {
