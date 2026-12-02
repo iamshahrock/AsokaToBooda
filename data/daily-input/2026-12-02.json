@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-02",
+ "record_id": "KING-2026-12-02",
+ "role": "DAILY UPDATE",
+ "metrics": [
+  {
+   "series_id": "king_title_reveal_views",
+   "value": 53866542,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-12-02 07:04 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_date_announcement_views",
+   "value": 33312675,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-12-02 07:04 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "doomsday_official_trailer_views",
+   "value": 92993483,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-12-02 07:04 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_tu_mil_jaaye_views",
+   "value": 116150691,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-12-02 07:04 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_daddy_cool_views",
+   "value": 41538651,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-12-02 07:04 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srk_instagram_posts",
+   "value": 7800000,
+   "unit": "Instagram #srk posts",
+   "source": "Instagram search box on /explore/, read 2026-12-02 07:08 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srkking_instagram_posts",
+   "value": 135000,
+   "unit": "Instagram #srkking posts",
+   "source": "Instagram search box on /explore/, read 2026-12-02 07:08 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_logged",
+   "value": 86,
+   "unit": "fan-made AI works about KING",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (86 works)",
+   "method": "public posts found and linked by the daily scan",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_views",
+   "value": 5661046,
+   "unit": "views",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (YouTube views re-read 24 Nov)",
+   "method": "sum of public view counts on the logged works that show views",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "iamsrk_instagram_followers",
+   "value": 48493246,
+   "unit": "followers",
+   "source": "https://www.instagram.com/iamsrk/ count from the profile's follower tooltip (48,493,246 as shown), read 2026-12-02 07:06 IST in the owner's signed-in browser",
+   "method": "count shown in the profile follower tooltip",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_public_observable_posts",
+   "value": null,
+   "unit": "posts",
+   "source": "No verified 2 Dec total located",
+   "method": "not reported",
+   "confidence": "unavailable",
+   "status": "missing"
+  }
+ ],
+ "topics": [
+  "Pinkvilla Predicts (1 Dec, 16:53 IST): KING's first-day forecast Rs 36-44 crore nett, pinpoint Rs 40 crore; Avengers: Doomsday Rs 95-110 crore (pinpoint Rs 100 crore) with Rs 65 crore in presales already; Maatrubhumi and Eetha about Rs 5 crore each",
+  "Kareena Kapoor Khan posted behind-the-scenes pictures from the Daddy Cool shoot with Shah Rukh Khan on Instagram on 1 Dec ('Another one for the books! 2009-2026', 'ZALZALLLLA BABY'); Hrithik Roshan commented 'Too good', as reported by Hindustan Times, India Today, NDTV and others",
+  "@RedChilliesEnt on X, 1 Dec 12:00 IST: 'One look at this haseena and we become crazy like fools!' (Daddy Cool, Kareena Kapoor Khan), 16,706 views by 07:15 IST on 2 Dec",
+  "Daddy Cool (KING Version) 41,538,651 YouTube views and 275,634 likes at 07:04 IST on 2 Dec (+2,601,071 in 24 hours)",
+  "KING's four official videos 244,868,559 at 07:04 IST (Title Reveal 53,866,542 + Date Announcement 33,312,675 + Tu Mil Jaaye 116,150,691 + Daddy Cool 41,538,651), +4,837,932 in 24 h",
+  "RAMAYANA to KING at 07:04 IST: KING's 4 official videos 244,868,559 vs Ramayana's 7 at 155,127,568 (KING +89,740,991; three-video gap +48,202,340)",
+  "Tu Mil Jaaye 116,150,691 (+2,140,648 in 24 h); Doomsday trailer 92,993,483 (+151,827); Doomsday final trailer 81,751,891, Hindi final trailer 22,738,830; Maatrubhumi 8 videos 177,010,500",
+  "Ramayana day 27 (Tue 1 Dec): Rs 6.75 crore India net (up 23.9%); 27 days Rs 1,044.90 crore net, Rs 1,247.75 crore India gross, Rs 1,865.75 crore worldwide (Sacnilk, updated 1 Dec 10:10 PM IST)",
+  "Press: 72 articles on 1 Dec found by 21 Google News searches (English and Hindi; 41 on Kareena's Daddy Cool BTS pictures, Pinkvilla's KING forecast, December release lists, Taapsee Pannu on a misquote)",
+  "X sweep (Top, since 1 Dec): 69 posts dated 1 Dec IST, 214,481 views; official handles not counted",
+  "YouTube: 59 KING videos posted 1 Dec found by 30 searches (6 reactions, 11 fan-made trailers labelled not official, 10 box-office talk), 2,208,228 views at reading",
+  "Instagram search: #srk 7.8M posts, #srkking 135K",
+  "@iamsrk Instagram 48,493,246 followers at 07:06 IST (2,482 fewer than on 1 Dec)"
+ ],
+ "notes": [
+  "YouTube read by Claude from the public watch pages at 07:04 IST; Instagram in the owner's session at 07:06-07:08 IST; X in the owner's Chrome at 07:10-07:15 IST.",
+  "Box office as reported by Sacnilk; forecast as published by Pinkvilla.",
+  "Posts are not people."
+ ]
+}
