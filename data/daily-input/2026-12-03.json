@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-03",
+ "record_id": "KING-2026-12-03",
+ "role": "DAILY UPDATE",
+ "metrics": [
+  {
+   "series_id": "king_title_reveal_views",
+   "value": 53942097,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-12-03 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_date_announcement_views",
+   "value": 33324930,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-12-03 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "doomsday_official_trailer_views",
+   "value": 93142710,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-12-03 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_tu_mil_jaaye_views",
+   "value": 118200956,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-12-03 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_daddy_cool_views",
+   "value": 44008691,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-12-03 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srk_instagram_posts",
+   "value": 7800000,
+   "unit": "Instagram #srk posts",
+   "source": "Instagram search box on /explore/, read 2026-12-03 07:17 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srkking_instagram_posts",
+   "value": 135000,
+   "unit": "Instagram #srkking posts",
+   "source": "Instagram search box on /explore/, read 2026-12-03 07:17 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_logged",
+   "value": 86,
+   "unit": "fan-made AI works about KING",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (86 works)",
+   "method": "public posts found and linked by the daily scan",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_views",
+   "value": 5661046,
+   "unit": "views",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (YouTube views re-read 24 Nov)",
+   "method": "sum of public view counts on the logged works that show views",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "iamsrk_instagram_followers",
+   "value": 48490598,
+   "unit": "followers",
+   "source": "https://www.instagram.com/iamsrk/ count from the profile's follower tooltip (48,490,598 as shown), read 2026-12-03 07:15 IST in the owner's signed-in browser",
+   "method": "count shown in the profile follower tooltip",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_public_observable_posts",
+   "value": null,
+   "unit": "posts",
+   "source": "No verified 3 Dec total located",
+   "method": "not reported",
+   "confidence": "unavailable",
+   "status": "missing"
+  }
+ ],
+ "topics": [
+  "KING's overseas advance bookings opened on 2 Dec 2026, through Phars Film, as reported first by Variety (exclusive, 2 Dec 12:10 IST); Phars Film chair Ahmad Golchin: 'Shah Rukh Khan's global appeal transcends borders, languages and generations'",
+  "@RedChilliesEnt on X, 2 Dec 12:52 IST: 'THE KINGDOM OPENS NOW ... OVERSEAS ADVANCE BOOKINGS OPEN NOW!', 56,783 views by 07:15 IST on 3 Dec; Phars Film's own post 45,086 views; Taran Adarsh's post 97,055 views",
+  "VOX Cinemas Oman listed KING at six locations, 18TC, Hindi with Arabic and English subtitles, as reported by Times of Oman (2 Dec); Sacnilk notes Phars Film reportedly paid a minimum guarantee of Rs 175 crore for overseas rights, and that Avengers: Doomsday and Dune: Part Three open in North America six days before KING",
+  "IMDb named Shah Rukh Khan its Most Popular Indian Star of 2026 (IMDbPro STARmeter), Deadline exclusive 2 Dec 10:00 IST; Sharvari No. 2, Ranveer Singh No. 3; Aditya Dhar tops directors. SRK: 'My relationship with the audience is perhaps the longest-running love story of my career'",
+  "KING's four official videos 249,476,674 at 07:03 IST (Title Reveal 53,942,097 + Date Announcement 33,324,930 + Tu Mil Jaaye 118,200,956 + Daddy Cool 44,008,691), +4,608,115 in 24 h",
+  "RAMAYANA to KING at 07:03 IST: KING's 4 official videos 249,476,674 vs Ramayana's 7 at 155,313,195 (KING +94,163,479; three-video gap +50,154,788)",
+  "Daddy Cool 44,008,691 (+2,470,040), 284,681 likes; Tu Mil Jaaye 118,200,956 (+2,050,265); Doomsday trailer 93,142,710 (+149,227); Doomsday final trailer 83,520,276, Hindi final trailer 23,801,470; Maatrubhumi 8 videos 178,087,880",
+  "Ramayana day 28 (Wed 2 Dec): Rs 5.05 crore India net (down 25.2%); 28 days Rs 1,049.95 crore net, Rs 1,253.70 crore India gross, Rs 1,874.20 crore worldwide (Sacnilk, updated 2 Dec 10:13 PM IST)",
+  "Press: 155 articles on 2 Dec found by 20 Google News searches (English and Hindi; 81 on the IMDb ranking, 36 on the overseas bookings)",
+  "X sweep (Top, since 2 Dec): 143 posts dated 2 Dec IST, 487,634 views; official handles not counted",
+  "YouTube: 106 KING videos posted 2 Dec found by 30 searches (26 box-office talk, 11 fan-made trailers labelled not official, 9 reactions), 476,680 views at reading",
+  "Instagram search: #srk 7.8M posts, #srkking 135K",
+  "@iamsrk Instagram 48,490,598 followers at 07:15 IST (2,648 fewer than on 2 Dec)"
+ ],
+ "notes": [
+  "YouTube read by Claude from the public watch pages at 07:03 IST; Instagram in the owner's session at 07:15-07:17 IST; X in the owner's Chrome at 07:05-07:15 IST.",
+  "Overseas bookings as reported by Variety, Times of Oman and Sacnilk; IMDb ranking as reported by Deadline; box office as reported by Sacnilk.",
+  "Posts are not people."
+ ]
+}

@@ -1663,6 +1663,15 @@
       "likes": 3115,
       "views": 45770
      }
+    },
+    {
+     "at": "2026-12-03T07:15:00+05:30",
+     "metrics": {
+      "replies": 71,
+      "reposts": 967,
+      "likes": 3186,
+      "views": 50998
+     }
     }
    ]
   },
@@ -1879,6 +1888,15 @@
       "likes": 1018,
       "views": 19639
      }
+    },
+    {
+     "at": "2026-12-03T07:15:00+05:30",
+     "metrics": {
+      "replies": 24,
+      "reposts": 339,
+      "likes": 1039,
+      "views": 20503
+     }
     }
    ]
   },
@@ -1898,6 +1916,35 @@
       "reposts": 243,
       "likes": 1224,
       "views": 16706
+     }
+    },
+    {
+     "at": "2026-12-03T07:15:00+05:30",
+     "metrics": {
+      "replies": 20,
+      "reposts": 268,
+      "likes": 1317,
+      "views": 19536
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-overseas-booking-180833-2026-12-02",
+   "release": "overseas-booking-2026-12-02",
+   "title": "THE KINGDOM OPENS NOW. The wait is over. The countdown begins. OVERSEAS ADVANCE BOOKINGS OPEN NOW! Get ready to witness KING rule the big screen. #KING is Ready to ROAR on 24.12.2026",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2128027052536180833",
+   "posted_at": "2026-12-02T12:52:40+05:30",
+   "readings": [
+    {
+     "at": "2026-12-03T07:15:00+05:30",
+     "metrics": {
+      "replies": 99,
+      "reposts": 818,
+      "likes": 2351,
+      "views": 56783
      }
     }
    ]

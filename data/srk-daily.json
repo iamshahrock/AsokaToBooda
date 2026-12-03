@@ -2,6 +2,356 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-03-king-overseas-bookings",
+   "n": 1,
+   "date": "2026-12-03",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 29 · Overseas",
+   "title": "KING opens overseas advance bookings, 22 days before release",
+   "deck": "Phars Film put tickets on sale in international markets on Wednesday, as reported first by Variety. Red Chillies announced it with 'THE KINGDOM OPENS NOW'; cinemas in Oman have already listed their Christmas Eve shows.",
+   "img": "/assets/srk-daily/2026-12-03-king-overseas.jpg",
+   "img_url": "https://x.com/RedChilliesEnt/status/2128027052536180833",
+   "img_alt": "Frames from Red Chillies' overseas bookings video: OVERSEAS, BOOKING, OPEN",
+   "img_credit": "Frames from Red Chillies Entertainment's video on X, 2 Dec 2026. Tap the picture to see the post.",
+   "blocks": [
+    {
+     "p": "Tickets for KING went on sale outside India on Wednesday, 2 December, 22 days before the film opens worldwide on Thursday, 24 December. Variety broke the news in an exclusive at 12:10 IST: Phars Film, the Dubai-based distributor handling the film's international theatrical release, has opened advance bookings across overseas markets."
+    },
+    {
+     "quote": {
+      "q": "Shah Rukh Khan's global appeal transcends borders, languages and generations.",
+      "by": "Ahmad Golchin, chair of Phars Film, to Variety, 2 Dec 2026"
+     }
+    },
+    {
+     "p": "Red Chillies Entertainment followed on X at 12:52 IST with a short video that spells out OVERSEAS, BOOKING, OPEN over shots of Shah Rukh Khan: 'THE KINGDOM OPENS NOW. The wait is over. The countdown begins.' It had 56,783 views by 07:15 IST on Thursday. Phars Film's own post had 45,086 views, and trade analyst Taran Adarsh's announcement 97,055, the most-viewed KING post of the day in our X search."
+    },
+    {
+     "stats": [
+      [
+       "Overseas bookings opened",
+       "2 Dec 2026",
+       "through Phars Film, as reported by Variety"
+      ],
+      [
+       "Days to KING",
+       "21",
+       "from 3 Dec"
+      ],
+      [
+       "Red Chillies' post",
+       "56,783 views",
+       "2,351 likes, 818 reposts on X"
+      ],
+      [
+       "Taran Adarsh's post",
+       "97,055 views",
+       "most-viewed KING post, 2 Dec"
+      ],
+      [
+       "Articles on the bookings",
+       "36",
+       "of 155 on KING and SRK, 2 Dec"
+      ],
+      [
+       "India advance booking",
+       "Not open yet",
+       "trailer not out yet"
+      ]
+     ]
+    },
+    {
+     "h": "First shows on the board"
+    },
+    {
+     "p": "In Oman, VOX Cinemas has listed KING at six locations in Muscat, Nizwa and Sohar, with shows from early morning to midnight, MAX screens among them, in Hindi with Arabic and English subtitles, Times of Oman reported. The listing carries an 18TC classification."
+    },
+    {
+     "p": "Sacnilk points to the scale of what is riding on the overseas run. Pathaan made about ₹397.50 crore overseas in 2023 and Jawan about ₹400 crore, it notes, and Phars Film is reported to have paid a minimum guarantee of ₹175 crore for KING's overseas rights. It also flags the competition: Avengers: Doomsday and Dune: Part Three open in North American cinemas six days before KING. A full overseas advance figure is not yet available, Sacnilk adds."
+    },
+    {
+     "p": "Fan accounts on X spent the afternoon posting early ticket counts from the UK and the US, and fan clubs began announcing first-day celebrations. Of 143 KING posts dated 2 December that our X search read, the bookings were the most-discussed subject."
+    },
+    {
+     "links": [
+      [
+       "Variety · KING opens overseas advance bookings",
+       "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/"
+      ],
+      [
+       "Red Chillies Entertainment on X",
+       "https://x.com/RedChilliesEnt/status/2128027052536180833"
+      ],
+      [
+       "Times of Oman · Oman showtimes",
+       "https://timesofoman.com/article/179848-shah-rukh-khans-king-gets-oman-showtimes-more-than-three-weeks-before-release"
+      ],
+      [
+       "Sacnilk · overseas advance bookings",
+       "https://www.sacnilk.com/news/shah-rukh-khans-king-begins-overseas-advance-bookings-amid-massive-christmas-box-office-expectations"
+      ],
+      [
+       "KING Buzz · 3 Dec",
+       "/king-intelligence/daily.html?date=2026-12-03"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#ShahRukhKhan",
+    "#AdvanceBooking",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-03-imdb-most-popular",
+   "n": 2,
+   "date": "2026-12-03",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 29 · The ranking",
+   "title": "IMDb names Shah Rukh Khan its Most Popular Indian Star of 2026",
+   "deck": "The annual list, built from IMDbPro's STARmeter page views, puts him ahead of Sharvari, Ranveer Singh, Yash and Ranbir Kapoor. 'While the films may be mine, the love has always been theirs,' he said.",
+   "img": "https://i.ytimg.com/vi/1ayptH3h8Ng/maxresdefault.jpg",
+   "img_url": "https://www.youtube.com/watch?v=1ayptH3h8Ng",
+   "img_alt": "IMDb's Most Popular Indian Stars of 2026 video",
+   "img_credit": "IMDb's video 'Most Popular Indian Stars of 2026', on YouTube.",
+   "blocks": [
+    {
+     "p": "Shah Rukh Khan is IMDb's Most Popular Indian Star of 2026, the site announced on Wednesday, in a list first reported by Deadline at 10:00 IST. He tops it in a year in which he has had no new release; his last film came out in December 2023. Aditya Dhar heads IMDb's list of directors, followed by Nitesh Tiwari."
+    },
+    {
+     "stats": [
+      [
+       "No. 1",
+       "Shah Rukh Khan",
+       "IMDb's Most Popular Indian Stars of 2026"
+      ],
+      [
+       "No. 2",
+       "Sharvari",
+       ""
+      ],
+      [
+       "No. 3",
+       "Ranveer Singh",
+       ""
+      ],
+      [
+       "No. 4 and 5",
+       "Yash, Ranbir Kapoor",
+       ""
+      ],
+      [
+       "Top director",
+       "Aditya Dhar",
+       "Nitesh Tiwari at No. 2"
+      ],
+      [
+       "Articles on the ranking",
+       "81",
+       "on 2 Dec, the most of any SRK story"
+      ]
+     ]
+    },
+    {
+     "p": "The lists are based on IMDbPro's STARmeter ranking, which counts the unique page views each name receives on IMDb, Deadline reported. Deadline also reports that the site draws more than 250 million visitors a month."
+    },
+    {
+     "quote": {
+      "q": "My relationship with the audience is perhaps the longest-running love story of my career.",
+      "by": "Shah Rukh Khan, as reported by Deadline, 2 Dec 2026"
+     }
+    },
+    {
+     "p": "He tied the honour to KING. 'With King coming out this Christmas, I hope I can give them the reason to smile, cheer and return the love,' he said in the same statement. Yaminie Patodia, Head of IMDb India, said this year's lists bring together talent from Hindi, Kannada, Malayalam, Tamil and Telugu cinema."
+    },
+    {
+     "p": "The ranking was the day's biggest SRK story by count: 81 of the 155 articles on KING and Shah Rukh Khan that our searches found on Wednesday, in English and Hindi. Hindustan Times framed it against the year's ₹1,000-crore hits for Ranbir Kapoor, Ranveer Singh and Yash."
+    },
+    {
+     "links": [
+      [
+       "Deadline · India's top star in IMDb's annual ranking",
+       "https://deadline.com/2026/12/shah-rukh-khan-top-india-top-star-imdbpro-starmeter-1237236788/"
+      ],
+      [
+       "IMDb on YouTube · Most Popular Indian Stars of 2026",
+       "https://www.youtube.com/watch?v=1ayptH3h8Ng"
+      ],
+      [
+       "Sacnilk · IMDbPro STARmeter ranking",
+       "https://www.sacnilk.com/news/superstar-shah-rukh-khan-tops-imdbpro-starmeter-ranking-ahead-of-kings-christmas-release"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#ShahRukhKhan",
+    "#IMDb",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-03-king-buzz",
+   "n": 3,
+   "date": "2026-12-03",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 29 · KING Buzz",
+   "title": "KING's four official videos reach 249.5 million views, 94.2 million ahead of Ramayana's seven",
+   "deck": "Daddy Cool passed 44 million. On the three videos compared since November, KING's lead over Ramayana passed 50 million.",
+   "img": "https://i.ytimg.com/vi/Uu2QK9Z9X5E/maxres1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "img_alt": "A frame from KING's Title Reveal",
+   "img_credit": "A frame from KING | Title Reveal, Red Chillies Entertainment.",
+   "blocks": [
+    {
+     "p": "KING's official videos on YouTube stood at 249,476,674 views at 07:03 IST on Thursday, up 4,608,115 in 24 hours: Title Reveal 53,942,097, Date Announcement 33,324,930, Tu Mil Jaaye 118,200,956 and Daddy Cool 44,008,691. Ramayana's seven official videos stood at 155,313,195, so KING leads by 94,163,479, up from 89,740,991 a day earlier. Counting only the three KING videos compared until 27 November, the lead passed 50 million: 50,154,788."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "249,476,674",
+       "read 3 Dec 07:03 IST"
+      ],
+      [
+       "MAATRUBHUMI · 8 videos",
+       "178,087,880",
+       "opens 4 Dec"
+      ],
+      [
+       "RAMAYANA · 7 videos",
+       "155,313,195",
+       "in cinemas since 5 Nov"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "93,142,710",
+       "final trailer 83,520,276"
+      ],
+      [
+       "Daddy Cool",
+       "44,008,691",
+       "+2,470,040 in 24 hours; 284,681 likes"
+      ],
+      [
+       "@iamsrk on Instagram",
+       "48,490,598",
+       "followers, read 07:15 IST"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye added 2,050,265 views in 24 hours to 118,200,956 and leads the Doomsday official trailer by 25,058,246. The Doomsday trailer is 5,875,683 views ahead of KING's two teasers. Marvel's final trailer for Doomsday reached 83,520,276 views and its Hindi version 23,801,470. Maatrubhumi, which opens on Friday, has 178,087,880 across its eight official videos."
+    },
+    {
+     "p": "Shah Rukh Khan's Instagram account showed 48,490,598 followers, 2,648 fewer than on Wednesday. The #srk hashtag showed 7.8 million posts and #srkking 135,000. Our X search of Wednesday's posts on KING read 143 posts with 487,634 views between them, not counting the official accounts, more than twice Tuesday's 214,481. Our YouTube searches found 106 new videos about KING posted that day, 26 of them box-office talk and 11 fan-made trailers, with 476,680 views."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · competition",
+       "/king-intelligence/#competition"
+      ],
+      [
+       "KING Buzz · 3 Dec",
+       "/king-intelligence/daily.html?date=2026-12-03"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBuzz",
+    "#TuMilJaaye",
+    "#DaddyCool",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-03-ramayana-day-28",
+   "n": 4,
+   "date": "2026-12-03",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 29 · Box office",
+   "title": "Ramayana makes ₹5.05 crore on its fourth Wednesday and passes ₹1,874 crore worldwide",
+   "deck": "Nitesh Tiwari's film is at ₹1,049.95 crore net in India after 28 days, as reported by Sacnilk.",
+   "img": "https://i.ytimg.com/vi/YleIZgpTF6w/maxres1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=YleIZgpTF6w",
+   "img_alt": "A frame from Ramayana's Rama video",
+   "img_credit": "A frame from Rama, World Of Ramayana.",
+   "blocks": [
+    {
+     "p": "Ramayana made ₹5.05 crore net in India on Wednesday, its 28th day, down 25.2% from Tuesday's ₹6.75 crore, Sacnilk reports. The Hindi version brought in ₹3.25 crore of it, with Malayalam ₹65 lakh, Tamil ₹60 lakh, Kannada ₹45 lakh and Telugu ₹10 lakh, from 7,851 shows. The film's India net now stands at ₹1,049.95 crore and its India gross at ₹1,253.70 crore."
+    },
+    {
+     "stats": [
+      [
+       "Day 28 · Wed 2 Dec",
+       "₹5.05 crore",
+       "India net, all languages, down 25.2%"
+      ],
+      [
+       "Hindi, day 28",
+       "₹3.25 crore",
+       "Sacnilk"
+      ],
+      [
+       "India net · 28 days",
+       "₹1,049.95 crore",
+       "Sacnilk"
+      ],
+      [
+       "India gross · 28 days",
+       "₹1,253.70 crore",
+       "Sacnilk"
+      ],
+      [
+       "Worldwide gross",
+       "₹1,874.20 crore",
+       "Sacnilk, updated 2 Dec 10:13 PM IST"
+      ],
+      [
+       "Footfalls so far",
+       "4,42,86,562",
+       "as reported by Sacnilk"
+      ]
+     ]
+    },
+    {
+     "p": "By Sacnilk's estimates the film has grossed ₹620.50 crore overseas. Maatrubhumi and Eetha open on Friday, 4 December, the first new Hindi releases to take screens from Ramayana this month; Avengers: Doomsday follows on 17 December and KING on 24 December, in 21 days."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 28",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_28"
+      ],
+      [
+       "RAMAYANA to KING",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#BoxOffice",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-02-king-forecast",
    "n": 1,
    "date": "2026-12-02",
@@ -10797,39 +11147,39 @@
   }
  ],
  "poll": {
-  "id": "forecast-2026-12-02",
-  "q": "Pinkvilla forecasts ₹40 crore on KING's first day. Where will it land?",
+  "id": "overseas-2026-12-03",
+  "q": "KING's overseas bookings are open. Where will you watch it first?",
   "o": [
-   "Under ₹40 crore",
-   "₹40-60 crore",
-   "₹60-80 crore",
-   "Over ₹80 crore"
+   "India, first day first show",
+   "Overseas, as soon as it opens",
+   "Later in the first week",
+   "On the big screen, but no rush"
   ]
  },
  "beat": [
   {
-   "t": "KING: ₹40 cr day one?",
-   "d": "Pinkvilla's first forecast: ₹36-44 cr nett.",
-   "img": "https://i.ytimg.com/vi/M3mfut2RdHk/maxres2.jpg",
-   "url": "?p=2026-12-02-king-forecast"
+   "t": "The kingdom opens",
+   "d": "KING's overseas bookings go live.",
+   "img": "/assets/srk-daily/2026-12-03-king-overseas.jpg",
+   "url": "?p=2026-12-03-king-overseas-bookings"
   },
   {
-   "t": "'Another one for the books'",
-   "d": "Kareena's Daddy Cool BTS with SRK.",
-   "img": "/assets/srk-daily/2026-12-02-daddy-cool-haseena.jpg",
-   "url": "?p=2026-12-02-daddy-cool-bts"
+   "t": "IMDb's No. 1",
+   "d": "SRK is the Most Popular Indian Star of 2026.",
+   "img": "https://i.ytimg.com/vi/1ayptH3h8Ng/maxresdefault.jpg",
+   "url": "?p=2026-12-03-imdb-most-popular"
   },
   {
-   "t": "KING: 244.9M views",
-   "d": "Four official videos, 89.7M ahead of Ramayana's seven.",
-   "img": "https://i.ytimg.com/vi/BPZkZpGMpXA/maxres3.jpg",
-   "url": "?p=2026-12-02-king-buzz"
+   "t": "KING: 249.5M views",
+   "d": "Four official videos, 94.2M ahead of Ramayana's seven.",
+   "img": "https://i.ytimg.com/vi/Uu2QK9Z9X5E/maxres1.jpg",
+   "url": "?p=2026-12-03-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,865.75 cr",
-   "d": "₹6.75 cr on its fourth Tuesday, up 23.9%.",
-   "img": "https://i.ytimg.com/vi/AYkPRN874m8/maxres1.jpg",
-   "url": "?p=2026-12-02-ramayana-day-27"
+   "t": "Ramayana: ₹1,874 cr",
+   "d": "Day 28: ₹5.05 cr in India.",
+   "img": "https://i.ytimg.com/vi/YleIZgpTF6w/maxres1.jpg",
+   "url": "?p=2026-12-03-ramayana-day-28"
   }
  ],
  "fanverse": {
