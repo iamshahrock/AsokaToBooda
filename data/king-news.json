@@ -1,35 +1,60 @@
 {
  "about": "Top of /king-intelligence/: the latest KING news (owner, 27 Oct 2026) and every official KING release by Shah Rukh Khan / Red Chillies Entertainment. Video views are read live from the daily ledger (series_id). Update 'latest' when a new official asset drops. Posters on Instagram have no public view count: shown as N/A, never estimated.",
  "latest": {
-  "date": "2026-12-02",
-  "kicker": "News · Box office forecast",
-  "headline": "Pinkvilla forecasts a ₹40 crore first day for KING",
-  "deck": "Pinkvilla's first tracking of KING (1 Dec) puts its opening at ₹36-44 crore nett, with the trailer expected in a week or two. Kareena Kapoor Khan shared Daddy Cool BTS pictures with SRK the same day; Daddy Cool reached 41,538,651 views by 07:04 IST on 2 Dec, and KING's four official videos 244,868,559.",
-  "quote": "If the trailer manages to sell the film right, there is potential for significant upside.",
-  "quote_by": "Pinkvilla Predicts, 1 Dec 2026",
-  "image": "/assets/srk-daily/2026-12-02-daddy-cool-haseena.jpg",
-  "image_alt": "Kareena Kapoor Khan in a red gown in Daddy Cool",
-  "image_credit": "Red Chillies Entertainment on X, 1 Dec 2026",
+  "date": "2026-12-03",
+  "kicker": "News · Overseas bookings",
+  "headline": "KING opens overseas advance bookings, 22 days before release",
+  "deck": "Phars Film put KING's tickets on sale in international markets on 2 Dec, as reported first by Variety; Red Chillies announced it on X at 12:52 IST ('THE KINGDOM OPENS NOW'). The same day IMDb named Shah Rukh Khan its Most Popular Indian Star of 2026. KING's four official videos reached 249,476,674 YouTube views by 07:03 IST on 3 Dec.",
+  "quote": "My relationship with the audience is perhaps the longest-running love story of my career.",
+  "quote_by": "Shah Rukh Khan, on IMDb's ranking, as reported by Deadline, 2 Dec 2026",
+  "image": "/assets/srk-daily/2026-12-03-king-overseas.jpg",
+  "image_alt": "Frames from Red Chillies' overseas bookings video: OVERSEAS, BOOKING, OPEN",
+  "image_credit": "Frames from Red Chillies Entertainment's post on X, 2 Dec 2026",
   "sources": [
    {
-    "name": "SRK DAILY · Issue 28",
-    "url": "/srk-daily/?p=2026-12-02-king-forecast"
+    "name": "SRK DAILY · Issue 29",
+    "url": "/srk-daily/?p=2026-12-03-king-overseas-bookings"
    },
    {
-    "name": "Pinkvilla Predicts",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/pinkvilla-predicts-first-day-box-office-forecast-for-shah-rukh-khans-king-final-update-of-maatrubhumi-and-eetha-1406740"
+    "name": "Variety",
+    "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/"
    },
    {
-    "name": "Red Chillies on X · Daddy Cool",
-    "url": "https://x.com/RedChilliesEnt/status/2127651540311962060"
+    "name": "Red Chillies on X",
+    "url": "https://x.com/RedChilliesEnt/status/2128027052536180833"
    },
    {
-    "name": "KING Buzz · 2 Dec",
-    "url": "/king-intelligence/daily.html?date=2026-12-02"
+    "name": "Deadline · IMDb ranking",
+    "url": "https://deadline.com/2026/12/shah-rukh-khan-top-india-top-star-imdbpro-starmeter-1237236788/"
+   },
+   {
+    "name": "KING Buzz · 3 Dec",
+    "url": "/king-intelligence/daily.html?date=2026-12-03"
    }
   ]
  },
  "releases": [
+  {
+   "date": "2026-12-02",
+   "time": "12:52 IST",
+   "type": "Bookings",
+   "title": "Overseas advance bookings open · 'THE KINGDOM OPENS NOW'",
+   "by": "Red Chillies Entertainment · Phars Film",
+   "platform": "X",
+   "thumb": "/assets/srk-daily/2026-12-03-king-overseas.jpg",
+   "links": [
+    {
+     "name": "X",
+     "url": "https://x.com/RedChilliesEnt/status/2128027052536180833"
+    },
+    {
+     "name": "Phars Film on X",
+     "url": "https://x.com/PharsFilm/status/2128021417107333262"
+    }
+   ],
+   "release": "overseas-booking-2026-12-02",
+   "note": "Phars Film handles KING's international theatrical release; first reported by Variety, 2 Dec 2026"
+  },
   {
    "date": "2026-11-30",
    "time": "17:01 IST",
