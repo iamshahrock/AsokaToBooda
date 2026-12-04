@@ -5312,6 +5312,132 @@
         "Overseas bookings as reported by Variety, Times of Oman and Sacnilk; IMDb ranking as reported by Deadline; box office as reported by Sacnilk.",
         "Posts are not people."
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "record_id": "KING-2026-12-04",
+      "role": "DAILY UPDATE",
+      "metrics": [
+        {
+          "series_id": "king_title_reveal_views",
+          "value": 54016553,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-12-04 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_date_announcement_views",
+          "value": 33338727,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-12-04 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "doomsday_official_trailer_views",
+          "value": 93292889,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-12-04 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_tu_mil_jaaye_views",
+          "value": 120143143,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-12-04 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_daddy_cool_views",
+          "value": 45965102,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-12-04 07:03 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "srk_instagram_posts",
+          "value": 7800000,
+          "unit": "Instagram #srk posts",
+          "source": "Instagram search box on /explore/, read 2026-12-04 07:11 IST",
+          "method": "post count as displayed by Instagram search (rounded)",
+          "confidence": "rounded public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "srkking_instagram_posts",
+          "value": 135000,
+          "unit": "Instagram #srkking posts",
+          "source": "Instagram search box on /explore/, read 2026-12-04 07:11 IST",
+          "method": "post count as displayed by Instagram search (rounded)",
+          "confidence": "rounded public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "fan_ai_works_logged",
+          "value": 86,
+          "unit": "fan-made AI works about KING",
+          "source": "data/ai-creator-log.json as of 2026-11-24 (86 works)",
+          "method": "public posts found and linked by the daily scan",
+          "confidence": "verified/linked",
+          "status": "usable"
+        },
+        {
+          "series_id": "fan_ai_works_views",
+          "value": 5661046,
+          "unit": "views",
+          "source": "data/ai-creator-log.json as of 2026-11-24 (YouTube views re-read 24 Nov)",
+          "method": "sum of public view counts on the logged works that show views",
+          "confidence": "verified/linked",
+          "status": "usable"
+        },
+        {
+          "series_id": "iamsrk_instagram_followers",
+          "value": 48487736,
+          "unit": "followers",
+          "source": "https://www.instagram.com/iamsrk/ count from the profile's follower tooltip (48,487,736 as shown), read 2026-12-04 07:09 IST in the owner's signed-in browser",
+          "method": "count shown in the profile follower tooltip",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_public_observable_posts",
+          "value": null,
+          "unit": "posts",
+          "source": "No verified 4 Dec total located",
+          "method": "not reported",
+          "confidence": "unavailable",
+          "status": "missing"
+        }
+      ],
+      "topics": [
+        "Over 1 lakh Shah Rukh Khan fans plan to buy KING tickets for its first day, 24 Dec, with WhatsApp groups per city, fan coupons with food and drinks, crackers and dhols, as reported by Bollywood Hungama (3 Dec 09:30 IST, from a source); 1.5 lakh+ fans did so for Pathaan, Jawan and Dunki in 2023. Bollywood Hungama's X post 104,366 views by 07:10 IST on 4 Dec",
+        "KING overseas pre-sales: $24,507 (about Rs 22.81 lakh) clean from 1,728 tickets, 1,340 shows, 239 locations, eight markets; day 1 $11,735 (47.88%); UK + USA 72.21%; $88.5K with blocked seats from 6,484 tickets (Koimoi, 3 Dec 7:35 PM IST). UK first four hours £2,052, ahead of Dhurandhar: The Revenge £1,850, Pathaan £1,800, Jawan £1,650, Ramayana £1,620 (MensXP)",
+        "@RedChilliesEnt on X, 3 Dec 15:01 IST: 'King x Bewakoof, Coming Soon', a merchandise tie-up teased with a dripping red crown card, 70,640 views by 07:13 IST on 4 Dec; also a Daddy Cool short at 12:02 IST, 18,387 views",
+        "Kabhi Khushi Kabhie Gham returns to cinemas on 11 Dec for its 25th anniversary (Dharma Productions on X, 3 Dec 11:02 IST, 72,030 views); SRK in Udaipur with his family (Amritpal Singh Bindra's 40th birthday, as reported by India Today)",
+        "KING's four official videos 253,463,525 at 07:03 IST (Title Reveal 54,016,553 + Date Announcement 33,338,727 + Tu Mil Jaaye 120,143,143 + Daddy Cool 45,965,102), +3,986,851 in 24 h",
+        "RAMAYANA to KING at 07:03 IST: KING's 4 official videos 253,463,525 vs Ramayana's 7 at 155,489,786 (KING +97,973,739; three-video gap +52,008,637)",
+        "Daddy Cool 45,965,102 (+1,956,411), 292,882 likes; Tu Mil Jaaye 120,143,143 (+1,942,187); Koimoi: No. 1 and No. 2 on Ormax Heartbeats' Top 5 Songs of the Week. Doomsday trailer 93,292,889 (+150,179); final trailer 85,218,737, Hindi final trailer 24,830,576; Maatrubhumi 8 videos 179,134,316 (opens 4 Dec)",
+        "Ramayana day 29 (Thu 3 Dec): Rs 4.50 crore India net (down 9.1% on day 28's revised Rs 4.95 crore); 29 days Rs 1,054.35 crore net, Rs 1,258.95 crore India gross, Rs 1,881.45 crore worldwide (Sacnilk, updated 3 Dec 10:22 PM IST)",
+        "Press: 140 articles on 3 Dec found by 20 Google News searches (English and Hindi; 28 on the overseas bookings, 21 on the K3G re-release, 21 on Udaipur, 19 on the IMDb ranking, 19 on the first-day fan plan)",
+        "X sweep (Top, since 3 Dec): 133 posts dated 3 Dec IST, 466,929 views; official handles not counted",
+        "YouTube: 87 KING videos posted 3 Dec found by 30 searches (33 box-office talk, 5 fan-made trailers labelled not official, 7 reactions), 539,162 views at reading",
+        "Instagram search: #srk 7.8M posts, #srkking 135K",
+        "@iamsrk Instagram 48,487,736 followers at 07:09 IST (2,862 fewer than on 3 Dec)"
+      ],
+      "notes": [
+        "YouTube read by Claude from the public watch pages at 07:03 IST; Instagram in the owner's session at 07:09-07:11 IST; X in the owner's Chrome at 07:05-07:13 IST.",
+        "Fan plans as reported by Bollywood Hungama; overseas pre-sales as reported by Koimoi and MensXP; box office as reported by Sacnilk.",
+        "Posts are not people."
+      ]
     }
   ],
   "source_rules": {
