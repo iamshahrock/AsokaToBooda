@@ -1624,6 +1624,17 @@
         "facebook": 0
       },
       "method": "daily web scan + fan submissions (no pending submissions; 8 searches across YouTube/Instagram/X/Facebook, #KingsLairs and Daddy Cool AI returned only news and fact-checks about the May 2026 AI leak clip and the Dec 2025 SRK-Deepika fake song clip, plus unrelated 'Kings' pages; no YouTube/Instagram/X/Facebook post URLs returned; no new dated fan AI posts)"
+    },
+    {
+      "day": "2026-12-04",
+      "new": 0,
+      "platforms": {
+        "youtube": 0,
+        "instagram": 0,
+        "x": 0,
+        "facebook": 0
+      },
+      "method": "daily web scan + fan submissions (no pending submissions; 7 searches across YouTube/Instagram/X/Facebook, #KingsLairs and Daddy Cool AI returned mostly news and fact-checks about the May 2026 AI leak clip and the Dec 2025 SRK-Deepika fake song clip; 2 unlogged YouTube candidates (XFjkcXvaoIg 'KING - Official AI Movie Trailer', ys_leDQarVM short) could not be confirmed: oEmbed and watch pages unreachable from this run, so channel unknown and not added)"
     }
   ],
   "reviewed": []
