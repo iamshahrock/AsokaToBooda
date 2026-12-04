@@ -1672,6 +1672,15 @@
       "likes": 3186,
       "views": 50998
      }
+    },
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 71,
+      "reposts": 961,
+      "likes": 3187,
+      "views": 52350
+     }
     }
    ]
   },
@@ -1772,6 +1781,15 @@
       "likes": 1045,
       "views": 10198
      }
+    },
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 16,
+      "reposts": 309,
+      "likes": 1323,
+      "views": 16218
+     }
     }
    ]
   },
@@ -1800,6 +1818,15 @@
       "reposts": 328,
       "likes": 1787,
       "views": 21426
+     }
+    },
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 18,
+      "reposts": 324,
+      "likes": 1793,
+      "views": 21892
      }
     }
    ]
@@ -1830,6 +1857,15 @@
       "likes": 1291,
       "views": 56560
      }
+    },
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 30,
+      "reposts": 354,
+      "likes": 1305,
+      "views": 57500
+     }
     }
    ]
   },
@@ -1858,6 +1894,15 @@
       "reposts": 461,
       "likes": 2071,
       "views": 21397
+     }
+    },
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 32,
+      "reposts": 468,
+      "likes": 2103,
+      "views": 22444
      }
     }
    ]
@@ -1897,6 +1942,15 @@
       "likes": 1039,
       "views": 20503
      }
+    },
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 24,
+      "reposts": 337,
+      "likes": 1042,
+      "views": 20850
+     }
     }
    ]
   },
@@ -1926,6 +1980,15 @@
       "likes": 1317,
       "views": 19536
      }
+    },
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 20,
+      "reposts": 262,
+      "likes": 1320,
+      "views": 20049
+     }
     }
    ]
   },
@@ -1945,6 +2008,55 @@
       "reposts": 818,
       "likes": 2351,
       "views": 56783
+     }
+    },
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 104,
+      "reposts": 864,
+      "likes": 2580,
+      "views": 63843
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-daddy-cool-short-609989-2026-12-03",
+   "release": "daddy-cool-2026-11-27",
+   "title": "Too COOL to miss! Daddy Cool (King version) song out now! #KING in cinemas on 24.12.26",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2128376694956609989",
+   "posted_at": "2026-12-03T12:02:02+05:30",
+   "readings": [
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 49,
+      "reposts": 260,
+      "likes": 1412,
+      "views": 18387
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-bewakoof-836722-2026-12-03",
+   "release": "bewakoof-2026-12-03",
+   "title": "Make way for the KING. King x Bewakoof, Coming Soon... Want to be the first to know? #KING in cinemas on 24.12.26",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2128421875277836722",
+   "posted_at": "2026-12-03T15:01:33+05:30",
+   "readings": [
+    {
+     "at": "2026-12-04T07:13:00+05:30",
+     "metrics": {
+      "replies": 82,
+      "reposts": 513,
+      "likes": 2286,
+      "views": 70640
      }
     }
    ]

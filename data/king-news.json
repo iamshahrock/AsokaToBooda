@@ -1,39 +1,56 @@
 {
  "about": "Top of /king-intelligence/: the latest KING news (owner, 27 Oct 2026) and every official KING release by Shah Rukh Khan / Red Chillies Entertainment. Video views are read live from the daily ledger (series_id). Update 'latest' when a new official asset drops. Posters on Instagram have no public view count: shown as N/A, never estimated.",
  "latest": {
-  "date": "2026-12-03",
-  "kicker": "News · Overseas bookings",
-  "headline": "KING opens overseas advance bookings, 22 days before release",
-  "deck": "Phars Film put KING's tickets on sale in international markets on 2 Dec, as reported first by Variety; Red Chillies announced it on X at 12:52 IST ('THE KINGDOM OPENS NOW'). The same day IMDb named Shah Rukh Khan its Most Popular Indian Star of 2026. KING's four official videos reached 249,476,674 YouTube views by 07:03 IST on 3 Dec.",
-  "quote": "My relationship with the audience is perhaps the longest-running love story of my career.",
-  "quote_by": "Shah Rukh Khan, on IMDb's ranking, as reported by Deadline, 2 Dec 2026",
-  "image": "/assets/srk-daily/2026-12-03-king-overseas.jpg",
-  "image_alt": "Frames from Red Chillies' overseas bookings video: OVERSEAS, BOOKING, OPEN",
-  "image_credit": "Frames from Red Chillies Entertainment's post on X, 2 Dec 2026",
+  "date": "2026-12-04",
+  "kicker": "News · Fans",
+  "headline": "Over one lakh fans to buy KING tickets for its first day, Bollywood Hungama reports",
+  "deck": "Shah Rukh Khan's fan clubs are organising city by city for 24 December, a source told Bollywood Hungama on 3 Dec. Overseas, KING's first pre-sales stood at $24,507 from 1,728 tickets by Thursday evening, as reported by Koimoi. KING's four official videos reached 253,463,525 YouTube views by 07:03 IST on 4 Dec.",
+  "quote": "It's easily the biggest orchestrated fan event of India.",
+  "quote_by": "A source, to Bollywood Hungama, 3 Dec 2026",
+  "image": "/assets/srk-daily/2026-12-04-king-fans.jpg",
+  "image_alt": "Bollywood Hungama's picture for its report on KING's first-day fan shows",
+  "image_credit": "Picture: Bollywood Hungama",
   "sources": [
    {
-    "name": "SRK DAILY · Issue 29",
-    "url": "/srk-daily/?p=2026-12-03-king-overseas-bookings"
+    "name": "SRK DAILY · Issue 30",
+    "url": "/srk-daily/?p=2026-12-04-king-fans-first-day"
    },
    {
-    "name": "Variety",
-    "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/"
+    "name": "Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khan-mania-returns-with-king-over-1-lakh-fans-come-together-for-first-day-shows-across-india/"
    },
    {
-    "name": "Red Chillies on X",
-    "url": "https://x.com/RedChilliesEnt/status/2128027052536180833"
+    "name": "Koimoi · overseas advance booking",
+    "url": "https://www.koimoi.com/box-office/king-overseas-advance-booking-breakdown-shah-rukh-khans-christmas-biggie-earns-24-5k-in-a-few-hours-uk-usa-drive-72-21-of-massive-pre-sales/"
    },
    {
-    "name": "Deadline · IMDb ranking",
-    "url": "https://deadline.com/2026/12/shah-rukh-khan-top-india-top-star-imdbpro-starmeter-1237236788/"
+    "name": "Red Chillies on X · King x Bewakoof",
+    "url": "https://x.com/RedChilliesEnt/status/2128421875277836722"
    },
    {
-    "name": "KING Buzz · 3 Dec",
-    "url": "/king-intelligence/daily.html?date=2026-12-03"
+    "name": "KING Buzz · 4 Dec",
+    "url": "/king-intelligence/daily.html?date=2026-12-04"
    }
   ]
  },
  "releases": [
+  {
+   "date": "2026-12-03",
+   "time": "15:01 IST",
+   "type": "Merch",
+   "title": "King x Bewakoof · 'Coming Soon'",
+   "by": "Red Chillies Entertainment · Bewakoof",
+   "platform": "X",
+   "thumb": "/assets/king-news/2026-12-03-rce-bewakoof.jpg",
+   "links": [
+    {
+     "name": "X",
+     "url": "https://x.com/RedChilliesEnt/status/2128421875277836722"
+    }
+   ],
+   "release": "bewakoof-2026-12-03",
+   "note": "A merchandise tie-up teased with a dripping red crown card; no products shown yet"
+  },
   {
    "date": "2026-12-02",
    "time": "12:52 IST",
