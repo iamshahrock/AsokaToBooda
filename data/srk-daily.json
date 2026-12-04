@@ -2,6 +2,344 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-04-king-fans-first-day",
+   "n": 1,
+   "date": "2026-12-04",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 30 · Fans",
+   "title": "Over one lakh fans to buy KING tickets for its first day, Bollywood Hungama reports",
+   "deck": "Shah Rukh Khan's fan clubs are organising city by city for 24 December, a source told the portal. Overseas, KING's first pre-sales passed $24,500 within hours, Koimoi reports.",
+   "img": "/assets/srk-daily/2026-12-04-king-fans.jpg",
+   "img_url": "https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khan-mania-returns-with-king-over-1-lakh-fans-come-together-for-first-day-shows-across-india/",
+   "img_alt": "Bollywood Hungama's picture for its report on KING's first-day fan shows",
+   "img_credit": "Picture: Bollywood Hungama. Tap it to read their report.",
+   "blocks": [
+    {
+     "p": "Shah Rukh Khan's fan associations are coming together to buy more than one lakh tickets for KING's first day, Thursday 24 December, Bollywood Hungama reported on Thursday morning, citing a source. The shows will run at the national multiplex chains across India, the source said. Every city has its own WhatsApp group, and the fan coupons cover tickets as well as food and drinks."
+    },
+    {
+     "quote": {
+      "q": "It's easily the biggest orchestrated fan event of India.",
+      "by": "A source, to Bollywood Hungama, 3 Dec 2026"
+     }
+    },
+    {
+     "p": "Fan club heads are also planning crackers and dhols for the screenings, the portal reports, and it recalls that more than 1.5 lakh fans came together for the first-day shows of Pathaan, Jawan and Dunki in 2023. Sacnilk, The Times of India, News18, Mid-Day, Moneycontrol and Free Press Journal followed the story; our news search found 19 articles on it on Thursday. Bollywood Hungama's own post about it on X had 104,366 views by Friday morning, the most-viewed KING post of the day in our X search."
+    },
+    {
+     "stats": [
+      [
+       "First-day tickets planned",
+       "1 lakh+",
+       "by fan clubs, as reported by Bollywood Hungama"
+      ],
+      [
+       "2023 first-day fan shows",
+       "1.5 lakh+",
+       "Pathaan, Jawan, Dunki, per Bollywood Hungama"
+      ],
+      [
+       "Overseas pre-sales",
+       "$24,507",
+       "1,728 tickets, excluding blocked seats, per Koimoi"
+      ],
+      [
+       "Including blocked seats",
+       "$88.5K",
+       "6,484 tickets, per Koimoi"
+      ],
+      [
+       "UK, first four hours",
+       "£2,052",
+       "per MensXP"
+      ],
+      [
+       "Days to KING",
+       "20",
+       "from 4 Dec"
+      ]
+     ]
+    },
+    {
+     "h": "The first overseas tills"
+    },
+    {
+     "p": "Overseas, where bookings opened on Wednesday through Phars Film, KING had sold 1,728 tickets worth $24,507 (about ₹22.81 lakh) across 1,340 shows at 239 locations in eight markets by Thursday evening, excluding blocked seats, Koimoi reported at 7:35 PM IST. The first day, 24 December, accounted for $11,735 of it, and the UK and the US together for 72.21%. Counting blocked seats, the tally stood at $88.5K from 6,484 tickets."
+    },
+    {
+     "p": "In the UK, KING took £2,052 in its first four hours on sale, MensXP reported, more than the first four hours of Dhurandhar: The Revenge (£1,850), Pathaan (£1,800), Jawan (£1,650) or Ramayana (£1,620). The film has not yet released a teaser or a trailer, and advance booking in India has not opened."
+    },
+    {
+     "p": "Red Chillies Entertainment added a new tease on X at 3:01 PM IST on Thursday: a black card bearing a dripping red crown, with the line 'King x Bewakoof, Coming Soon', a merchandise tie-up with the clothing brand. It had 70,640 views by Friday morning."
+    },
+    {
+     "links": [
+      [
+       "Bollywood Hungama · the first-day fan shows",
+       "https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khan-mania-returns-with-king-over-1-lakh-fans-come-together-for-first-day-shows-across-india/"
+      ],
+      [
+       "Koimoi · KING overseas advance booking",
+       "https://www.koimoi.com/box-office/king-overseas-advance-booking-breakdown-shah-rukh-khans-christmas-biggie-earns-24-5k-in-a-few-hours-uk-usa-drive-72-21-of-massive-pre-sales/"
+      ],
+      [
+       "MensXP · KING's UK opening hours",
+       "https://www.mensxp.com/entertainment/bollywood/187074-shah-rukh-khan-king-advance-booking-uk-box-office-beats-dhurandhar-2-ramayana.html"
+      ],
+      [
+       "Red Chillies on X · King x Bewakoof",
+       "https://x.com/RedChilliesEnt/status/2128421875277836722"
+      ],
+      [
+       "KING Buzz · 4 Dec",
+       "/king-intelligence/daily.html?date=2026-12-04"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#ShahRukhKhan",
+    "#KINGAdvanceBooking",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-04-k3g-re-release",
+   "n": 2,
+   "date": "2026-12-04",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 30 · Re-release",
+   "title": "Kabhi Khushi Kabhie Gham returns to cinemas on 11 December for its 25th anniversary",
+   "deck": "Dharma Productions announced the re-release on Thursday, 13 days before KING opens.",
+   "img": "/assets/characters/051.webp",
+   "img_url": "/srk-characters/#051",
+   "img_alt": "Shah Rukh Khan as Rahul Raichand in Kabhi Khushi Kabhie Gham",
+   "img_credit": "Rahul Raichand, from our Character Study. Tap the picture to open his file.",
+   "blocks": [
+    {
+     "p": "Karan Johar's Kabhi Khushi Kabhie Gham, released in December 2001, will be back in cinemas on Friday 11 December to mark its 25th anniversary, Dharma Productions announced on X on Thursday at 11:02 IST. The post had 72,030 views by Friday morning."
+    },
+    {
+     "quote": {
+      "q": "We're bringing them back to where they belong - the big screen!",
+      "by": "Dharma Productions on X, 3 Dec 2026"
+     }
+    },
+    {
+     "p": "Shah Rukh Khan played Rahul Raichand, the elder son who leaves home for the woman he loves, opposite Kajol, with Amitabh Bachchan, Jaya Bachchan, Hrithik Roshan and Kareena Kapoor Khan, and Rani Mukerji in a special appearance. Karan Johar directed it and his father Yash Johar produced it. Two of that cast are in Shah Rukh Khan's Christmas film this year: Kareena Kapoor Khan in Daddy Cool (KING Version) and Rani Mukerji in KING."
+    },
+    {
+     "p": "Our news search found 21 articles on the re-release on Thursday, among them The Economic Times, NDTV Profit, Hindustan Times, Khaleej Times and Cinema Express. The same day Shah Rukh Khan was photographed in Udaipur with his family, one of several Bollywood stars in the city for what India Today reported was Amritpal Singh Bindra's 40th birthday; 21 articles covered the trip."
+    },
+    {
+     "stats": [
+      [
+       "Back in cinemas",
+       "11 Dec 2026",
+       "as announced by Dharma Productions"
+      ],
+      [
+       "First released",
+       "December 2001",
+       "directed by Karan Johar"
+      ],
+      [
+       "Dharma's post on X",
+       "72,030 views",
+       "1,647 likes, by Friday morning"
+      ],
+      [
+       "Articles on the re-release",
+       "21",
+       "of 140 on SRK and KING, 3 Dec"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "Dharma Productions on X",
+       "https://x.com/DharmaMovies/status/2128361765008556211"
+      ],
+      [
+       "Rahul Raichand · Character Study",
+       "/srk-characters/#051"
+      ],
+      [
+       "India Weekly · the re-release",
+       "https://www.indiaweekly.biz/kabhi-khushi-kabhie-gham-re-release-shahrukhkhan-kajol-dec-11/"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#K3G",
+    "#KabhiKhushiKabhieGham",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-04-king-buzz",
+   "n": 3,
+   "date": "2026-12-04",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 30 · KING Buzz",
+   "title": "KING's four official videos pass 253 million views, 98 million ahead of Ramayana's seven",
+   "deck": "Daddy Cool passed 45 million and Tu Mil Jaaye 120 million. Maatrubhumi opens today with 179.1 million on its eight videos.",
+   "img": "https://i.ytimg.com/vi/M3mfut2RdHk/maxres3.jpg",
+   "img_url": "https://www.youtube.com/watch?v=M3mfut2RdHk",
+   "img_alt": "A frame from KING's Date Announcement",
+   "img_credit": "A frame from KING | Date Announcement, Red Chillies Entertainment.",
+   "blocks": [
+    {
+     "p": "KING's official videos on YouTube stood at 253,463,525 views at 07:03 IST on Friday, up 3,986,851 in 24 hours: Title Reveal 54,016,553, Date Announcement 33,338,727, Tu Mil Jaaye 120,143,143 and Daddy Cool 45,965,102. Ramayana's seven official videos stood at 155,489,786, so KING leads by 97,973,739, up from 94,163,479 a day earlier. Counting only the three KING videos compared until 27 November, the lead is 52,008,637."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "253,463,525",
+       "read 4 Dec 07:03 IST"
+      ],
+      [
+       "MAATRUBHUMI · 8 videos",
+       "179,134,316",
+       "opens today"
+      ],
+      [
+       "RAMAYANA · 7 videos",
+       "155,489,786",
+       "in cinemas since 5 Nov"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "93,292,889",
+       "final trailer 85,218,737"
+      ],
+      [
+       "Daddy Cool",
+       "45,965,102",
+       "+1,956,411 in 24 hours; 292,882 likes"
+      ],
+      [
+       "@iamsrk on Instagram",
+       "48,487,736",
+       "followers, read 07:09 IST"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye passed 120 million, adding 1,942,187 views in 24 hours to 120,143,143, and leads the Doomsday official trailer by 26,850,254. Koimoi reports the two songs at No. 1 and No. 2 on Ormax Heartbeats' Top 5 Songs of the Week. The Doomsday trailer is 5,937,609 views ahead of KING's two teasers. Marvel's final trailer for Doomsday reached 85,218,737 views and its Hindi version 24,830,576."
+    },
+    {
+     "p": "Shah Rukh Khan's Instagram account showed 48,487,736 followers, 2,862 fewer than on Thursday. The #srk hashtag showed 7.8 million posts and #srkking 135,000. Our X search of Thursday's posts on KING read 133 posts with 466,929 views between them, not counting the official accounts; most were about the first-day fan shows, the overseas bookings and the Kabhi Khushi Kabhie Gham re-release. Our news search found 140 articles on SRK and KING that day, and our YouTube searches 87 new videos about KING, 33 of them box-office talk, with 539,162 views."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · competition",
+       "/king-intelligence/#competition"
+      ],
+      [
+       "KING Buzz · 4 Dec",
+       "/king-intelligence/daily.html?date=2026-12-04"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBuzz",
+    "#TuMilJaaye",
+    "#DaddyCool",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-04-ramayana-day-29",
+   "n": 4,
+   "date": "2026-12-04",
+   "time": "09:00 IST",
+   "kicker": "SRK DAILY · Issue 30 · Box office",
+   "title": "Ramayana makes ₹4.50 crore on its fifth Thursday as Maatrubhumi arrives",
+   "deck": "Nitesh Tiwari's film is at ₹1,054.35 crore net in India and ₹1,881.45 crore worldwide after 29 days, as reported by Sacnilk.",
+   "img": "https://i.ytimg.com/vi/8HiWKbDTc7w/maxres1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "img_alt": "A frame from Ramayana: The Introduction",
+   "img_credit": "A frame from Namit Malhotra's Ramayana: The Introduction, World Of Ramayana.",
+   "blocks": [
+    {
+     "p": "Ramayana made ₹4.50 crore net in India on Thursday, its 29th day, down 9.1% from Wednesday's revised ₹4.95 crore, Sacnilk reports. The Hindi version brought in ₹2.90 crore of it, with Tamil ₹60 lakh, Malayalam ₹50 lakh, Kannada ₹40 lakh and Telugu ₹10 lakh, from 7,741 shows. The film's India net now stands at ₹1,054.35 crore and its India gross at ₹1,258.95 crore."
+    },
+    {
+     "stats": [
+      [
+       "Day 29 · Thu 3 Dec",
+       "₹4.50 crore",
+       "India net, all languages, down 9.1%"
+      ],
+      [
+       "Hindi, day 29",
+       "₹2.90 crore",
+       "Sacnilk"
+      ],
+      [
+       "India net · 29 days",
+       "₹1,054.35 crore",
+       "Sacnilk"
+      ],
+      [
+       "India gross · 29 days",
+       "₹1,258.95 crore",
+       "Sacnilk"
+      ],
+      [
+       "Overseas gross",
+       "₹622.50 crore",
+       "₹2.00 crore on day 29"
+      ],
+      [
+       "Worldwide gross",
+       "₹1,881.45 crore",
+       "Sacnilk, updated 3 Dec 10:22 PM IST"
+      ]
+     ]
+    },
+    {
+     "p": "Salman Khan's Maatrubhumi and Eetha open on Friday, 4 December, the first new Hindi releases to take screens from Ramayana this month. Koimoi reported Maatrubhumi's first-day advance gross at under ₹1.5 crore with a day to go. Avengers: Doomsday follows on 17 December and KING on 24 December, in 20 days."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 29",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_29"
+      ],
+      [
+       "RAMAYANA to KING",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#Maatrubhumi",
+    "#BoxOffice",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-03-king-overseas-bookings",
    "n": 1,
    "date": "2026-12-03",
@@ -11147,39 +11485,39 @@
   }
  ],
  "poll": {
-  "id": "overseas-2026-12-03",
-  "q": "KING's overseas bookings are open. Where will you watch it first?",
+  "id": "fans-2026-12-04",
+  "q": "Over one lakh fans plan to see KING on its first day. How will you watch it?",
   "o": [
-   "India, first day first show",
-   "Overseas, as soon as it opens",
-   "Later in the first week",
-   "On the big screen, but no rush"
+   "With my fan club, first day first show",
+   "With family on the first day",
+   "In the first weekend",
+   "Later, once the rush settles"
   ]
  },
  "beat": [
   {
-   "t": "The kingdom opens",
-   "d": "KING's overseas bookings go live.",
-   "img": "/assets/srk-daily/2026-12-03-king-overseas.jpg",
-   "url": "?p=2026-12-03-king-overseas-bookings"
+   "t": "1 lakh+ on day one",
+   "d": "Fan clubs plan KING's first-day shows.",
+   "img": "/assets/srk-daily/2026-12-04-king-fans.jpg",
+   "url": "?p=2026-12-04-king-fans-first-day"
   },
   {
-   "t": "IMDb's No. 1",
-   "d": "SRK is the Most Popular Indian Star of 2026.",
-   "img": "https://i.ytimg.com/vi/1ayptH3h8Ng/maxresdefault.jpg",
-   "url": "?p=2026-12-03-imdb-most-popular"
+   "t": "The Raichands return",
+   "d": "K3G back in cinemas on 11 Dec.",
+   "img": "/assets/characters/051.webp",
+   "url": "?p=2026-12-04-k3g-re-release"
   },
   {
-   "t": "KING: 249.5M views",
-   "d": "Four official videos, 94.2M ahead of Ramayana's seven.",
-   "img": "https://i.ytimg.com/vi/Uu2QK9Z9X5E/maxres1.jpg",
-   "url": "?p=2026-12-03-king-buzz"
+   "t": "KING: 253.5M views",
+   "d": "Four official videos, 98.0M ahead of Ramayana's seven.",
+   "img": "https://i.ytimg.com/vi/M3mfut2RdHk/maxres3.jpg",
+   "url": "?p=2026-12-04-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,874 cr",
-   "d": "Day 28: ₹5.05 cr in India.",
-   "img": "https://i.ytimg.com/vi/YleIZgpTF6w/maxres1.jpg",
-   "url": "?p=2026-12-03-ramayana-day-28"
+   "t": "Ramayana: ₹1,881 cr",
+   "d": "Day 29: ₹4.50 cr in India.",
+   "img": "https://i.ytimg.com/vi/8HiWKbDTc7w/maxres1.jpg",
+   "url": "?p=2026-12-04-ramayana-day-29"
   }
  ],
  "fanverse": {
