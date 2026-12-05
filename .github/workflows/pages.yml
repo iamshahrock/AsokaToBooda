@@ -46,6 +46,7 @@ jobs:
           cp -R asoka-to-booda site/
           cp -R fan-made-ai-universe site/
           cp -R home-preview site/
+          cp -R vault-zero site/
           cp -R wa site/
           cp -R fan-billboard site/
           cp CHESS81.HTML site/
