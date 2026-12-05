@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-05",
+ "record_id": "KING-2026-12-05",
+ "role": "DAILY UPDATE",
+ "metrics": [
+  {
+   "series_id": "king_title_reveal_views",
+   "value": 54111459,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-12-05 10:33 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_date_announcement_views",
+   "value": 33355389,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-12-05 10:33 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "doomsday_official_trailer_views",
+   "value": 93527365,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-12-05 10:33 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_tu_mil_jaaye_views",
+   "value": 122244450,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-12-05 10:33 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_daddy_cool_views",
+   "value": 47560085,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-12-05 10:33 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srk_instagram_posts",
+   "value": null,
+   "unit": "Instagram #srk posts",
+   "source": "Not read on 5 Dec: the run started at 10:32 IST and the issue had to be live by 11:45 IST",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "srkking_instagram_posts",
+   "value": null,
+   "unit": "Instagram #srkking posts",
+   "source": "Not read on 5 Dec: the run started at 10:32 IST and the issue had to be live by 11:45 IST",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "fan_ai_works_logged",
+   "value": 86,
+   "unit": "fan-made AI works about KING",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (86 works)",
+   "method": "public posts found and linked by the daily scan",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_views",
+   "value": 5661046,
+   "unit": "views",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (YouTube views re-read 24 Nov)",
+   "method": "sum of public view counts on the logged works that show views",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "iamsrk_instagram_followers",
+   "value": null,
+   "unit": "followers",
+   "source": "Not read on 5 Dec: the run started at 10:32 IST and the issue had to be live by 11:45 IST",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "king_public_observable_posts",
+   "value": null,
+   "unit": "posts",
+   "source": "No verified 5 Dec total located",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  }
+ ],
+ "topics": [
+  "Rinku Singh married Samajwadi Party MP Priya Saroj in Lucknow on 4 Dec. Mid-Day and The Federal reported that Shah Rukh Khan arrived in Lucknow with Gauri Khan, keeping his IPL 2023 promise ('Mein teri shaadi mein aunga naachne'); Dainik Bhaskar (4 Dec 20:05 IST) quoted Rinku's brother Mukul Singh that SRK had not arrived by the time of the wedding; KKR CEO Venky Mysore attended. Rinku recreated SRK's arms-wide DDLJ pose at the sangeet",
+  "Aditya Dhar asked on X on 4 Dec whether Dhurandhar should be released again; fans proposed 24 Dec, KING's date (The Times of India, News18, Indiatimes). No re-release announced",
+  "@RedChilliesEnt on X, 4 Dec: overseas advance booking reminder 15:00 IST (46,173 views by 10:50 IST on 5 Dec), Daddy Cool post 12:00 IST (34,875 views); no new @iamsrk post since 27 Nov",
+  "KING's four official videos 257,271,383 at 10:33 IST (Title Reveal 54,111,459 + Date Announcement 33,355,389 + Tu Mil Jaaye 122,244,450 + Daddy Cool 47,560,085), +3,807,858 since 4 Dec 07:03 IST",
+  "RAMAYANA to KING at 10:33 IST: KING 257,271,383 vs Ramayana's 7 at 155,671,158 (KING +101,600,225; three-video gap +54,040,140). Maatrubhumi 8 videos 180,910,345",
+  "Doomsday trailer 93,527,365; final trailer 87,454,284; Hindi final trailer 25,850,761",
+  "Ramayana day 30 (Fri 4 Dec): Rs 3.20 crore India net (down 27.3% on day 29's revised Rs 4.40 crore); 30 days Rs 1,057.45 crore net, Rs 1,262.65 crore India gross, Rs 1,887.15 crore worldwide (Sacnilk, updated 4 Dec 10:24 PM IST). Maatrubhumi day 1: Rs 6.75 crore India net, Rs 11.75 crore worldwide (Sacnilk, 10:08 PM IST)",
+  "Press: Google News search found 118 headlines for SRK/KING in the last day (5 searches); the Rinku Singh wedding and Kajol's glasses anecdote led"
+ ],
+ "notes": [
+  "YouTube read by Claude from the public watch pages at 10:33 IST; X profiles read in the owner's Chrome at 10:50 IST. Instagram not read this run (late start).",
+  "Wedding accounts as reported by Mid-Day, The Federal and Dainik Bhaskar; box office as reported by Sacnilk.",
+  "Posts are not people."
+ ]
+}

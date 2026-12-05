@@ -2,6 +2,253 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-05-rinku-wedding",
+   "n": 1,
+   "date": "2026-12-05",
+   "time": "11:30 IST",
+   "kicker": "SRK DAILY · Issue 31 · KKR",
+   "title": "Rinku Singh marries Priya Saroj, and the reports differ on Shah Rukh Khan's promised dance",
+   "deck": "Mid-Day and The Federal reported that the KKR co-owner reached Lucknow with Gauri Khan. Dainik Bhaskar quoted the cricketer's brother saying he had not arrived by the time of the wedding.",
+   "img": "/assets/characters/027.webp",
+   "img_url": "/srk-characters/#027",
+   "img_alt": "Shah Rukh Khan as Raj Malhotra in Dilwale Dulhania Le Jayenge",
+   "img_credit": "Raj Malhotra, from our Character Study. Rinku Singh recreated his arms-wide pose at the sangeet. Tap the picture to open his file.",
+   "blocks": [
+    {
+     "p": "Cricketer Rinku Singh married Samajwadi Party MP Priya Saroj in Lucknow on Friday, 4 December, with Yuzvendra Chahal, Kuldeep Yadav and Suresh Raina among the guests. The wedding drew national attention for a promise Shah Rukh Khan made in April 2023, after Rinku hit five sixes in five balls off Yash Dayal to win a match for Kolkata Knight Riders against Gujarat Titans."
+    },
+    {
+     "quote": {
+      "q": "Mein teri shaadi mein aunga naachne.",
+      "by": "Shah Rukh Khan to Rinku Singh in 2023, as Rinku told JioCinema"
+     }
+    },
+    {
+     "p": "Mid-Day reported on Friday evening that Shah Rukh Khan arrived in Lucknow with his wife Gauri Khan on Thursday and attended the celebrations, and The Federal ran the story under the headline that he had fulfilled his promise. Dainik Bhaskar's English site reported the opposite at 8:05 PM IST: it quoted Rinku's brother, Mukul Singh, as saying the family had invited him, that the wedding had already taken place, and that they were still waiting for him. KKR's CEO Venky Mysore did attend, Bhaskar reported. Shah Rukh Khan had been photographed in Udaipur with his family the day before, and neither he nor Red Chillies posted about the wedding on X."
+    },
+    {
+     "p": "At the sangeet, Rinku recreated Shah Rukh Khan's arms-wide pose from Dilwale Dulhania Le Jayenge for his bride, in a video The Indian Express, Moneycontrol and Outlook India carried. In our news search of the last day the wedding was the most-covered Shah Rukh Khan story, ahead of Kajol's remark that she sometimes could not see his expressions on set without her glasses."
+    },
+    {
+     "stats": [
+      [
+       "The promise",
+       "April 2023",
+       "after five sixes off Yash Dayal"
+      ],
+      [
+       "The wedding",
+       "4 Dec 2026",
+       "Lucknow"
+      ],
+      [
+       "Reported he came",
+       "Mid-Day, The Federal",
+       "with Gauri Khan"
+      ],
+      [
+       "Reported he did not",
+       "Dainik Bhaskar",
+       "quoting Mukul Singh, 8:05 PM IST"
+      ],
+      [
+       "Days to KING",
+       "19",
+       "from 5 Dec"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "Mid-Day · SRK at the wedding",
+       "https://www.mid-day.com/entertainment/bollywood-news/article/shah-rukh-khan-keeps-ipl-2023-promise-attends-rinku-singhs-wedding-23662672"
+      ],
+      [
+       "The Federal · the wedding",
+       "https://thefederal.com/sports/cricket/rinku-singh-priya-saroj-wedding-shah-rukh-fulfils-promise-see-pictures-265004"
+      ],
+      [
+       "Dainik Bhaskar · 'still waiting'",
+       "https://www.bhaskarenglish.in/local/uttar-pradesh/lucknow/news/shah-rukh-khan-misses-rinku-singh-priya-saroj-wedding-ceremony-139886989.html"
+      ],
+      [
+       "Raj Malhotra · Character Study",
+       "/srk-characters/#027"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#RinkuSingh",
+    "#ShahRukhKhan",
+    "#KKR",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-05-dhurandhar-king",
+   "n": 2,
+   "date": "2026-12-05",
+   "time": "11:30 IST",
+   "kicker": "SRK DAILY · Issue 31 · Box office",
+   "title": "Aditya Dhar asks if Dhurandhar should return to cinemas, and fans suggest KING's date",
+   "deck": "The director has announced no re-release; the suggestions for 24 December came from replies to his post, as reported by The Times of India and News18.",
+   "img": "https://i.ytimg.com/vi/AYkPRN874m8/maxres2.jpg",
+   "img_url": "/ramayana-to-king/#report",
+   "img_alt": "A frame from Ramayana: Rise of a Legend, new trailer",
+   "img_credit": "A frame from Ramayana: Rise of a Legend · New Trailer, Sony Pictures Entertainment.",
+   "blocks": [
+    {
+     "p": "Aditya Dhar shared an old post by his wife, Yami Gautam, on X on Friday, a year after Dhurandhar's December 2025 release, and asked his followers whether the film should be released all over again. Many of the replies proposed Christmas, and several named 24 December, the day KING opens, The Times of India reported on Saturday morning. News18 and Indiatimes carried the same story. Dhar has not confirmed a re-release or a date."
+    },
+    {
+     "p": "The Christmas fortnight is already crowded. Salman Khan's Maatrubhumi opened on Friday with ₹6.75 crore net in India and ₹11.75 crore worldwide, Sacnilk reports, and Kabhi Khushi Kabhie Gham returns on 11 December. Avengers: Doomsday opens on 17 December, and Nagarjuna's 100th film, King100, is listed for 24 December in Telugu."
+    },
+    {
+     "p": "Ramayana, in its fifth week, made ₹3.20 crore net in India on Friday, its 30th day, down 27.3% from Thursday's revised ₹4.40 crore, as reported by Sacnilk, which counts its India net at ₹1,057.45 crore and its worldwide gross at ₹1,887.15 crore."
+    },
+    {
+     "stats": [
+      [
+       "Maatrubhumi · day 1",
+       "₹6.75 crore",
+       "India net, Sacnilk"
+      ],
+      [
+       "Maatrubhumi · worldwide",
+       "₹11.75 crore",
+       "day 1, Sacnilk"
+      ],
+      [
+       "Ramayana · day 30",
+       "₹3.20 crore",
+       "India net, down 27.3%"
+      ],
+      [
+       "Ramayana · 30 days",
+       "₹1,057.45 crore",
+       "India net"
+      ],
+      [
+       "Ramayana · worldwide",
+       "₹1,887.15 crore",
+       "Sacnilk, updated 4 Dec 10:24 PM IST"
+      ],
+      [
+       "KING",
+       "24 Dec 2026",
+       "in 19 days"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "The Times of India · Dhurandhar re-release talk",
+       "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dhurandhar-re-release-could-ranveer-singhs-film-clash-with-shah-rukh-khans-king-aditya-dhar-asks-fans-about-theatrical-return/articleshow/136469080.cms"
+      ],
+      [
+       "News18 · fans ask for a clash",
+       "https://www.news18.com/movies/bollywood/aditya-dhar-teases-dhurandhar-re-release-fans-demand-a-clash-with-shah-rukh-khans-king-ws-klt-10453519.html"
+      ],
+      [
+       "Sacnilk · Ramayana day 30",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_30"
+      ],
+      [
+       "Sacnilk · Maatrubhumi day 1",
+       "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_1"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#Dhurandhar",
+    "#Ramayana",
+    "#Maatrubhumi",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-05-king-buzz",
+   "n": 3,
+   "date": "2026-12-05",
+   "time": "11:30 IST",
+   "kicker": "SRK DAILY · Issue 31 · KING Buzz",
+   "title": "KING's four official videos pass 257 million views, 101.6 million ahead of Ramayana's seven",
+   "deck": "Tu Mil Jaaye passed 122 million and Daddy Cool 47.5 million. Red Chillies reminded overseas fans that bookings are open.",
+   "img": "/assets/posters/king/118B/official.jpg",
+   "img_url": "https://x.com/iamsrk",
+   "img_alt": "KING's official poster of 27 October 2026",
+   "img_credit": "KING's official poster, as posted by Shah Rukh Khan on 27 Oct 2026.",
+   "blocks": [
+    {
+     "p": "KING's official videos on YouTube stood at 257,271,383 views at 10:33 IST on Saturday, up 3,807,858 since 07:03 IST on Friday: Title Reveal 54,111,459, Date Announcement 33,355,389, Tu Mil Jaaye 122,244,450 and Daddy Cool 47,560,085. Ramayana's seven official videos stood at 155,671,158, so KING leads by 101,600,225, past 100 million for the first time. Counting only the three KING videos compared until 27 November, the lead is 54,040,140."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "257,271,383",
+       "read 5 Dec 10:33 IST"
+      ],
+      [
+       "MAATRUBHUMI · 8 videos",
+       "180,910,345",
+       "in cinemas since 4 Dec"
+      ],
+      [
+       "RAMAYANA · 7 videos",
+       "155,671,158",
+       "in cinemas since 5 Nov"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "93,527,365",
+       "final trailer 87,454,284"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "122,244,450",
+       "+2,101,307; 938,842 likes"
+      ],
+      [
+       "Daddy Cool",
+       "47,560,085",
+       "+1,594,983; 299,085 likes"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye leads the Doomsday official trailer by 28,717,085 views. Marvel's final trailer for Doomsday reached 87,454,284 and its Hindi version 25,850,761. On X, Red Chillies Entertainment posted a reminder at 3:00 PM IST on Friday that KING's overseas advance bookings, through Phars Film, are open; it had 46,173 views by Saturday morning. Shah Rukh Khan's last post on X is still his Daddy Cool post of 27 November, at 1,820,350 views."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · 5 Dec",
+       "/king-intelligence/daily.html?date=2026-12-05"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#TuMilJaaye",
+    "#DaddyCool",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-04-king-fans-first-day",
    "n": 1,
    "date": "2026-12-04",
@@ -11485,33 +11732,33 @@
   }
  ],
  "poll": {
-  "id": "fans-2026-12-04",
-  "q": "Over one lakh fans plan to see KING on its first day. How will you watch it?",
+  "id": "wedding-2026-12-05",
+  "q": "Fans suggest Dhurandhar return on 24 December. Would a clash change your KING plans?",
   "o": [
-   "With my fan club, first day first show",
-   "With family on the first day",
-   "In the first weekend",
-   "Later, once the rush settles"
+   "No, KING on the first day regardless",
+   "I'd watch both that week",
+   "I'd see KING first, Dhurandhar later",
+   "I'd wait for the rush to settle"
   ]
  },
  "beat": [
   {
-   "t": "1 lakh+ on day one",
-   "d": "Fan clubs plan KING's first-day shows.",
-   "img": "/assets/srk-daily/2026-12-04-king-fans.jpg",
-   "url": "?p=2026-12-04-king-fans-first-day"
+   "t": "The promised dance",
+   "d": "Rinku Singh weds; reports differ on SRK.",
+   "img": "/assets/characters/027.webp",
+   "url": "?p=2026-12-05-rinku-wedding"
   },
   {
-   "t": "The Raichands return",
-   "d": "K3G back in cinemas on 11 Dec.",
-   "img": "/assets/characters/051.webp",
-   "url": "?p=2026-12-04-k3g-re-release"
+   "t": "Dhurandhar on 24 Dec?",
+   "d": "Aditya Dhar asks; fans name KING's date.",
+   "img": "https://i.ytimg.com/vi/AYkPRN874m8/maxres2.jpg",
+   "url": "?p=2026-12-05-dhurandhar-king"
   },
   {
-   "t": "KING: 253.5M views",
-   "d": "Four official videos, 98.0M ahead of Ramayana's seven.",
-   "img": "https://i.ytimg.com/vi/M3mfut2RdHk/maxres3.jpg",
-   "url": "?p=2026-12-04-king-buzz"
+   "t": "KING: 257.3M views",
+   "d": "Four official videos, 101.6M ahead of Ramayana's seven.",
+   "img": "/assets/posters/king/118B/official.jpg",
+   "url": "?p=2026-12-05-king-buzz"
   },
   {
    "t": "Ramayana: ₹1,881 cr",
