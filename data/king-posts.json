@@ -1681,6 +1681,15 @@
       "likes": 3187,
       "views": 52350
      }
+    },
+    {
+     "at": "2026-12-05T10:56:00+05:30",
+     "metrics": {
+      "replies": 71,
+      "reposts": 965,
+      "likes": 3201,
+      "views": 53785
+     }
     }
    ]
   },
@@ -2057,6 +2066,55 @@
       "reposts": 513,
       "likes": 2286,
       "views": 70640
+     }
+    },
+    {
+     "at": "2026-12-05T10:56:00+05:30",
+     "metrics": {
+      "replies": 142,
+      "reposts": 555,
+      "likes": 2574,
+      "views": 82886
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-overseas-reminder-783351-2026-12-04",
+   "release": "overseas-booking-2026-12-02",
+   "title": "Time to secure your seats for Showtime! Overseas advance bookings are now open! A @PharsFilm overseas release.",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2128783992447283351",
+   "posted_at": "2026-12-04T15:00:29+05:30",
+   "readings": [
+    {
+     "at": "2026-12-05T10:56:00+05:30",
+     "metrics": {
+      "replies": 77,
+      "reposts": 696,
+      "likes": 2545,
+      "views": 46249
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-daddy-cool-738351-2026-12-04",
+   "release": "daddy-cool-2026-11-27",
+   "title": "KING is in his COOL era! Daddy Cool (King version) song out now!",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2128738784913351077",
+   "posted_at": "2026-12-04T12:00:51+05:30",
+   "readings": [
+    {
+     "at": "2026-12-05T10:56:00+05:30",
+     "metrics": {
+      "replies": 56,
+      "reposts": 369,
+      "likes": 2068,
+      "views": 34930
      }
     }
    ]
