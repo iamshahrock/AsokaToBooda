@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-06",
+ "record_id": "KING-2026-12-06",
+ "role": "DAILY UPDATE",
+ "metrics": [
+  {
+   "series_id": "king_title_reveal_views",
+   "value": 54206558,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-12-06 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_date_announcement_views",
+   "value": 33370016,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-12-06 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "doomsday_official_trailer_views",
+   "value": 93716137,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-12-06 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_tu_mil_jaaye_views",
+   "value": 124341747,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-12-06 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_daddy_cool_views",
+   "value": 48698521,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-12-06 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srk_instagram_posts",
+   "value": 7800000,
+   "unit": "Instagram #srk posts",
+   "source": "Instagram search box, read 07:27 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srkking_instagram_posts",
+   "value": 135000,
+   "unit": "Instagram #srkking posts",
+   "source": "Instagram search box, read 07:28 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_logged",
+   "value": 86,
+   "unit": "fan-made AI works about KING",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (86 works)",
+   "method": "public posts found and linked by the daily scan",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_views",
+   "value": 5661046,
+   "unit": "views",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (YouTube views re-read 24 Nov)",
+   "method": "sum of public view counts on the logged works that show views",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "iamsrk_instagram_followers",
+   "value": 48484673,
+   "unit": "followers",
+   "source": "https://www.instagram.com/iamsrk/ profile, exact count in the followers title, read 2026-12-06 07:25 IST in the owner's logged-in Chrome",
+   "method": "exact follower count shown on the profile",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_public_observable_posts",
+   "value": null,
+   "unit": "posts",
+   "source": "No verified 6 Dec total located",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  }
+ ],
+ "topics": [
+  "@RedChilliesEnt on X, 5 Dec 12:00 IST: a new KING still, 'Look of DEHSHAT!' (Shah Rukh Khan with a blade against a wall of fire); 232.8K views, 6.2K likes, 956 reposts, 304 replies by 07:15 IST on 6 Dec. No new @iamsrk post since 27 Nov",
+  "KING's editor Antony L. Ruben on X, 5 Dec 10:27 IST: 'THE WAIT IS gonna be worth it #TrailerTime' (458,229 views by 6 Dec morning); 123telugu and fan accounts read it as a hint that the trailer is close. No trailer date announced",
+  "News18 Showsha (5 Dec 13:47 IST), from sources on the set: Shah Rukh Khan went to KING's set on a day he was not shooting to watch Suhana Khan film an action sequence in an arena",
+  "KING's four official videos 260,616,842 at 07:03 IST (Title Reveal 54,206,558 + Date Announcement 33,370,016 + Tu Mil Jaaye 124,341,747 + Daddy Cool 48,698,521), +3,345,459 since 5 Dec 10:33 IST",
+  "RAMAYANA to KING at 07:03 IST: KING 260,616,842 vs Ramayana's 7 at 155,857,668 (KING +104,759,174; three-video gap +56,060,653). Maatrubhumi 8 videos 182,765,221",
+  "Doomsday trailer 93,716,137; final trailer 89,201,692; Hindi final trailer 26,829,586",
+  "Ramayana day 31 (Sat 5 Dec): Rs 6.30 crore India net (up 96.9%); 31 days Rs 1,063.75 crore net, Rs 1,270.15 crore India gross, Rs 1,898.15 crore worldwide (Sacnilk, updated 5 Dec 10:24 PM IST). Maatrubhumi day 2: Rs 6.75 crore net, 2 days Rs 13.50 crore net, Rs 23.75 crore worldwide (Sacnilk, 10:12 PM IST)",
+  "Mumbai Police security outside Mannat and other Bandra/Juhu star homes, as reported by the Free Press Journal (5 Dec) and News18",
+  "X sweep of 5 Dec: 126 posts read (6 searches), 823,350 views; most were about KING's trailer being close and the new still"
+ ],
+ "notes": [
+  "YouTube read by Claude from the public watch pages at 07:03 IST; X profiles and searches read in the owner's Chrome 07:10-07:20 IST; Instagram read at 07:25-07:28 IST.",
+  "Box office as reported by Sacnilk; set report as reported by News18.",
+  "Posts are not people."
+ ]
+}

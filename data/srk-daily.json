@@ -2,6 +2,256 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-06-look-of-dehshat",
+   "n": 1,
+   "date": "2026-12-06",
+   "time": "10:30 IST",
+   "kicker": "SRK DAILY · Issue 32 · Official",
+   "title": "Red Chillies posts a new KING still, 'Look of DEHSHAT', as KING's editor says the trailer wait 'is gonna be worth it'",
+   "deck": "The still went up on X at noon on Saturday. Hours earlier, editor Antony L. Ruben posted '#TrailerTime'. No trailer date has been announced.",
+   "img": "/assets/srk-daily/2026-12-06-look-of-dehshat.jpg",
+   "img_url": "https://x.com/RedChilliesEnt/status/2129101000191689151",
+   "img_alt": "Shah Rukh Khan with a blade against a wall of fire, the 'Look of DEHSHAT' still from KING",
+   "img_credit": "'Look of DEHSHAT!', as posted by Red Chillies Entertainment on X, 5 Dec 2026.",
+   "blocks": [
+    {
+     "p": "Red Chillies Entertainment posted a new still from KING on X at 12:00 PM IST on Saturday, 5 December, with a two-word caption: 'Look of DEHSHAT!' It shows Shah Rukh Khan, grey-haired and bloodied, holding a long blade in front of a wall of fire. By 07:15 IST on Sunday the post had 232.8K views, 6.2K likes, 956 reposts and 304 replies, as displayed by X. Shah Rukh Khan's own last post on X is still the Daddy Cool song of 27 November."
+    },
+    {
+     "p": "The same morning, at 10:27 AM IST, KING's editor Antony L. Ruben, who also cut the trailer of Jawan, posted on X:"
+    },
+    {
+     "quote": {
+      "q": "THE WAIT IS gonna be worth it #TrailerTime",
+      "by": "Antony L. Ruben on X, 5 Dec 2026"
+     }
+    },
+    {
+     "p": "His post had 458,229 views by Sunday morning, more than any other KING post our X searches found for Saturday. 123telugu reported it under the headline that the trailer's release is around the corner, and fan accounts shared it through the day. Neither Red Chillies nor Shah Rukh Khan has announced a trailer date; Variety India reported last month that the trailer would arrive on 14 December. KING opens on 24 December, 18 days from today."
+    },
+    {
+     "stats": [
+      [
+       "'Look of DEHSHAT!'",
+       "232.8K views",
+       "Red Chillies on X, 5 Dec 12:00 IST"
+      ],
+      [
+       "Likes · reposts",
+       "6.2K · 956",
+       "as displayed, 07:15 IST 6 Dec"
+      ],
+      [
+       "Ruben's '#TrailerTime'",
+       "458,229 views",
+       "5 Dec 10:27 IST"
+      ],
+      [
+       "Trailer date",
+       "Not announced",
+       "Variety India reported 14 Dec"
+      ],
+      [
+       "Days to KING",
+       "18",
+       "from 6 Dec"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "Red Chillies on X · Look of DEHSHAT",
+       "https://x.com/RedChilliesEnt/status/2129101000191689151"
+      ],
+      [
+       "Antony L. Ruben on X · #TrailerTime",
+       "https://x.com/AntonyLRuben/status/2129077659347104179"
+      ],
+      [
+       "123telugu · trailer around the corner",
+       "https://www.123telugu.com/mnews/shah-rukh-khans-king-trailer-release-around-the-corner-avd.html"
+      ],
+      [
+       "KING Buzz · 6 Dec",
+       "/king-intelligence/daily.html?date=2026-12-06"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#Dehshat",
+    "#TrailerTime",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-06-srk-suhana-set",
+   "n": 2,
+   "date": "2026-12-06",
+   "time": "10:30 IST",
+   "kicker": "SRK DAILY · Issue 32 · On the set",
+   "title": "Shah Rukh Khan went to KING's set on a day off to watch Suhana Khan shoot an action scene, News18 reports",
+   "deck": "Sources on the set told CNN-News18 Showsha that she was filming a fight in an arena, a scene he was not in.",
+   "img": "/assets/srk-daily/2026-12-06-srk-suhana.jpg",
+   "img_url": "https://www.news18.com/movies/bollywood/shah-rukh-khan-visited-king-sets-on-day-off-to-watch-suhana-khan-shoot-action-scene-exclusive-10454030.html",
+   "img_alt": "Shah Rukh Khan and Suhana Khan in a photoshoot",
+   "img_credit": "Picture: News18.",
+   "blocks": [
+    {
+     "p": "Shah Rukh Khan turned up on the set of KING on a day when he had no scenes to shoot, to watch his daughter Suhana Khan film an action sequence in which she takes on a group of men in an arena, sources on the set told CNN-News18 Showsha. News18 published the report on Saturday afternoon. The sources said he watched her takes closely and spoke to her privately between shots."
+    },
+    {
+     "quote": {
+      "q": "Shah Rukh absolutely adores Suhana. He really dotes on her.",
+      "by": "A source on the KING set, to CNN-News18 Showsha"
+     }
+    },
+    {
+     "p": "KING, directed by Siddharth Anand and produced by Red Chillies Entertainment, is Suhana Khan's first film in cinemas and the first time father and daughter share the screen. The cast also includes Deepika Padukone, Abhishek Bachchan, Rani Mukerji, Anil Kapoor, Jackie Shroff, Jaideep Ahlawat, Arshad Warsi and Raghav Juyal, with Kareena Kapoor Khan in the Daddy Cool song."
+    },
+    {
+     "p": "Also on Saturday, the Free Press Journal reported heightened Mumbai Police presence around the homes of Bollywood stars in Bandra and Juhu, including Mannat, which is under renovation while the family lives in a rented home nearby; the paper reported that crowds still gather at its gates, especially on weekends."
+    },
+    {
+     "links": [
+      [
+       "News18 · SRK on the set for Suhana",
+       "https://www.news18.com/movies/bollywood/shah-rukh-khan-visited-king-sets-on-day-off-to-watch-suhana-khan-shoot-action-scene-exclusive-10454030.html"
+      ],
+      [
+       "Free Press Journal · police outside star homes",
+       "https://www.freepressjournal.in/entertainment/homes-of-amitabh-bachchan-salman-khan-shah-rukh-khan-rohit-shetty-are-being-guarded-by-mumbai-police"
+      ],
+      [
+       "Character Study",
+       "/srk-characters/"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#SuhanaKhan",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-06-king-buzz",
+   "n": 3,
+   "date": "2026-12-06",
+   "time": "10:30 IST",
+   "kicker": "SRK DAILY · Issue 32 · KING Buzz",
+   "title": "KING's four official videos pass 260 million views, 104.8 million ahead of Ramayana's seven",
+   "deck": "Tu Mil Jaaye passed 124 million. Ramayana nearly doubled its Saturday collection to ₹6.30 crore, and Maatrubhumi held at ₹6.75 crore on its second day, Sacnilk reports.",
+   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxresdefault.jpg",
+   "img_url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+   "img_alt": "Daddy Cool (KING Version), T-Series",
+   "img_credit": "Daddy Cool (KING Version), T-Series on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's official videos on YouTube stood at 260,616,842 views at 07:03 IST on Sunday, up 3,345,459 since 10:33 IST on Saturday: Title Reveal 54,206,558, Date Announcement 33,370,016, Tu Mil Jaaye 124,341,747 and Daddy Cool 48,698,521. Ramayana's seven official videos stood at 155,857,668, so KING leads by 104,759,174. Counting only the three KING videos compared until 27 November, the lead is 56,060,653."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "260,616,842",
+       "read 6 Dec 07:03 IST"
+      ],
+      [
+       "MAATRUBHUMI · 8 videos",
+       "182,765,221",
+       "in cinemas since 4 Dec"
+      ],
+      [
+       "RAMAYANA · 7 videos",
+       "155,857,668",
+       "in cinemas since 5 Nov"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "93,716,137",
+       "final trailer 89,201,692"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "124,341,747",
+       "+2,097,297; 945,585 likes"
+      ],
+      [
+       "Daddy Cool",
+       "48,698,521",
+       "+1,138,436; 302,722 likes"
+      ]
+     ]
+    },
+    {
+     "p": "At the box office, Ramayana made ₹6.30 crore net in India on Saturday, its 31st day, up 96.9% on Friday's ₹3.20 crore, as reported by Sacnilk, which puts its India net at ₹1,063.75 crore and its worldwide gross at ₹1,898.15 crore, ₹1.85 crore short of ₹1,900 crore. Salman Khan's Maatrubhumi made ₹6.75 crore net on its second day, the same as its first, for ₹13.50 crore in two days and ₹23.75 crore worldwide, Sacnilk reports."
+    },
+    {
+     "stats": [
+      [
+       "Ramayana · day 31",
+       "₹6.30 crore",
+       "India net, up 96.9%"
+      ],
+      [
+       "Ramayana · 31 days",
+       "₹1,063.75 crore",
+       "India net"
+      ],
+      [
+       "Ramayana · worldwide",
+       "₹1,898.15 crore",
+       "Sacnilk, 5 Dec 10:24 PM IST"
+      ],
+      [
+       "Maatrubhumi · 2 days",
+       "₹13.50 crore",
+       "India net; ₹23.75 crore worldwide"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye leads the Doomsday official trailer by 30,625,610 views. Marvel's final trailer for Doomsday reached 89,201,692 and its Hindi version 26,829,586; Doomsday opens in India on 17 December. On Instagram, #srk showed 7.8M posts on Sunday morning, up from 7.7M, and Shah Rukh Khan's account had 48,484,673 followers."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "Sacnilk · Ramayana day 31",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_31"
+      ],
+      [
+       "Sacnilk · Maatrubhumi day 2",
+       "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_2"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · 6 Dec",
+       "/king-intelligence/daily.html?date=2026-12-06"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#TuMilJaaye",
+    "#DaddyCool",
+    "#Ramayana",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-05-rinku-wedding",
    "n": 1,
    "date": "2026-12-05",
@@ -11732,39 +11982,39 @@
   }
  ],
  "poll": {
-  "id": "wedding-2026-12-05",
-  "q": "Fans suggest Dhurandhar return on 24 December. Would a clash change your KING plans?",
+  "id": "trailer-2026-12-06",
+  "q": "KING's editor says the trailer wait 'is gonna be worth it'. When do you expect it?",
   "o": [
-   "No, KING on the first day regardless",
-   "I'd watch both that week",
-   "I'd see KING first, Dhurandhar later",
-   "I'd wait for the rush to settle"
+   "This week",
+   "On 14 December, as reported",
+   "After 14 December",
+   "I'll wait for the film itself"
   ]
  },
  "beat": [
+  {
+   "t": "Look of DEHSHAT",
+   "d": "A new KING still from Red Chillies.",
+   "img": "/assets/srk-daily/2026-12-06-look-of-dehshat.jpg",
+   "url": "?p=2026-12-06-look-of-dehshat"
+  },
+  {
+   "t": "On set for Suhana",
+   "d": "SRK watched her action scene, News18 reports.",
+   "img": "/assets/srk-daily/2026-12-06-srk-suhana.jpg",
+   "url": "?p=2026-12-06-srk-suhana-set"
+  },
+  {
+   "t": "KING: 260.6M views",
+   "d": "Four official videos, 104.8M ahead of Ramayana's seven.",
+   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxresdefault.jpg",
+   "url": "?p=2026-12-06-king-buzz"
+  },
   {
    "t": "The promised dance",
    "d": "Rinku Singh weds; reports differ on SRK.",
    "img": "/assets/characters/027.webp",
    "url": "?p=2026-12-05-rinku-wedding"
-  },
-  {
-   "t": "Dhurandhar on 24 Dec?",
-   "d": "Aditya Dhar asks; fans name KING's date.",
-   "img": "https://i.ytimg.com/vi/AYkPRN874m8/maxres2.jpg",
-   "url": "?p=2026-12-05-dhurandhar-king"
-  },
-  {
-   "t": "KING: 257.3M views",
-   "d": "Four official videos, 101.6M ahead of Ramayana's seven.",
-   "img": "/assets/posters/king/118B/official.jpg",
-   "url": "?p=2026-12-05-king-buzz"
-  },
-  {
-   "t": "Ramayana: ₹1,881 cr",
-   "d": "Day 29: ₹4.50 cr in India.",
-   "img": "https://i.ytimg.com/vi/8HiWKbDTc7w/maxres1.jpg",
-   "url": "?p=2026-12-04-ramayana-day-29"
   }
  ],
  "fanverse": {

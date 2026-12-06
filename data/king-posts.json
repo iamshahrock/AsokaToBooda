@@ -2118,6 +2118,27 @@
      }
     }
    ]
+  },
+  {
+   "id": "rce-look-of-dehshat-101000-2026-12-05",
+   "release": "look-of-dehshat-2026-12-05",
+   "title": "Look of DEHSHAT! #KING in cinemas on 24.12.2026",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2129101000191689151",
+   "posted_at": "2026-12-05T12:00:09+05:30",
+   "readings": [
+    {
+     "at": "2026-12-06T07:15:00+05:30",
+     "metrics": {
+      "replies": 304,
+      "reposts": 956,
+      "likes": 6200,
+      "views": 232800
+     },
+     "note": "as displayed by X (likes and views rounded)"
+    }
+   ]
   }
  ]
 }
