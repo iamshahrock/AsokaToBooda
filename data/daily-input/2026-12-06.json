@@ -52,7 +52,7 @@
    "series_id": "srk_instagram_posts",
    "value": 7800000,
    "unit": "Instagram #srk posts",
-   "source": "Instagram search box, read 07:27 IST",
+   "source": "Instagram search box, read 07:08 IST",
    "method": "post count as displayed by Instagram search (rounded)",
    "confidence": "rounded public counter",
    "status": "usable"
@@ -61,7 +61,7 @@
    "series_id": "srkking_instagram_posts",
    "value": 135000,
    "unit": "Instagram #srkking posts",
-   "source": "Instagram search box, read 07:28 IST",
+   "source": "Instagram search box, read 07:08 IST",
    "method": "post count as displayed by Instagram search (rounded)",
    "confidence": "rounded public counter",
    "status": "usable"
@@ -88,7 +88,7 @@
    "series_id": "iamsrk_instagram_followers",
    "value": 48484673,
    "unit": "followers",
-   "source": "https://www.instagram.com/iamsrk/ profile, exact count in the followers title, read 2026-12-06 07:25 IST in the owner's logged-in Chrome",
+   "source": "https://www.instagram.com/iamsrk/ profile, exact count in the followers title, read 2026-12-06 07:08 IST in the owner's logged-in Chrome",
    "method": "exact follower count shown on the profile",
    "confidence": "exact public counter",
    "status": "usable"
@@ -104,7 +104,7 @@
   }
  ],
  "topics": [
-  "@RedChilliesEnt on X, 5 Dec 12:00 IST: a new KING still, 'Look of DEHSHAT!' (Shah Rukh Khan with a blade against a wall of fire); 232.8K views, 6.2K likes, 956 reposts, 304 replies by 07:15 IST on 6 Dec. No new @iamsrk post since 27 Nov",
+  "@RedChilliesEnt on X, 5 Dec 12:00 IST: a new KING still, 'Look of DEHSHAT!' (Shah Rukh Khan with a blade against a wall of fire); 232.8K views, 6.2K likes, 956 reposts, 304 replies by 07:06 IST on 6 Dec. No new @iamsrk post since 27 Nov",
   "KING's editor Antony L. Ruben on X, 5 Dec 10:27 IST: 'THE WAIT IS gonna be worth it #TrailerTime' (458,229 views by 6 Dec morning); 123telugu and fan accounts read it as a hint that the trailer is close. No trailer date announced",
   "News18 Showsha (5 Dec 13:47 IST), from sources on the set: Shah Rukh Khan went to KING's set on a day he was not shooting to watch Suhana Khan film an action sequence in an arena",
   "KING's four official videos 260,616,842 at 07:03 IST (Title Reveal 54,206,558 + Date Announcement 33,370,016 + Tu Mil Jaaye 124,341,747 + Daddy Cool 48,698,521), +3,345,459 since 5 Dec 10:33 IST",
@@ -115,7 +115,7 @@
   "X sweep of 5 Dec: 126 posts read (6 searches), 823,350 views; most were about KING's trailer being close and the new still"
  ],
  "notes": [
-  "YouTube read by Claude from the public watch pages at 07:03 IST; X profiles and searches read in the owner's Chrome 07:10-07:20 IST; Instagram read at 07:25-07:28 IST.",
+  "YouTube read by Claude from the public watch pages at 07:03 IST; X profiles and searches read in the owner's Chrome 07:05-07:07 IST; Instagram read at 07:08 IST.",
   "Box office as reported by Sacnilk; set report as reported by News18.",
   "Posts are not people."
  ]
