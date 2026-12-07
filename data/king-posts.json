@@ -2137,6 +2137,35 @@
       "views": 232800
      },
      "note": "as displayed by X (likes and views rounded)"
+    },
+    {
+     "at": "2026-12-07T07:04:00+05:30",
+     "metrics": {
+      "replies": 344,
+      "reposts": 1088,
+      "likes": 7156,
+      "views": 365880
+     }
+    }
+   ]
+  },
+  {
+   "id": "rce-overseas-roar-471783-2026-12-06",
+   "release": "overseas-booking-2026-12-02",
+   "title": "KING's ROAR is about to take over the world! Overseas advance bookings are now open! A @PharsFilm overseas release.",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2129471783787249710",
+   "posted_at": "2026-12-06T12:33:31+05:30",
+   "readings": [
+    {
+     "at": "2026-12-07T07:04:00+05:30",
+     "metrics": {
+      "replies": 173,
+      "reposts": 702,
+      "likes": 3285,
+      "views": 61421
+     }
     }
    ]
   }

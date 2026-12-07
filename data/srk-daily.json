@@ -2,6 +2,291 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-07-daddy-cool-camp-nou",
+   "n": 1,
+   "date": "2026-12-07",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 33 · Music",
+   "title": "Daddy Cool plays at Barcelona's Camp Nou, and passes 50 million views on YouTube",
+   "deck": "KING's second song went out over the stadium speakers at half-time of Barcelona's 4-1 win over Celta Vigo. Kareena Kapoor Khan called it a 'Worldwide Takeover'.",
+   "img": "/assets/srk-daily/2026-12-07-daddy-cool-camp-nou.jpg",
+   "img_url": "https://gulfnews.com/sport/football/shah-rukh-khan-fever-reaches-barcelona-as-daddy-cool-from-upcoming-film-king-plays-at-camp-nou-1.500773398",
+   "img_alt": "Shah Rukh Khan in the Daddy Cool song beside Barcelona players at Camp Nou",
+   "img_credit": "Picture: Gulf News.",
+   "blocks": [
+    {
+     "p": "Daddy Cool (KING Version), the second song from KING, was played at Spotify Camp Nou on Saturday night during FC Barcelona's La Liga match against Celta Vigo. A video shared on social media shows the players walking to the dressing rooms at half-time as the song, sung by Arijit Singh and Shilpa Rao, plays through the stadium speakers in front of more than 54,000 spectators, as reported by Gulf News. Barcelona went on to win 4-1."
+    },
+    {
+     "p": "The clip that carried the moment, posted on X by the fan account @Srkz_Sakir at 2:42 AM IST on Sunday, had 421,136 views by 07:00 IST on Monday, the most-viewed KING post our X searches found for the day. Kareena Kapoor Khan, who dances with Shah Rukh Khan in the song, shared the video on her Instagram Stories with two words:"
+    },
+    {
+     "quote": {
+      "q": "Worldwide Takeover",
+      "by": "Kareena Kapoor Khan on Instagram Stories, as reported by News18"
+     }
+    },
+    {
+     "p": "News18, ANI, India Today, The Times of India, Moneycontrol, The Telegraph and Gulf News were among the outlets that carried the story on Sunday. On YouTube, the song passed 50 million views overnight: T-Series' video stood at 50,094,457 views and 306,658 likes at 07:03 IST on Monday, 9 days and 11 hours after it was posted on 27 November. KING opens on 24 December, 17 days from today."
+    },
+    {
+     "stats": [
+      [
+       "Daddy Cool on YouTube",
+       "50,094,457",
+       "read 7 Dec 07:03 IST"
+      ],
+      [
+       "In the last 24 hours",
+       "+1,395,936",
+       "since 6 Dec 07:03 IST"
+      ],
+      [
+       "Camp Nou crowd",
+       "54,000+",
+       "as reported by Gulf News"
+      ],
+      [
+       "Fan clip on X",
+       "421,136 views",
+       "@Srkz_Sakir, 6 Dec 02:42 IST"
+      ],
+      [
+       "Days to KING",
+       "17",
+       "from 7 Dec"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "Gulf News · Daddy Cool at Camp Nou",
+       "https://gulfnews.com/sport/football/shah-rukh-khan-fever-reaches-barcelona-as-daddy-cool-from-upcoming-film-king-plays-at-camp-nou-1.500773398"
+      ],
+      [
+       "News18 · Kareena reacts",
+       "https://www.news18.com/movies/bollywood/king-shah-rukh-khan-kareena-kapoors-daddy-cool-plays-during-barcelona-vs-celta-vigo-match-actress-reacts-ws-kl-10455099.html"
+      ],
+      [
+       "The clip on X",
+       "https://x.com/Srkz_Sakir/status/2129323024663122182"
+      ],
+      [
+       "Daddy Cool on YouTube",
+       "https://www.youtube.com/watch?v=2pIRdpQhvpU"
+      ],
+      [
+       "KING Buzz · 7 Dec",
+       "/king-intelligence/daily.html?date=2026-12-07"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#DaddyCool",
+    "#CampNou",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-07-sabr-shukr",
+   "n": 2,
+   "date": "2026-12-07",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 33 · The trailer",
+   "title": "'Sabr. Shukr': Siddharth Anand answers a fan who asked about KING's trailer, as Bollywood Hungama reports another big cameo",
+   "deck": "The director's two-word reply drew 250,984 views on X. No trailer date has been announced.",
+   "img": "/assets/srk-daily/2026-12-07-srk-siddharth.jpg",
+   "img_url": "https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khan-and-siddharth-anand-gear-up-for-another-big-cameo-in-king-box-office-carnage-loading/",
+   "img_alt": "Shah Rukh Khan and Siddharth Anand",
+   "img_credit": "Picture: Bollywood Hungama.",
+   "blocks": [
+    {
+     "p": "A fan tagged KING's director Siddharth Anand on X on Sunday and asked, in Hindi, whether there was any news on the trailer or whether it was stuck somewhere, adding that fans were getting impatient. Anand replied at 3:41 PM IST:"
+    },
+    {
+     "quote": {
+      "q": "Sabr. Shukr",
+      "by": "Siddharth Anand on X, 6 Dec 2026"
+     }
+    },
+    {
+     "p": "Patience, and gratitude. The reply had 250,984 views, 2,986 likes and 330 replies by Monday morning, as displayed by X, and Times Now reported the exchange that afternoon. Neither Red Chillies nor Shah Rukh Khan has announced a trailer date; Variety India reported in November that the trailer would arrive on 14 December, ten days before the film."
+    },
+    {
+     "p": "Bollywood Hungama reported on Sunday, from a source, that KING has another big cameo, shot under tight security, with only the key people on the film told who it is. The paper listed the cast as Shah Rukh Khan with Deepika Padukone, Kareena Kapoor, Suhana Khan, Rani Mukerji, Abhishek Bachchan, Jaideep Ahlawat, Arshad Warsi, Abhay Verma, Saurabh Shukla, Raghav Juyal, Anil Kapoor and Jackie Shroff, and said the film is released in India by Pen Marudhar and overseas by Phars."
+    },
+    {
+     "p": "Red Chillies Entertainment, for its part, posted a reminder at 12:33 PM IST on Sunday that KING's overseas advance bookings are open. Times Now reported that those bookings have passed $100,000."
+    },
+    {
+     "stats": [
+      [
+       "'Sabr. Shukr'",
+       "250,984 views",
+       "Siddharth Anand on X, 6 Dec 15:41 IST"
+      ],
+      [
+       "Trailer date",
+       "Not announced",
+       "Variety India reported 14 Dec"
+      ],
+      [
+       "Overseas bookings",
+       "$100,000+",
+       "as reported by Times Now"
+      ],
+      [
+       "Red Chillies' booking post",
+       "61,421 views",
+       "X, 6 Dec 12:33 IST"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "Siddharth Anand on X",
+       "https://x.com/justSidAnand/status/2129519167615422803"
+      ],
+      [
+       "Times Now · the director's message",
+       "https://www.timesnownews.com/entertainment-news/bollywood/king-trailer-siddharth-anand-has-this-message-for-shah-rukh-khan-fans-getting-impatient-article-156623546"
+      ],
+      [
+       "Bollywood Hungama · another big cameo",
+       "https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khan-and-siddharth-anand-gear-up-for-another-big-cameo-in-king-box-office-carnage-loading/"
+      ],
+      [
+       "Red Chillies on X · overseas bookings",
+       "https://x.com/RedChilliesEnt/status/2129471783787249710"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#SiddharthAnand",
+    "#KINGTrailer",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-07-king-buzz",
+   "n": 3,
+   "date": "2026-12-07",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 33 · KING Buzz",
+   "title": "KING's four official videos pass 264 million views, 108.3 million ahead of Ramayana's seven",
+   "deck": "Tu Mil Jaaye passed 126 million. Ramayana's Sunday rose to ₹8.55 crore and Maatrubhumi's to ₹7.75 crore, Sacnilk reports.",
+   "img": "/assets/srk-daily/2026-12-07-king-still.jpg",
+   "img_url": "https://www.timesnownews.com/entertainment-news/bollywood/king-trailer-siddharth-anand-has-this-message-for-shah-rukh-khan-fans-getting-impatient-article-156623546",
+   "img_alt": "Shah Rukh Khan in KING, close-up",
+   "img_credit": "Picture: Times Now.",
+   "blocks": [
+    {
+     "p": "KING's official videos on YouTube stood at 264,347,250 views at 07:03 IST on Monday, up 3,730,408 since the same time on Sunday: Title Reveal 54,320,711, Date Announcement 33,388,443, Tu Mil Jaaye 126,543,639 and Daddy Cool 50,094,457. Ramayana's seven official videos stood at 156,045,755, so KING leads by 108,301,495. Counting only the three KING videos compared until 27 November, the lead is 58,207,038."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "264,347,250",
+       "read 7 Dec 07:03 IST"
+      ],
+      [
+       "MAATRUBHUMI · 8 videos",
+       "184,372,961",
+       "in cinemas since 4 Dec"
+      ],
+      [
+       "RAMAYANA · 7 videos",
+       "156,045,755",
+       "in cinemas since 5 Nov"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "93,921,698",
+       "final trailer 91,073,793"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "126,543,639",
+       "+2,201,892; 953,073 likes"
+      ],
+      [
+       "Daddy Cool",
+       "50,094,457",
+       "+1,395,936; 306,658 likes"
+      ]
+     ]
+    },
+    {
+     "p": "At the box office, Ramayana made ₹8.55 crore net in India on Sunday, its 32nd day, up 32.6% on Saturday's revised ₹6.45 crore, as reported by Sacnilk, which puts its India net at ₹1,072.45 crore and its worldwide gross at ₹1,911.45 crore. Salman Khan's Maatrubhumi made ₹7.75 crore net on its first Sunday, for ₹21.50 crore in three days and ₹34.80 crore worldwide, Sacnilk reports."
+    },
+    {
+     "stats": [
+      [
+       "Ramayana · day 32",
+       "₹8.55 crore",
+       "India net, up 32.6%"
+      ],
+      [
+       "Ramayana · 32 days",
+       "₹1,072.45 crore",
+       "India net"
+      ],
+      [
+       "Ramayana · worldwide",
+       "₹1,911.45 crore",
+       "Sacnilk, 6 Dec 10:25 PM IST"
+      ],
+      [
+       "Maatrubhumi · 3 days",
+       "₹21.50 crore",
+       "India net; ₹34.80 crore worldwide"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye leads the Doomsday official trailer by 32,621,941 views. Marvel's final trailer for Doomsday reached 91,073,793 and its Hindi version 27,787,022; Doomsday opens in India on 17 December. On Instagram, #srk showed 7.8M posts and #srkking 135K on Monday morning, and Shah Rukh Khan's account had 48,481,921 followers. Our X searches found 191 KING posts on Sunday with 1,655,999 views between them, most of them about Camp Nou and the trailer."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "Sacnilk · Ramayana day 32",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_32"
+      ],
+      [
+       "Sacnilk · Maatrubhumi day 3",
+       "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_3"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · 7 Dec",
+       "/king-intelligence/daily.html?date=2026-12-07"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#TuMilJaaye",
+    "#DaddyCool",
+    "#Ramayana",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-06-look-of-dehshat",
    "n": 1,
    "date": "2026-12-06",
@@ -11982,39 +12267,39 @@
   }
  ],
  "poll": {
-  "id": "trailer-2026-12-06",
-  "q": "KING's editor says the trailer wait 'is gonna be worth it'. When do you expect it?",
+  "id": "campnou-2026-12-07",
+  "q": "Daddy Cool played at Camp Nou. Where should a KING song be heard next?",
   "o": [
-   "This week",
-   "On 14 December, as reported",
-   "After 14 December",
-   "I'll wait for the film itself"
+   "A cricket stadium in India",
+   "A Premier League ground",
+   "Times Square",
+   "Every cinema on 24 December"
   ]
  },
  "beat": [
+  {
+   "t": "Daddy Cool at Camp Nou",
+   "d": "Half-time in Barcelona; 50M views on YouTube.",
+   "img": "/assets/srk-daily/2026-12-07-daddy-cool-camp-nou.jpg",
+   "url": "?p=2026-12-07-daddy-cool-camp-nou"
+  },
+  {
+   "t": "'Sabr. Shukr'",
+   "d": "Siddharth Anand to a fan asking for the trailer.",
+   "img": "/assets/srk-daily/2026-12-07-srk-siddharth.jpg",
+   "url": "?p=2026-12-07-sabr-shukr"
+  },
+  {
+   "t": "KING: 264.3M views",
+   "d": "Four official videos, 108.3M ahead of Ramayana's seven.",
+   "img": "/assets/srk-daily/2026-12-07-king-still.jpg",
+   "url": "?p=2026-12-07-king-buzz"
+  },
   {
    "t": "Look of DEHSHAT",
    "d": "A new KING still from Red Chillies.",
    "img": "/assets/srk-daily/2026-12-06-look-of-dehshat.jpg",
    "url": "?p=2026-12-06-look-of-dehshat"
-  },
-  {
-   "t": "On set for Suhana",
-   "d": "SRK watched her action scene, News18 reports.",
-   "img": "/assets/srk-daily/2026-12-06-srk-suhana.jpg",
-   "url": "?p=2026-12-06-srk-suhana-set"
-  },
-  {
-   "t": "KING: 260.6M views",
-   "d": "Four official videos, 104.8M ahead of Ramayana's seven.",
-   "img": "https://i.ytimg.com/vi/2pIRdpQhvpU/maxresdefault.jpg",
-   "url": "?p=2026-12-06-king-buzz"
-  },
-  {
-   "t": "The promised dance",
-   "d": "Rinku Singh weds; reports differ on SRK.",
-   "img": "/assets/characters/027.webp",
-   "url": "?p=2026-12-05-rinku-wedding"
   }
  ],
  "fanverse": {
