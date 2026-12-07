@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-07",
+ "record_id": "KING-2026-12-07",
+ "role": "DAILY UPDATE",
+ "metrics": [
+  {
+   "series_id": "king_title_reveal_views",
+   "value": 54320711,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-12-07 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_date_announcement_views",
+   "value": 33388443,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-12-07 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "doomsday_official_trailer_views",
+   "value": 93921698,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-12-07 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_tu_mil_jaaye_views",
+   "value": 126543639,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-12-07 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_daddy_cool_views",
+   "value": 50094457,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-12-07 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srk_instagram_posts",
+   "value": 7800000,
+   "unit": "Instagram #srk posts",
+   "source": "Instagram search box, read 07:08 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srkking_instagram_posts",
+   "value": 135000,
+   "unit": "Instagram #srkking posts",
+   "source": "Instagram search box, read 07:08 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_logged",
+   "value": 86,
+   "unit": "fan-made AI works about KING",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (86 works)",
+   "method": "public posts found and linked by the daily scan",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_views",
+   "value": 5661046,
+   "unit": "views",
+   "source": "data/ai-creator-log.json as of 2026-11-24 (YouTube views re-read 24 Nov)",
+   "method": "sum of public view counts on the logged works that show views",
+   "confidence": "verified/linked",
+   "status": "usable"
+  },
+  {
+   "series_id": "iamsrk_instagram_followers",
+   "value": 48481921,
+   "unit": "followers",
+   "source": "https://www.instagram.com/iamsrk/ profile, exact count in the followers title, read 2026-12-07 07:08 IST in the owner's logged-in Chrome",
+   "method": "exact follower count shown on the profile",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_public_observable_posts",
+   "value": null,
+   "unit": "posts",
+   "source": "No verified 7 Dec total located",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  }
+ ],
+ "topics": [
+  "Daddy Cool (KING Version) played over the speakers of Spotify Camp Nou at half-time of FC Barcelona's La Liga match against Celta Vigo on Saturday 5 Dec (Barcelona won 4-1), in front of more than 54,000 spectators, as reported by Gulf News; a fan's clip (@Srkz_Sakir, 6 Dec 02:42 IST) had 421,136 views by 07:00 IST on 7 Dec. Kareena Kapoor Khan shared it on Instagram Stories with 'Worldwide Takeover' (News18, ANI, India Today)",
+  "Daddy Cool passed 50 million YouTube views: 50,094,457 at 07:03 IST on 7 Dec (+1,395,936 since 6 Dec 07:03 IST)",
+  "Siddharth Anand on X, 6 Dec 15:41 IST, replying to a fan who asked about KING's trailer: 'Sabr. Shukr' (250,984 views by 7 Dec morning). Times Now reported the exchange; the trailer is reported for 14 Dec (Variety India), not announced",
+  "Bollywood Hungama (6 Dec, from a source): KING has another big cameo, shot under tight security, details kept under wraps",
+  "@RedChilliesEnt on X, 6 Dec 12:33 IST: overseas advance bookings reminder (61,421 views); 'Look of DEHSHAT' post at 365,880 views. No new @iamsrk post since 27 Nov",
+  "KING's four official videos 264,347,250 at 07:03 IST (Title Reveal 54,320,711 + Date Announcement 33,388,443 + Tu Mil Jaaye 126,543,639 + Daddy Cool 50,094,457), +3,730,408 since 6 Dec 07:03 IST",
+  "RAMAYANA to KING at 07:03 IST: KING 264,347,250 vs Ramayana's 7 at 156,045,755 (KING +108,301,495; three-video gap +58,207,038). Maatrubhumi 8 videos 184,372,961",
+  "Doomsday trailer 93,921,698; final trailer 91,073,793; Hindi final trailer 27,787,022",
+  "Ramayana day 32 (Sun 6 Dec): Rs 8.55 crore India net (up 32.6% on day 31's revised Rs 6.45 crore); 32 days Rs 1,072.45 crore net, Rs 1,280.45 crore India gross, Rs 1,911.45 crore worldwide (Sacnilk, updated 6 Dec 10:25 PM IST). Maatrubhumi day 3: Rs 7.75 crore net, 3 days Rs 21.50 crore net, Rs 34.80 crore worldwide (Sacnilk, 10:21 PM IST)",
+  "X sweep of 6 Dec: 191 posts read (4 searches), 1,655,999 views; most were the Camp Nou clip and the trailer wait"
+ ],
+ "notes": [
+  "YouTube read by Claude from the public watch pages at 07:03 IST; X read in the owner's Chrome 07:04-07:07 IST; Instagram read at 07:08 IST.",
+  "Box office as reported by Sacnilk; Camp Nou as reported by Gulf News, News18 and others; cameo as reported by Bollywood Hungama.",
+  "Posts are not people."
+ ]
+}
