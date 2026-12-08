@@ -5804,6 +5804,121 @@
         "Box office as reported by Sacnilk; Camp Nou as reported by Gulf News, News18 and others; cameo as reported by Bollywood Hungama.",
         "Posts are not people."
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "record_id": "KING-2026-12-08",
+      "role": "DAILY UPDATE",
+      "metrics": [
+        {
+          "series_id": "king_title_reveal_views",
+          "value": 54423246,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-12-08 07:35 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_date_announcement_views",
+          "value": 33406920,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-12-08 07:35 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "doomsday_official_trailer_views",
+          "value": 94118579,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-12-08 07:35 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_tu_mil_jaaye_views",
+          "value": 128406190,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-12-08 07:35 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "king_daddy_cool_views",
+          "value": 51205598,
+          "unit": "YouTube views",
+          "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-12-08 07:35 IST from the public watch page",
+          "method": "exact viewCount from the public YouTube watch page",
+          "confidence": "exact public counter",
+          "status": "usable"
+        },
+        {
+          "series_id": "srk_instagram_posts",
+          "value": null,
+          "unit": "Instagram #srk posts",
+          "source": "Not read in this run (no signed-in Instagram session available)",
+          "method": "not read",
+          "confidence": "unavailable",
+          "status": "missing"
+        },
+        {
+          "series_id": "srkking_instagram_posts",
+          "value": null,
+          "unit": "Instagram #srkking posts",
+          "source": "Not read in this run (no signed-in Instagram session available)",
+          "method": "not read",
+          "confidence": "unavailable",
+          "status": "missing"
+        },
+        {
+          "series_id": "fan_ai_works_logged",
+          "value": 86,
+          "unit": "fan-made AI works about KING",
+          "source": "data/ai-creator-log.json as of 2026-11-24 (86 works)",
+          "method": "public posts found and linked by the daily scan",
+          "confidence": "verified/linked",
+          "status": "usable"
+        },
+        {
+          "series_id": "fan_ai_works_views",
+          "value": 5661046,
+          "unit": "views",
+          "source": "data/ai-creator-log.json as of 2026-11-24 (YouTube views re-read 24 Nov)",
+          "method": "sum of public view counts on the logged works that show views",
+          "confidence": "verified/linked",
+          "status": "usable"
+        },
+        {
+          "series_id": "iamsrk_instagram_followers",
+          "value": null,
+          "unit": "followers",
+          "source": "Not read in this run (no signed-in Instagram session available)",
+          "method": "not read",
+          "confidence": "unavailable",
+          "status": "missing"
+        },
+        {
+          "series_id": "king_public_observable_posts",
+          "value": null,
+          "unit": "posts",
+          "source": "No verified 7 Dec total located",
+          "method": "not read",
+          "confidence": "unavailable",
+          "status": "missing"
+        }
+      ],
+      "topics": [
+        "KING's four official videos 267,441,954 views at 07:35 IST on 8 Dec (+3,094,704 since 7 Dec 07:03 IST): Title Reveal 54,423,246, Date Announcement 33,406,920, Tu Mil Jaaye 128,406,190, Daddy Cool 51,205,598",
+        "Doomsday trailer 94,118,579",
+        "Shah Rukh Khan reportedly agreed to Rohit Shetty's request to play the Golmaal 5 trailer with KING across India (Bollywood Hungama, as reported by Sacnilk, 7 Dec)",
+        "Variety (2 Dec): overseas advance bookings for KING open; Phars Film handles the international release"
+      ],
+      "notes": [
+        "YouTube read by curl from the public watch pages at 07:35 IST. Instagram, X, Sacnilk box office and Google Analytics were not read in this run (unattended, no signed-in browser sessions). Posts are not people."
+      ]
     }
   ],
   "source_rules": {
