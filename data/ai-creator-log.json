@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "Fan-made AI works about KING / Shah Rukh Khan, discovered daily across YouTube, Instagram, X and Facebook. Each item links to the creator's original post; nothing is re-hosted. Views are as reported on the date in views_asof.",
   "items": [
     {
@@ -1660,6 +1660,17 @@
     },
     {
       "day": "2026-12-07",
+      "new": 0,
+      "platforms": {
+        "youtube": 0,
+        "instagram": 0,
+        "x": 0,
+        "facebook": 0
+      },
+      "method": "daily web scan + fan submissions (no pending submissions; 6 searches across YouTube/Instagram/X, Daddy Cool AI and #KingsLairs returned only news and fact-checks about the May 2026 AI leak clip and the Dec 2025 SRK-Deepika fake song clip, plus unrelated 'Kings' pages; the 2 YouTube candidates from 4 Dec (XFjkcXvaoIg, ys_leDQarVM) still unconfirmed: oEmbed fetch needs approval in an unattended run, so not added)"
+    },
+    {
+      "day": "2026-12-08",
       "new": 0,
       "platforms": {
         "youtube": 0,
