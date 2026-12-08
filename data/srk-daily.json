@@ -2,6 +2,160 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-08-golmaal-5-king",
+   "n": 1,
+   "date": "2026-12-08",
+   "time": "07:45 IST",
+   "kicker": "SRK DAILY · Issue 34 · The release",
+   "title": "Shah Rukh Khan agrees to play the Golmaal 5 trailer with KING across India, Bollywood Hungama reports",
+   "deck": "Rohit Shetty asked; the King said yes, as reported by Sacnilk, citing Bollywood Hungama. KING opens in 16 days.",
+   "img": "/assets/srk-daily/2026-12-08-golmaal5-king.jpg",
+   "img_url": "https://www.sacnilk.com/news/shah-rukh-khan-reportedly-agrees-to-attach-golmaal-5-trailer-with-king-across-india",
+   "img_alt": "Shah Rukh Khan in KING",
+   "img_credit": "Picture: Sacnilk.",
+   "blocks": [
+    {
+     "p": "Shah Rukh Khan has agreed to Rohit Shetty's request to play the trailer of Golmaal 5 with KING in cinemas across India, Sacnilk reported on Monday, citing Bollywood Hungama. The two have a history: Shetty directed Chennai Express (2013) and Dilwale (2015) with Khan."
+    },
+    {
+     "p": "KING, directed by Siddharth Anand and produced by Red Chillies Entertainment with Marflix Pictures, opens on 24 December, 16 days from today. Variety reported on 2 December that overseas advance bookings were open, with Phars Film handling the international release. Neither Red Chillies nor Khan has announced a KING trailer date; Variety India reported in November that it would come on 14 December."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · the Golmaal 5 trailer report",
+       "https://www.sacnilk.com/news/shah-rukh-khan-reportedly-agrees-to-attach-golmaal-5-trailer-with-king-across-india"
+      ],
+      [
+       "Variety · overseas advance bookings",
+       "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#GolmaalAgain",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-08-king-buzz",
+   "n": 2,
+   "date": "2026-12-08",
+   "time": "07:45 IST",
+   "kicker": "SRK DAILY · Issue 34 · KING Buzz",
+   "title": "KING's four official videos reach 267.4 million views; Tu Mil Jaaye passes 128 million",
+   "deck": "Daddy Cool is past 51 million. The four videos gained 3.09 million views in 24 hours.",
+   "img": "/assets/srk-daily/2026-12-08-daddy-cool-frame.jpg",
+   "img_url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+   "img_alt": "A frame from Daddy Cool (KING Version)",
+   "img_credit": "Picture: T-Series on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's four official videos on YouTube stood at 267,441,954 views at 07:35 IST on Tuesday, up 3,094,704 since 07:03 IST on Monday: Title Reveal 54,423,246, Date Announcement 33,406,920, Tu Mil Jaaye 128,406,190 and Daddy Cool 51,205,598. The two songs made most of the gain: Tu Mil Jaaye added 1,862,551 views and Daddy Cool 1,111,141."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "267,441,954",
+       "read 8 Dec 07:35 IST"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "128,406,190",
+       "+1,862,551; 959,780 likes"
+      ],
+      [
+       "Daddy Cool",
+       "51,205,598",
+       "+1,111,141; 310,142 likes"
+      ],
+      [
+       "Title Reveal",
+       "54,423,246",
+       "+102,535"
+      ],
+      [
+       "Date Announcement",
+       "33,406,920",
+       "+18,477"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "94,118,579",
+       "+196,881; 2,743,100 likes"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye leads the Doomsday official trailer by 34,287,611 views. KING opens on 24 December, 16 days from today; Avengers: Doomsday opens in India on 17 December."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · 8 Dec",
+       "/king-intelligence/daily.html?date=2026-12-08"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#TuMilJaaye",
+    "#DaddyCool",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-08-overseas-bookings",
+   "n": 3,
+   "date": "2026-12-08",
+   "time": "07:45 IST",
+   "kicker": "SRK DAILY · Issue 34 · Overseas",
+   "title": "KING's overseas bookings have been open for six days; Phars Film is handling the international release",
+   "deck": "Variety reported on 2 December that tickets are on sale in international markets ahead of the 24 December opening.",
+   "img": "/assets/srk-daily/2026-12-08-variety-king.jpg",
+   "img_url": "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/",
+   "img_alt": "KING poster",
+   "img_credit": "Picture: Variety.",
+   "blocks": [
+    {
+     "p": "Overseas advance bookings for KING opened on 2 December, Variety reported in an exclusive by Naman Ramachandran. Phars Film is handling the international theatrical rollout. Ahmad Golchin, chair of Phars Film, said the opening of bookings was:"
+    },
+    {
+     "quote": {
+      "q": "an exciting milestone",
+      "by": "Ahmad Golchin, chair of Phars Film, to Variety"
+     }
+    },
+    {
+     "p": "Variety noted that two songs from the film are out, Tu Mil Jaaye with Deepika Padukone and the KING version of Daddy Cool with Kareena Kapoor Khan, and that Khan was last in the year-end window in December 2023 with Dunki."
+    },
+    {
+     "links": [
+      [
+       "Variety · the report",
+       "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-07-daddy-cool-camp-nou",
    "n": 1,
    "date": "2026-12-07",
@@ -12267,16 +12421,34 @@
   }
  ],
  "poll": {
-  "id": "campnou-2026-12-07",
-  "q": "Daddy Cool played at Camp Nou. Where should a KING song be heard next?",
+  "id": "golmaal-2026-12-08",
+  "q": "Golmaal 5's trailer may play before KING. Which trailer do you want to see first in the cinema?",
   "o": [
-   "A cricket stadium in India",
-   "A Premier League ground",
-   "Times Square",
-   "Every cinema on 24 December"
+   "KING's own trailer",
+   "Golmaal 5",
+   "Avengers: Doomsday",
+   "Any, as long as the film starts"
   ]
  },
  "beat": [
+  {
+   "t": "Golmaal 5 with KING",
+   "d": "Rohit Shetty's trailer may play before the film.",
+   "img": "/assets/srk-daily/2026-12-08-golmaal5-king.jpg",
+   "url": "?p=2026-12-08-golmaal-5-king"
+  },
+  {
+   "t": "KING: 267.4M views",
+   "d": "Four official videos; Tu Mil Jaaye past 128M.",
+   "img": "/assets/srk-daily/2026-12-08-daddy-cool-frame.jpg",
+   "url": "?p=2026-12-08-king-buzz"
+  },
+  {
+   "t": "Overseas bookings open",
+   "d": "Phars Film handles the international release.",
+   "img": "/assets/srk-daily/2026-12-08-variety-king.jpg",
+   "url": "?p=2026-12-08-overseas-bookings"
+  },
   {
    "t": "Daddy Cool at Camp Nou",
    "d": "Half-time in Barcelona; 50M views on YouTube.",
@@ -12288,18 +12460,6 @@
    "d": "Siddharth Anand to a fan asking for the trailer.",
    "img": "/assets/srk-daily/2026-12-07-srk-siddharth.jpg",
    "url": "?p=2026-12-07-sabr-shukr"
-  },
-  {
-   "t": "KING: 264.3M views",
-   "d": "Four official videos, 108.3M ahead of Ramayana's seven.",
-   "img": "/assets/srk-daily/2026-12-07-king-still.jpg",
-   "url": "?p=2026-12-07-king-buzz"
-  },
-  {
-   "t": "Look of DEHSHAT",
-   "d": "A new KING still from Red Chillies.",
-   "img": "/assets/srk-daily/2026-12-06-look-of-dehshat.jpg",
-   "url": "?p=2026-12-06-look-of-dehshat"
   }
  ],
  "fanverse": {
