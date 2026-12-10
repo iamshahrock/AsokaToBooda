@@ -603,3 +603,6 @@ Chats cannot read each other. At the end of any chat that changes the site, upda
 
 ## SRK DAILY Issue 35 + daily update (9 Dec 2026, scheduled run)
 - Stories: KING's four official videos 270,539,189 views at 07:03 IST (Tu Mil Jaaye 130,297,193, Daddy Cool 52,279,212, Title Reveal 54,534,905, Date Announcement 33,427,879; Doomsday trailer 94,312,561), Ramayana day 34 Rs 3.10 cr net (Sacnilk; ~Rs 1,078 cr net). Poll trailer-2026-12-09. Reduced run: YouTube by curl only; Instagram, X, GA, press/fan sweeps and the link-preview card were not done (no signed-in sessions). Day-before gap: the 8 Dec LinkedIn posts were never made. i.ytimg.com thumbnails download only with plain curl -sS (not in a loop with set --).
+
+## SRK DAILY Issue 36 + daily update (10 Dec 2026, scheduled run)
+- Stories: 'KING's four official videos reach 273.6 million views' (YouTube read 10 Dec 07:03 IST by curl: 273,640,350; Tu Mil Jaaye 132,210,964, Daddy Cool 53,331,400), 'Ramayana makes Rs 2.20 crore on its 35th day' (Sacnilk day 35, Rs 1,080.20 cr net). Poll trailer-2026-12-10. Unattended run: only YouTube + Sacnilk read; Instagram, X, GA, press/fan sweeps and the preview card NOT done.

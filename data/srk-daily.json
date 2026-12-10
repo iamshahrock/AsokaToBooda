@@ -2,6 +2,121 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-10-king-buzz",
+   "n": 1,
+   "date": "2026-12-10",
+   "time": "07:20 IST",
+   "kicker": "SRK DAILY · Issue 36 · KING Buzz",
+   "title": "KING's four official videos reach 273.6 million views; Tu Mil Jaaye passes 132 million",
+   "deck": "The four videos gained 3.10 million views in 24 hours. KING opens in 14 days.",
+   "img": "/assets/srk-daily/2026-12-10-dc.jpg",
+   "img_url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+   "img_alt": "Daddy Cool frame",
+   "img_credit": "Picture: T-Series on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's four official videos on YouTube stood at 273,640,350 views at 07:03 IST on Thursday, up 3,101,161 in 24 hours: Title Reveal 54,645,812, Date Announcement 33,452,174, Tu Mil Jaaye 132,210,964 and Daddy Cool 53,331,400. Tu Mil Jaaye added 1,913,771 views and Daddy Cool 1,052,188."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "273,640,350",
+       "read 10 Dec 07:03 IST"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "132,210,964",
+       "+1,913,771"
+      ],
+      [
+       "Daddy Cool",
+       "53,331,400",
+       "+1,052,188"
+      ],
+      [
+       "Title Reveal",
+       "54,645,812",
+       "+110,907"
+      ],
+      [
+       "Date Announcement",
+       "33,452,174",
+       "+24,295"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "94,479,513",
+       "+166,952"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye leads the Doomsday official trailer by 37,731,451 views. KING opens on 24 December, 14 days from today; Avengers: Doomsday opens in India on 17 December."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · 10 Dec",
+       "/king-intelligence/daily.html?date=2026-12-10"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#TuMilJaaye",
+    "#DaddyCool",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-10-ramayana-day-35",
+   "n": 2,
+   "date": "2026-12-10",
+   "time": "07:20 IST",
+   "kicker": "SRK DAILY · Issue 36 · Box office",
+   "title": "Ramayana makes ₹2.20 crore on its 35th day and stands at ₹1,080 crore net in India",
+   "deck": "As reported by Sacnilk, Wednesday's figure was below Tuesday's ₹3.10 crore.",
+   "img": "/assets/srk-daily/2026-12-10-ram.jpg",
+   "img_url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_35",
+   "img_alt": "Ramayana trailer frame",
+   "img_credit": "Picture: Sony Pictures India on YouTube.",
+   "blocks": [
+    {
+     "p": "Ramayana: Part 1 collected ₹2.20 crore net in India on its 35th day, Wednesday 9 December, as reported by Sacnilk, against ₹3.10 crore on day 34. The film's India net stands at ₹1,080.20 crore after 35 days, according to the same tracker."
+    },
+    {
+     "p": "KING, which opens on 24 December, is 14 days away. Variety India reported in November that its trailer would arrive on 14 December; neither Red Chillies Entertainment nor Shah Rukh Khan has announced a date."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 35",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_35"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-09-king-buzz",
    "n": 1,
    "date": "2026-12-09",
@@ -12536,27 +12651,27 @@
   }
  ],
  "poll": {
-  "id": "trailer-2026-12-09",
-  "q": "KING's trailer is reported for 14 December. How many views will it have in 24 hours?",
+  "id": "trailer-2026-12-10",
+  "q": "KING opens in 14 days. Which song will finish higher on YouTube by 24 December?",
   "o": [
-   "Under 20 million",
-   "20 to 50 million",
-   "50 to 100 million",
-   "Over 100 million"
+   "Tu Mil Jaaye",
+   "Daddy Cool",
+   "Both pass 150 million",
+   "Neither"
   ]
  },
  "beat": [
   {
-   "t": "KING: 270.5M views",
-   "d": "Four official videos; Tu Mil Jaaye past 130M.",
-   "img": "/assets/srk-daily/2026-12-09-tmj.jpg",
-   "url": "?p=2026-12-09-king-buzz"
+   "t": "KING: 273.6M views",
+   "d": "Four official videos; Tu Mil Jaaye past 132M.",
+   "img": "/assets/srk-daily/2026-12-10-dc.jpg",
+   "url": "?p=2026-12-10-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,078 cr",
-   "d": "Day 34: ₹3.10 crore net.",
-   "img": "/assets/srk-daily/2026-12-09-ram.jpg",
-   "url": "?p=2026-12-09-ramayana-day-34"
+   "t": "Ramayana: ₹1,080 cr",
+   "d": "Day 35: ₹2.20 crore net.",
+   "img": "/assets/srk-daily/2026-12-10-ram.jpg",
+   "url": "?p=2026-12-10-ramayana-day-35"
   },
   {
    "t": "Golmaal 5 with KING",
@@ -12715,6 +12830,7 @@
   "2026-12-06": "pdf/SRK-DAILY-Issue-32-2026-12-06.pdf",
   "2026-12-07": "pdf/SRK-DAILY-Issue-33-2026-12-07.pdf",
   "2026-12-08": "pdf/SRK-DAILY-Issue-34-2026-12-08.pdf",
-  "2026-12-09": "pdf/SRK-DAILY-Issue-35-2026-12-09.pdf"
+  "2026-12-09": "pdf/SRK-DAILY-Issue-35-2026-12-09.pdf",
+  "2026-12-10": "pdf/SRK-DAILY-Issue-36-2026-12-10.pdf"
  }
 }
