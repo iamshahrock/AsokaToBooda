@@ -12648,16 +12648,131 @@
     "#KING",
     "#SRKDaily"
    ]
+  },
+  {
+   "id": "2026-12-11-king-buzz",
+   "n": 1,
+   "date": "2026-12-11",
+   "time": "07:20 IST",
+   "kicker": "SRK DAILY · Issue 37 · KING Buzz",
+   "title": "KING's four official videos reach 276.8 million views; Tu Mil Jaaye passes 134 million",
+   "deck": "The four videos gained 3.12 million views in 24 hours. KING opens in 13 days.",
+   "img": "/assets/srk-daily/2026-12-11-tmj.jpg",
+   "img_url": "https://www.youtube.com/watch?v=BPZkZpGMpXA",
+   "img_alt": "Tu Mil Jaaye frame",
+   "img_credit": "Picture: T-Series on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's four official videos on YouTube stood at 276,758,356 views at 07:03 IST on Friday, up 3,118,006 in 24 hours: Title Reveal 54,763,560, Date Announcement 33,474,242, Tu Mil Jaaye 134,118,953 and Daddy Cool 54,401,601. Tu Mil Jaaye added 1,907,989 views and Daddy Cool 1,070,201."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "276,758,356",
+       "read 11 Dec 07:03 IST"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "134,118,953",
+       "+1,907,989"
+      ],
+      [
+       "Daddy Cool",
+       "54,401,601",
+       "+1,070,201"
+      ],
+      [
+       "Title Reveal",
+       "54,763,560",
+       "+117,748"
+      ],
+      [
+       "Date Announcement",
+       "33,474,242",
+       "+22,068"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "94,655,944",
+       "+176,431"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye leads the Doomsday official trailer by 39,463,009 views. KING opens on 24 December, 13 days from today; Avengers: Doomsday opens in India on 17 December."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · 11 Dec",
+       "/king-intelligence/daily.html?date=2026-12-11"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#TuMilJaaye",
+    "#DaddyCool",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-11-ramayana-day-36",
+   "n": 2,
+   "date": "2026-12-11",
+   "time": "07:20 IST",
+   "kicker": "SRK DAILY · Issue 37 · Box office",
+   "title": "Ramayana makes ₹1.95 crore on its 36th day and stands at ₹1,082 crore net in India",
+   "deck": "As reported by Sacnilk, Thursday's figure was below Wednesday's ₹2.20 crore.",
+   "img": "/assets/srk-daily/2026-12-11-ram.jpg",
+   "img_url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_36",
+   "img_alt": "Ramayana trailer frame",
+   "img_credit": "Picture: Sony Pictures India on YouTube.",
+   "blocks": [
+    {
+     "p": "Ramayana: Part 1 collected ₹1.95 crore net in India on its 36th day, Thursday 10 December, as reported by Sacnilk, against ₹2.20 crore on day 35. The film's India net stands at ₹1,082.15 crore after 36 days, according to the same tracker."
+    },
+    {
+     "p": "KING, which opens on 24 December, is 13 days away. Variety India reported in November that its trailer would arrive on 14 December; neither Red Chillies Entertainment nor Shah Rukh Khan has announced a date."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 36",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_36"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#KING",
+    "#SRKDaily"
+   ]
   }
  ],
  "poll": {
-  "id": "trailer-2026-12-10",
-  "q": "KING opens in 14 days. Which song will finish higher on YouTube by 24 December?",
+  "id": "trailer-2026-12-11",
+  "q": "KING opens in 13 days. Will the trailer arrive on 14 December?",
   "o": [
-   "Tu Mil Jaaye",
-   "Daddy Cool",
-   "Both pass 150 million",
-   "Neither"
+   "Yes, on 14 December",
+   "Later that week",
+   "Before 14 December",
+   "No trailer before release"
   ]
  },
  "beat": [
