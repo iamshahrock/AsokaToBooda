@@ -606,3 +606,6 @@ Chats cannot read each other. At the end of any chat that changes the site, upda
 
 ## SRK DAILY Issue 36 + daily update (10 Dec 2026, scheduled run)
 - Stories: 'KING's four official videos reach 273.6 million views' (YouTube read 10 Dec 07:03 IST by curl: 273,640,350; Tu Mil Jaaye 132,210,964, Daddy Cool 53,331,400), 'Ramayana makes Rs 2.20 crore on its 35th day' (Sacnilk day 35, Rs 1,080.20 cr net). Poll trailer-2026-12-10. Unattended run: only YouTube + Sacnilk read; Instagram, X, GA, press/fan sweeps and the preview card NOT done.
+
+## SRK DAILY Issue 37 + daily update (11 Dec 2026, scheduled run)
+- Stories: 'KING's four official videos reach 276.8 million views' (YouTube read 11 Dec 07:03 IST by curl: 276,758,356; Tu Mil Jaaye 134,118,953, Daddy Cool 54,401,601), 'Ramayana makes Rs 1.95 crore on its 36th day' (Sacnilk day 36, Rs 1,082.15 cr net). Poll trailer-2026-12-11. Unattended run: only YouTube + Sacnilk read; Instagram, X, GA, press/fan sweeps and the preview card NOT done. Issue 36 (10 Dec) LinkedIn posts were never made by that run.
