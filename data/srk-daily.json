@@ -21,10 +21,10 @@
    "blocks": [
     {
      "video": {
-      "src": "/assets/srk-daily/2026-12-13-ttip/this-time-its-personal-720.mp4",
-      "poster": "/assets/srk-daily/2026-12-13-ttip/top.jpg",
+      "src": "/assets/srk-daily/2026-12-13-ttip/this-time-its-personal-540.mp4",
       "cap": "This Time It's Personal. Edit: Shailja Gupta.",
-      "tall": true
+      "tall": true,
+      "autoplay": true
      }
     },
     {
