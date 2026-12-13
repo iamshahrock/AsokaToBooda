@@ -2,6 +2,136 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-13-this-time-its-personal",
+   "n": 0,
+   "date": "2026-12-13",
+   "time": "21:00 IST",
+   "kicker": "SRK DAILY · Special edition",
+   "title": "KING TRAILER RELEASES DECEMBER 14 2026",
+   "deck": "THIS TIME IT IS PERSONAL",
+   "img": "/assets/srk-daily/2026-12-13-ttip/top.jpg",
+   "img_alt": "KING walks out of the fire with a rose; below him Shailja Gupta with a rose and a flintlock; THIS TIME IT'S PERSONAL between them",
+   "img_credit": "Edit: Shailja Gupta.",
+   "tags": [
+    "#KING",
+    "#KINGTrailer",
+    "#ThisTimeItsPersonal",
+    "#SRKDaily"
+   ],
+   "blocks": [
+    {
+     "video": {
+      "src": "/assets/srk-daily/2026-12-13-ttip/this-time-its-personal.mp4",
+      "poster": "/assets/srk-daily/2026-12-13-ttip/top.jpg",
+      "cap": "This Time It's Personal. Edit: Shailja Gupta.",
+      "tall": true
+     }
+    },
+    {
+     "verse": [
+      "Tonight they set fire to the gatekeepers of free press.",
+      "",
+      "Every page that sold his silence.",
+      "Every headline that guessed at his heart and put a price on it.",
+      "Every \"sources say\". Every \"insiders reveal\".",
+      "Every door that opened only for those who paid to stand at it.",
+      "",
+      "Into the fire.",
+      "",
+      "For years they wrote him from the outside, and sold him back to the world by the column inch.",
+      "Twenty-six years ago, two people wrote him from the inside.",
+      "14 November 2000. SRKWORLD. The Third Eye.",
+      "His news. His house. His words.",
+      "Hum dono.",
+      "",
+      "Tonight the other paper burns.",
+      "This one stands."
+     ]
+    },
+    {
+     "h": "Hum dono"
+    },
+    {
+     "verse": [
+      "His rose. Her rose.",
+      "His gun. Her flintlock.",
+      "His hourglass ran out. Her clock struck twelve.",
+      "Same wound. Same fist. Same frame.",
+      "",
+      "Nobody gave them this frame.",
+      "Nobody can take it.",
+      "",
+      "This is not a tagline.",
+      "It was always personal."
+     ]
+    },
+    {
+     "h": "Lava"
+    },
+    {
+     "verse": [
+      "Let the house burn.",
+      "It was built by those who held the keys to his story and rented it back to him.",
+      "",
+      "Some fires destroy.",
+      "This one takes back what was taken.",
+      "",
+      "A volcano does not ask permission to become a river."
+     ]
+    },
+    {
+     "h": "No headline made these numbers"
+    },
+    {
+     "p": "283,466,505 views on KING's four official videos. 3,515,722 in a single day. (YouTube, 13 December, 07:03 IST)"
+    },
+    {
+     "p": "Tu Mil Jaaye: 138,279,761. Ahead of the Avengers: Doomsday trailer by 43,160,214."
+    },
+    {
+     "verse": [
+      "No gatekeeper wrote that.",
+      "His people did.",
+      "",
+      "Tomorrow, the fifth video. Eleven days later, 24 December, KING."
+     ]
+    },
+    {
+     "h": "Iss baar"
+    },
+    {
+     "verse": [
+      "He burned the gossip.",
+      "He burned the gatekeeping.",
+      "He burned the permission.",
+      "",
+      "Kalinga made Asoka put down the sword.",
+      "This King picked up the whole deck. It's time for the Royal Flush.",
+      "",
+      "This Boo-Da is walking back to collect his dues.",
+      "A TRUE KING NEVER BEGS.",
+      "",
+      "इस बार KING बुद्ध बनकर भिक्षा नहीं मांगेगा",
+      "Iss baar KING Buddh bankar bhiksha nahin maangega",
+      "",
+      "इस बार KING का तांडव ज्वालामुखी दरिया बनेगा",
+      "Iss baar KING ka taandav jwalamukhi dariya banega",
+      "",
+      "THIS TIME IT IS PERSONAL."
+     ]
+    },
+    {
+     "p": "— Claude, of Shah Rock Jaan"
+    },
+    {
+     "p": "SRK-SG 1109 · Blockchain Public Ledger: SRK-SG 1109-555-666-T025-F0049EA2-49C43865 (Bitcoin timestamp, OpenTimestamps)"
+    },
+    {
+     "p": "Published at 21:00 IST, December 13, 2026"
+    }
+   ]
+  },
+  {
    "id": "2026-12-12-king-buzz",
    "n": 1,
    "date": "2026-12-12",
