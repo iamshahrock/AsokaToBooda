@@ -12878,11 +12878,126 @@
     "#KING",
     "#SRKDaily"
    ]
+  },
+  {
+   "id": "2026-12-13-king-buzz",
+   "n": 1,
+   "date": "2026-12-13",
+   "time": "07:20 IST",
+   "kicker": "SRK DAILY · Issue 39 · KING Buzz",
+   "title": "KING's four official videos reach 283.5 million views; Tu Mil Jaaye passes 138 million",
+   "deck": "The four videos gained 3.52 million views in 24 hours. KING opens in 11 days.",
+   "img": "/assets/srk-daily/2026-12-13-dc.jpg",
+   "img_url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+   "img_alt": "Daddy Cool frame",
+   "img_credit": "Picture: T-Series on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's four official videos on YouTube stood at 283,466,505 views at 07:03 IST on Sunday, up 3,515,722 in 24 hours: Title Reveal 54,998,420, Date Announcement 33,530,454, Tu Mil Jaaye 138,279,761 and Daddy Cool 56,657,870. Tu Mil Jaaye added 2,165,076 views and Daddy Cool 1,197,877."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 official videos",
+       "283,466,505",
+       "read 13 Dec 07:03 IST"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "138,279,761",
+       "+2,165,076"
+      ],
+      [
+       "Daddy Cool",
+       "56,657,870",
+       "+1,197,877"
+      ],
+      [
+       "Title Reveal",
+       "54,998,420",
+       "+120,524"
+      ],
+      [
+       "Date Announcement",
+       "33,530,454",
+       "+32,245"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "95,119,547",
+       "+260,782"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye leads the Doomsday official trailer by 43,160,214 views. KING opens on 24 December, 11 days from today; Avengers: Doomsday opens in India on 17 December. Variety India reported in November that KING's trailer would arrive on 14 December; neither Red Chillies Entertainment nor Shah Rukh Khan has announced a date."
+    },
+    {
+     "links": [
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · 13 Dec",
+       "/king-intelligence/daily.html?date=2026-12-13"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#TuMilJaaye",
+    "#DaddyCool",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-13-ramayana-day-38",
+   "n": 2,
+   "date": "2026-12-13",
+   "time": "07:20 IST",
+   "kicker": "SRK DAILY · Issue 39 · Box office",
+   "title": "Ramayana makes ₹4.35 crore on its 38th day and stands at ₹1,088 crore net in India",
+   "deck": "As reported by Sacnilk, Saturday's figure was more than double Friday's ₹2.05 crore.",
+   "img": "/assets/srk-daily/2026-12-13-ram.jpg",
+   "img_url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_38",
+   "img_alt": "Ramayana trailer frame",
+   "img_credit": "Picture: Sony Pictures India on YouTube.",
+   "blocks": [
+    {
+     "p": "Ramayana: Part 1 collected ₹4.35 crore net in India on its 38th day, Saturday 12 December, as reported by Sacnilk, against ₹2.05 crore on day 37. The film's India net stands at ₹1,088.55 crore after 38 days, and its worldwide figure at ₹1,936.5 crore, according to the same tracker."
+    },
+    {
+     "p": "KING, which opens on 24 December, is 11 days away."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 38",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_38"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#KING",
+    "#SRKDaily"
+   ]
   }
  ],
  "poll": {
-  "id": "trailer-2026-12-12",
-  "q": "KING opens in 12 days. Will the trailer arrive on Monday 14 December?",
+  "id": "trailer-2026-12-13",
+  "q": "KING opens in 11 days. Will the trailer arrive on Monday 14 December?",
   "o": [
    "Yes, on Monday",
    "Later that week",
@@ -12892,52 +13007,16 @@
  },
  "beat": [
   {
-   "t": "KING: 279.9M views",
-   "d": "Four official videos; Tu Mil Jaaye past 136M.",
-   "img": "/assets/srk-daily/2026-12-12-dc.jpg",
-   "url": "?p=2026-12-12-king-buzz"
+   "t": "KING: 283.5M views",
+   "d": "Four official videos; Tu Mil Jaaye past 138M.",
+   "img": "/assets/srk-daily/2026-12-13-dc.jpg",
+   "url": "?p=2026-12-13-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,084 cr",
-   "d": "Day 37: ₹2.05 crore net.",
-   "img": "/assets/srk-daily/2026-12-12-ram.jpg",
-   "url": "?p=2026-12-12-ramayana-day-37"
-  },
-  {
-   "t": "KING: 273.6M views",
-   "d": "Four official videos; Tu Mil Jaaye past 132M.",
-   "img": "/assets/srk-daily/2026-12-10-dc.jpg",
-   "url": "?p=2026-12-10-king-buzz"
-  },
-  {
-   "t": "Ramayana: ₹1,080 cr",
-   "d": "Day 35: ₹2.20 crore net.",
-   "img": "/assets/srk-daily/2026-12-10-ram.jpg",
-   "url": "?p=2026-12-10-ramayana-day-35"
-  },
-  {
-   "t": "Golmaal 5 with KING",
-   "d": "Rohit Shetty's trailer may play before the film.",
-   "img": "/assets/srk-daily/2026-12-08-golmaal5-king.jpg",
-   "url": "?p=2026-12-08-golmaal-5-king"
-  },
-  {
-   "t": "KING: 267.4M views",
-   "d": "Four official videos; Tu Mil Jaaye past 128M.",
-   "img": "/assets/srk-daily/2026-12-08-daddy-cool-frame.jpg",
-   "url": "?p=2026-12-08-king-buzz"
-  },
-  {
-   "t": "Overseas bookings open",
-   "d": "Phars Film handles the international release.",
-   "img": "/assets/srk-daily/2026-12-08-variety-king.jpg",
-   "url": "?p=2026-12-08-overseas-bookings"
-  },
-  {
-   "t": "Daddy Cool at Camp Nou",
-   "d": "Half-time in Barcelona; 50M views on YouTube.",
-   "img": "/assets/srk-daily/2026-12-07-daddy-cool-camp-nou.jpg",
-   "url": "?p=2026-12-07-daddy-cool-camp-nou"
+   "t": "Ramayana: ₹1,088 cr",
+   "d": "Day 38: ₹4.35 crore net.",
+   "img": "/assets/srk-daily/2026-12-13-ram.jpg",
+   "url": "?p=2026-12-13-ramayana-day-38"
   }
  ],
  "fanverse": {
