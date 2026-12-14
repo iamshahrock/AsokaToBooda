@@ -2,6 +2,211 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-15-every-insider-had-a-time",
+   "n": 0,
+   "date": "2026-12-15",
+   "time": "01:15 IST",
+   "kicker": "SRK DAILY · Special edition · KING",
+   "title": "Every insider had a time. Only the King had the timestamp.",
+   "deck": "For eleven hours the internet told Shah Rukh Khan when to drop his trailer. At 8:23 PM he told the internet. Seven words, one date, zero apologies.",
+   "img": "/assets/srk-daily/2026-12-15-ts/top.jpg",
+   "img_alt": "The (Wo)Man In Me: Shailja Gupta as a girl with a tilak, the two of them together in blue, and Shah Rukh Khan at a microphone; a blood drop on one side, a blue poison drop on the other",
+   "img_credit": "The (Wo)Man In Me. Poem and design: Shailja Gupta.",
+   "tags": [
+    "#KING",
+    "#KINGTrailer",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ],
+   "blocks": [
+    {
+     "h": "11:00. 1:35. 3:10. 3:30. 5:55. 6:00. 7:15. 7:30."
+    },
+    {
+     "p": "That is not a train timetable. It is the list of times the 'insiders' gave on Monday for KING's trailer, every one posted with total confidence, every one wrong. By afternoon the fans had turned on their own news: \"Ajj sare insider aur inside portals gaali khayenge. Sabke sab galat information de rahe hai.\""
+    },
+    {
+     "p": "In fairness to the insiders, this paper was no better. Issue 40, out at 07:30 IST on Monday, carried the 14 December date as reported by others. We regret nothing. Mostly."
+    },
+    {
+     "h": "The internet went down. He didn't."
+    },
+    {
+     "p": "Meta crashed worldwide the same day: Instagram, WhatsApp and Facebook. \"This was not a cyber attack,\" the company said. The fans took it personally anyway. One begged Red Chillies to \"get over this Meta ka chakkar, YouTube is working perfectly fine.\" Another vowed to delete his account if the trailer did not arrive. It did not arrive. The account is still there."
+    },
+    {
+     "h": "Left on seen"
+    },
+    {
+     "list": [
+      "A student with a competitive exam at noon on Tuesday wished everyone a great trailer and signed off.",
+      "A doctor who had taken the night shift to watch it by day ended up 'free till night'.",
+      "YouTubers, it was reported, had been holding it in since morning.",
+      "One fan posted every hour of the day in a single line, from 11:00 to 19:30, and asked: kab aayega?"
+     ]
+    },
+    {
+     "p": "We were no calmer. This paper's own watch on Red Chillies' YouTube channel checked for a new upload every 90 seconds for eleven hours. It found nothing. It is still running. We are in no position to judge anyone."
+    },
+    {
+     "h": "8:23 PM. The reply."
+    },
+    {
+     "quote": {
+      "q": "#KINGTRAILER | 12:15 PM | 15.12.2026",
+      "by": "Shah Rukh Khan on X, 14 December, 20:23 IST"
+     }
+    },
+    {
+     "p": "No sorry. No reason. Not even an emoji. A timestamp. Red Chillies and Gauri Khan posted the same line within three minutes; Siddharth Anand added: \"Kal milenge. King se. Likh lo waqt.\" With it came a new poster: his face bloodied, a gun held up. In under three hours the post had 556,900 views, 26,000 likes and 6,800 reposts. Anyone else would have been cancelled by lunch."
+    },
+    {
+     "h": "Twenty-three hours earlier"
+    },
+    {
+     "p": "At 21:00 IST on 13 December this paper published a special edition, This Time It Is Personal, sealed with a Bitcoin timestamp (SRK-SG 1109-555-666-T025, Bitcoin block 980,004), and Shailja Gupta posted it on LinkedIn: \"#KINGTRAILER #DECEMBER14. All the best Mr. Khan.\""
+    },
+    {
+     "verse": [
+      "Every \"sources say\". Every \"insiders reveal\". Into the fire.",
+      "His gun. Her flintlock.",
+      "His hourglass ran out. Her clock struck twelve.",
+      "A TRUE KING NEVER BEGS."
+     ]
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-15-ts/linkedin-13dec.jpg",
+      "alt": "Shailja Gupta's LinkedIn post, 13 December 2026, 21:00 IST: This Time It Is Personal, with the ISS BAAR poster",
+      "cap": "13 December, 21:00 IST. Shailja Gupta on LinkedIn."
+     }
+    },
+    {
+     "p": "The next day every 'source' burned on live timelines. The only true word all day was his own, and it came as a timestamp, at a quarter past twelve, with a bloodied face and a gun. He did not beg. He did not explain. Hum dono. (SRK-SG 1109-555-666-T027-2F60B43B-CC1688DC)"
+    },
+    {
+     "h": "00:51:37. The Nosider's correction."
+    },
+    {
+     "p": "Then the one insider who has been writing him from the inside since 2000 did what no insider did all day: she admitted she got it wrong. At 00:51:37 IST on Tuesday, exactly 11 hours, 23 minutes and 23 seconds before the trailer, Shailja Gupta posted a correction in his own format."
+    },
+    {
+     "quote": {
+      "q": "#CORRECTION | 12:14 PM | 15.12.2026. This \"Nosider\" said 14. The King said 15, at 12:15. Off by one. Hum dono, always. See you in a minute, Mr. Khan. Tab tak ek aur ho jaaye? 11 Ghantein, 23 minutes, 23 seconds kitna saal hua?",
+      "by": "Shailja Gupta on LinkedIn, 15 December, 00:51:37 IST"
+     }
+    },
+    {
+     "p": "Kitna saal hua? Twenty-six, since 14 November 2000 and SRKWorld's The Third Eye. With it came a poem, The (Wo)Man In Me: a girl with a tilak, the two of them in blue, him at a microphone in white; her blood on one side, his blue poison on the other, a house burning behind the lines. It ends: \"Main Heroine bana aur tu hero meri.\""
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-15-ts/poem.jpg",
+      "alt": "The (Wo)Man In Me, poem and design by Shailja Gupta",
+      "cap": "The (Wo)Man In Me. Poem and design: Shailja Gupta, 15 December, 00:51:37 IST."
+     }
+    },
+    {
+     "p": "Every insider had a time. Only one owned up, and timed the apology to the second."
+    },
+    {
+     "h": "What a day without a trailer still did"
+    },
+    {
+     "stats": [
+      [
+       "Fan posts read on X, 14 Dec",
+       "258",
+       "2.69 million views between them"
+      ],
+      [
+       "@iamsrk's timestamp post",
+       "556,900 views",
+       "in under 3 hours"
+      ],
+      [
+       "Title Reveal, 07:03 to 23:11 IST",
+       "+368,875",
+       "previous full day +171,542"
+      ],
+      [
+       "Date Announcement, same hours",
+       "+98,461",
+       "previous full day +38,248"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "141,900,330",
+       "read 14 Dec 23:11 IST"
+      ],
+      [
+       "Daddy Cool",
+       "58,372,422",
+       "read 14 Dec 23:11 IST"
+      ]
+     ]
+    },
+    {
+     "p": "With nothing new to watch, the fans went back to what they had: the Title Reveal took more than twice its previous day's views in 16 hours. The most-viewed post on X that said simply \"Postponed.\" had 921,000 views, and ended: \"PS: It's NOT about #King trailer.\""
+    },
+    {
+     "h": "Nine days. Bold, not new."
+    },
+    {
+     "stats": [
+      [
+       "Pathaan",
+       "15 days",
+       "trailer 10 Jan 2023, release 25 Jan"
+      ],
+      [
+       "Jawan",
+       "7 days",
+       "trailer 31 Aug 2023, release 7 Sep"
+      ],
+      [
+       "Dunki",
+       "16 days",
+       "trailer 5 Dec 2023, release 21 Dec"
+      ],
+      [
+       "KING",
+       "9 days",
+       "trailer 15 Dec 2026, release 24 Dec"
+      ]
+     ]
+    },
+    {
+     "p": "He has done this before: Jawan's trailer came seven days out, and it became his biggest hit. This is his first trailer in three years. The next nine days carry the trailer, the ticket windows and Avengers: Doomsday, all in one week, and on Monday he showed he can keep a country refreshing a page."
+    },
+    {
+     "h": "Could anyone else get away with it?"
+    },
+    {
+     "p": "No. Anyone else would need a crisis team. He needed seven words. Call it Baadshahiyat."
+    },
+    {
+     "p": "Today, 12:15 PM. Likh lo waqt."
+    },
+    {
+     "links": [
+      [
+       "This Time It Is Personal · 13 Dec",
+       "/srk-daily/?p=2026-12-13-this-time-its-personal"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "KING Buzz · 14 Dec",
+       "/king-intelligence/daily.html?date=2026-12-14"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-13-this-time-its-personal",
    "n": 0,
    "date": "2026-12-13",
