@@ -112,18 +112,6 @@
     },
     {
       "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=kbJ4xFdx4Bs",
-      "id": "kbJ4xFdx4Bs",
-      "title": "KING Official Trailer — AI Concept",
-      "creator": "Moovlywood",
-      "kind": "AI-generated concept trailer",
-      "views": 27,
-      "views_asof": "2026-12-04",
-      "found": "2026-10-10",
-      "source": "KING Intelligence 2.0 corpus"
-    },
-    {
-      "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=oRmVouh81E0",
       "id": "oRmVouh81E0",
       "title": "KING — AI Concept Song",
@@ -214,18 +202,6 @@
       "creator": "CINE GURU",
       "kind": "fan-made trailer / AI-assisted content",
       "views": 12232,
-      "views_asof": "2026-12-04",
-      "found": "2026-10-10",
-      "source": "KING Intelligence 2.0 corpus"
-    },
-    {
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=msrLItKRKug",
-      "id": "msrLItKRKug",
-      "title": "King — Official Trailer · Fan-Made",
-      "creator": "Movie Cruzzer",
-      "kind": "fan-made trailer",
-      "views": 180552,
       "views_asof": "2026-12-04",
       "found": "2026-10-10",
       "source": "KING Intelligence 2.0 corpus"
@@ -697,19 +673,6 @@
       "views_asof": "2026-12-04",
       "found": "2026-11-09",
       "published": "2026-11-04",
-      "source": "YouTube sweep 9 Nov 2026 (20 searches, last week + last month)"
-    },
-    {
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=wnlJYq7wQuc",
-      "id": "wnlJYq7wQuc",
-      "title": "King Trailer Teaser | Shah Rukh Khan | King Movie Teaser Self Fan Made Creation",
-      "creator": "Clay Vines",
-      "kind": "fan-made concept trailer",
-      "views": 59338,
-      "views_asof": "2026-12-04",
-      "found": "2026-11-09",
-      "published": "2026-10-29",
       "source": "YouTube sweep 9 Nov 2026 (20 searches, last week + last month)"
     },
     {
