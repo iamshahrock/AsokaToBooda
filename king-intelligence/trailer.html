@@ -50,6 +50,11 @@ table.tr-t{width:100%;border-collapse:collapse;font-size:14px}.tr-t th,.tr-t td{
 <div class="tr-stats" id="allStats"></div>
 <div style="overflow-x:auto"><table class="tr-t" id="allTbl"></table></div>
 <p class="tr-note" id="allNote"></p>
+<h3 style="margin-top:18px">Fans and trade, re-uploading the full trailer</h3>
+<p class="tr-note" style="font-size:14px;color:inherit">Fan clubs and trade accounts are posting the whole trailer on their own feeds, and nobody is taking them down. Shah Rukh Khan is letting the trailer travel on every feed instead of locking it to one platform: the end of YouTube's monopoly on the trailer count. Every one of those views is a view YouTube never sees.</p>
+<div class="tr-stats" id="fanStats"></div>
+<div style="overflow-x:auto"><table class="tr-t" id="fanTbl"></table></div>
+<p class="tr-note" id="fanNote"></p>
 <h3 style="margin-top:18px">The educated estimate</h3><div class="tr-marker" id="est" style="background:#1d1a10;border-color:#5a4a1a"></div>
 </section>
 <section class="tr-sec"><h3>The climb</h3><div class="tr-chart" id="chart"></div></section>
@@ -82,8 +87,13 @@ fetch('/data/king-trailer-hourly.json?'+Date.now()).then(function(r){return r.js
   rows.sort(function(a,b){return 0;});
   document.getElementById('allTbl').innerHTML='<tr><th>Platform</th><th>Posted by</th><th>Views</th><th>Likes</th></tr>'+rows.map(function(r){return '<tr><td>'+r[0]+'</td><td style="text-align:left"><a href="'+r[3]+'" target="_blank" rel="noopener">'+r[1]+'</a> <small>'+r[2]+'</small></td><td>'+r[4]+'</td><td>'+r[5]+'</td></tr>';}).join('');
   document.getElementById('allNote').innerHTML='Read '+N.read.slice(11,16)+' IST. Instagram shows rounded figures (1.6M = 1,600,000 counted). Not posted yet at that time: '+N.not_yet.join(', ')+'. Trade and fan accounts that re-uploaded the trailer are not counted.';
+
+ var F=D.fans,fm=0,fe=0;if(F){fm=F.measured.reduce(function(t,r){return t+r.views;},0);var fl=F.measured.reduce(function(t,r){return t+r.likes;},0),vpl=fm/fl,rest=Math.max(0,F.likes_found-F.likes_of_measured_at_search);fe=Math.round(rest*vpl);
+  document.getElementById('fanStats').innerHTML=[[F.posts_found,'re-upload posts found on X'],[fm,'views counted on the '+F.measured.length+' biggest'],[fe,'estimated on the other '+(F.posts_found-F.measured.length)],[fm+fe,'X fan + trade total']].map(function(c){return '<div class="tr-stat"><b>'+f(c[0])+'</b><span>'+c[1]+'</span></div>';}).join('');
+  document.getElementById('fanTbl').innerHTML='<tr><th>Posted by</th><th>Views</th><th>Likes</th></tr>'+F.measured.map(function(r){return '<tr><td style="text-align:left"><a href="'+r.url+'" target="_blank" rel="noopener">'+r.who+'</a> <small>@'+r.handle+'</small></td><td>'+f(r.views)+'</td><td>'+f(r.likes)+'</td></tr>';}).join('');
+  document.getElementById('fanNote').innerHTML='Read '+F.read.slice(11,16)+' IST. '+F.search+'. The '+F.measured.length+' biggest were opened one by one; together they show '+vpl.toFixed(1)+' views per like, and that ratio is applied to the '+f(F.likes_found-F.likes_of_measured_at_search)+' likes on the rest. Instagram and Facebook fan re-uploads are not counted yet, so this is a floor.';}
   if(D.estimate&&YL){var B=D.estimate.basis,rt=B.map(function(b){return b.views/b.likes;}),lo=Math.min.apply(null,rt),hi=Math.max.apply(null,rt),e1=YL.likes*lo,e2=YL.likes*hi,r5=function(n){return (n/1e6).toFixed(1)+' million';};
-   document.getElementById('est').innerHTML='<b>YouTube, real views: about '+r5(e1)+' to '+r5(e2)+'</b> at '+YL.t.slice(11,16)+' IST.<br><small>How: YouTube shows likes live but holds views back. KING\'s own songs give the ratio: '+B.map(function(b,i){return b.video+' had '+Math.round(rt[i])+' views per like';}).join('; ')+'. '+f(YL.likes)+' likes × '+Math.round(lo)+' to '+Math.round(hi)+' = the range.</small><br><b style="display:block;margin-top:8px">The trailer everywhere: about '+r5(e1+ig+xv)+' to '+r5(e2+ig+xv)+'</b><small>= that YouTube range + '+f(ig+xv)+' native views counted on Instagram and X. An estimate, labelled as one; the counted figures above are exact as shown.</small>';}
+   document.getElementById('est').innerHTML='<b>YouTube, real views: about '+r5(e1)+' to '+r5(e2)+'</b> at '+YL.t.slice(11,16)+' IST.<br><small>How: YouTube shows likes live but holds views back. KING\'s own songs give the ratio: '+B.map(function(b,i){return b.video+' had '+Math.round(rt[i])+' views per like';}).join('; ')+'. '+f(YL.likes)+' likes × '+Math.round(lo)+' to '+Math.round(hi)+' = the range.</small><br><b style="display:block;margin-top:8px">The trailer everywhere: about '+r5(e1+ig+xv+fm+fe)+' to '+r5(e2+ig+xv+fm+fe)+'</b><small>= that YouTube range + '+f(ig+xv)+' native views from SRK, Red Chillies and the cast on Instagram and X + '+f(fm+fe)+' on fan and trade re-uploads on X. An estimate, labelled as one; the counted figures above are exact as shown.</small>';}
  }
  var W=900,H=300,pd=46,xs=R.map(function(r){return r.ms;}),x0=REL,x1=Math.max(REL+24*36e5,xs[xs.length-1]);
  function line(k,col){var pts=R.filter(function(r){return r[k]!=null;});if(!pts.length)return '';var mx=Math.max.apply(null,pts.map(function(r){return r[k];}))||1;

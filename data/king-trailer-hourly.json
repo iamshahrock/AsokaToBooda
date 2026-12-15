@@ -164,5 +164,77 @@
     "likes": 137656
    }
   ]
+ },
+ "fans": {
+  "read": "2026-12-15T13:01+05:30",
+  "search": "X search: #KINGTrailer or 'KING trailer', native video posts, no replies, since 15 Dec (Top, scrolled 40 times)",
+  "posts_found": 133,
+  "likes_found": 17617,
+  "likes_of_measured_at_search": 12083,
+  "measured": [
+   {
+    "who": "taran adarsh (trade)",
+    "handle": "taran_adarsh",
+    "url": "https://x.com/taran_adarsh/status/2132729860296708240",
+    "views": 106733,
+    "likes": 4536
+   },
+   {
+    "who": "Sumit Kadel (trade)",
+    "handle": "SumitkadeI",
+    "url": "https://x.com/SumitkadeI/status/2132730950404735327",
+    "views": 34224,
+    "likes": 1529
+   },
+   {
+    "who": "Its CineHub",
+    "handle": "Its_CineHub",
+    "url": "https://x.com/Its_CineHub/status/2132729185642987974",
+    "views": 29385,
+    "likes": 1636
+   },
+   {
+    "who": "Aavishkar",
+    "handle": "aavishhkar",
+    "url": "https://x.com/aavishhkar/status/2132731149596438861",
+    "views": 16112,
+    "likes": 1598
+   },
+   {
+    "who": "iamsrk_brk (fan)",
+    "handle": "iamsrk_brk",
+    "url": "https://x.com/iamsrk_brk/status/2132733078993043934",
+    "views": 14156,
+    "likes": 446
+   },
+   {
+    "who": "Joginder Tuteja (trade)",
+    "handle": "Tutejajoginder",
+    "url": "https://x.com/Tutejajoginder/status/2132730767822422237",
+    "views": 9173,
+    "likes": 470
+   },
+   {
+    "who": "SAMTHEBESTEST_ (fan)",
+    "handle": "SAMTHEBESTEST_",
+    "url": "https://x.com/SAMTHEBESTEST_/status/2132731146396156203",
+    "views": 8959,
+    "likes": 464
+   },
+   {
+    "who": "wwsrkx (fan)",
+    "handle": "wwsrkx",
+    "url": "https://x.com/wwsrkx/status/2132731022064353547",
+    "views": 6335,
+    "likes": 417
+   },
+   {
+    "who": "SRK Universe Fan Club",
+    "handle": "SRKUniverse",
+    "url": "https://x.com/SRKUniverse/status/2132730857949741181",
+    "views": 5106,
+    "likes": 220
+   }
+  ]
  }
 }
