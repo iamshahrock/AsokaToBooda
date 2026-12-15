@@ -23,5 +23,146 @@
    "likes": 90885,
    "comments": "18K"
   }
- ]
+ ],
+ "native": {
+  "read": "2026-12-15T12:52+05:30",
+  "instagram": [
+   {
+    "who": "Shah Rukh Khan",
+    "handle": "iamsrk",
+    "url": "https://www.instagram.com/reel/Dg9a3Q9IdZ-/",
+    "views": 1600000,
+    "shown": "1.6M"
+   },
+   {
+    "who": "Red Chillies Entertainment",
+    "handle": "redchilliesent",
+    "url": "https://www.instagram.com/reel/Dg9Z4R4obNZ/",
+    "views": 417000,
+    "shown": "417K"
+   },
+   {
+    "who": "Raghav Juyal",
+    "handle": "raghavjuyal",
+    "url": "https://www.instagram.com/reel/Dg9b2txK_vj/",
+    "views": 276000,
+    "shown": "276K"
+   },
+   {
+    "who": "Suhana Khan",
+    "handle": "suhanakhan2",
+    "url": "https://www.instagram.com/reel/Dg9a1ssxK5L/",
+    "views": 154000,
+    "shown": "154K"
+   },
+   {
+    "who": "Abhishek Bachchan",
+    "handle": "bachchan",
+    "url": "https://www.instagram.com/reel/Dg9agL_oDtR/",
+    "views": 95700,
+    "shown": "95.7K"
+   },
+   {
+    "who": "Siddharth Anand",
+    "handle": "s1danand",
+    "url": "https://www.instagram.com/reel/Dg9aKcDNmL3/",
+    "views": 42700,
+    "shown": "42.7K"
+   },
+   {
+    "who": "Arshad Warsi",
+    "handle": "arshad_warsi",
+    "url": "https://www.instagram.com/reel/Dg9aBoKIqGI/",
+    "views": 36500,
+    "shown": "36.5K"
+   },
+   {
+    "who": "Gauri Khan",
+    "handle": "gaurikhan",
+    "url": "https://www.instagram.com/reel/Dg9cDQuoclb/",
+    "views": 29200,
+    "shown": "29.2K"
+   },
+   {
+    "who": "Anil Kapoor",
+    "handle": "anilskapoor",
+    "url": "https://www.instagram.com/reel/Dg9aas6R4Pj/",
+    "views": 28200,
+    "shown": "28.2K"
+   },
+   {
+    "who": "Jackie Shroff",
+    "handle": "apnabhidu",
+    "url": "https://www.instagram.com/reel/Dg9bKg_IMGO/",
+    "views": 9515,
+    "shown": "9,515"
+   }
+  ],
+  "x": [
+   {
+    "who": "Shah Rukh Khan",
+    "handle": "iamsrk",
+    "url": "https://x.com/iamsrk/status/2132729277766619468",
+    "views": 356029,
+    "likes": 13935
+   },
+   {
+    "who": "Siddharth Anand",
+    "handle": "justSidAnand",
+    "url": "https://x.com/justSidAnand/status/2132730518626263259",
+    "views": 67863,
+    "likes": 7151
+   },
+   {
+    "who": "Red Chillies Entertainment",
+    "handle": "RedChilliesEnt",
+    "url": "https://x.com/RedChilliesEnt/status/2132729385128218626",
+    "views": 50864,
+    "likes": 4396
+   },
+   {
+    "who": "Abhishek Bachchan",
+    "handle": "juniorbachchan",
+    "url": "https://x.com/juniorbachchan/status/2132730685383487683",
+    "views": 43195,
+    "likes": 4092
+   },
+   {
+    "who": "Anil Kapoor",
+    "handle": "AnilKapoor",
+    "url": "https://x.com/AnilKapoor/status/2132732133542412406",
+    "views": 17735,
+    "likes": 2061
+   },
+   {
+    "who": "Arshad Warsi",
+    "handle": "ArshadWarsi",
+    "url": "https://x.com/ArshadWarsi/status/2132735684045930550",
+    "views": 3257,
+    "likes": 218
+   }
+  ],
+  "not_yet": [
+   "Deepika Padukone",
+   "Kareena Kapoor Khan",
+   "Jaideep Ahlawat",
+   "Rani Mukerji (not on social media)",
+   "Abhay Verma (account not found)",
+   "Mamta Anand (account not found)"
+  ]
+ },
+ "estimate": {
+  "basis": [
+   {
+    "video": "Tu Mil Jaaye, first 24 hours",
+    "views": 36300000,
+    "likes": 430000
+   },
+   {
+    "video": "Daddy Cool (KING Version), 28 Nov 07:04 IST",
+    "views": 7494167,
+    "likes": 137656
+   }
+  ]
+ }
 }
