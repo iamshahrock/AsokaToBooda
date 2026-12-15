@@ -45,6 +45,13 @@ table.tr-t{width:100%;border-collapse:collapse;font-size:14px}.tr-t th,.tr-t td{
 </section>
 <div class="tr-marker"><b>12:14 PM · one minute before the trailer:</b> King Radhe, 23 seconds of Shah Rukh Khan turning into Radha, sealed as SRK-SG-1109-555-666-T028-5C48B60A-D6F5DAB0-15.12.2026. <a href="/srk-daily/?p=2026-12-15-king-radhe">Watch it on SRK DAILY →</a></div>
 <div class="tr-stats" id="stats"></div>
+<section class="tr-sec" id="all"><h3>Everywhere, not just YouTube</h3>
+<p class="tr-note" style="font-size:14px;color:inherit">Shah Rukh Khan, Red Chillies and the cast uploaded the trailer natively on Instagram and X, not as YouTube links. Those views never reach YouTube's counter, so YouTube alone undercounts the trailer. Below, every native upload we found, read from each post as shown.</p>
+<div class="tr-stats" id="allStats"></div>
+<div style="overflow-x:auto"><table class="tr-t" id="allTbl"></table></div>
+<p class="tr-note" id="allNote"></p>
+<h3 style="margin-top:18px">The educated estimate</h3><div class="tr-marker" id="est" style="background:#1d1a10;border-color:#5a4a1a"></div>
+</section>
 <section class="tr-sec"><h3>The climb</h3><div class="tr-chart" id="chart"></div></section>
 <section class="tr-sec"><h3>Every hour, the jump</h3><div style="overflow-x:auto"><table class="tr-t" id="tbl"></table></div>
 <p class="tr-note" id="note"></p></section>
@@ -66,6 +73,18 @@ fetch('/data/king-trailer-hourly.json?'+Date.now()).then(function(r){return r.js
  R.slice().reverse().forEach(function(r,i,a){var p=a[i+1];h+='<tr><td>'+r.t.slice(5,16).replace('T',' ')+'</td><td>'+hm(r.ms-REL)+'</td>'+cols.map(function(c){var v=r[c[0]];return '<td>'+f(v)+(p&&v!=null&&p[c[0]]!=null?'<br><small class="up">'+d(v,p[c[0]])+'</small>':'')+'</td>';}).join('')+'</tr>';});
  document.getElementById('tbl').innerHTML=h;
  document.getElementById('note').innerHTML=(D.note||'');
+
+ var N=D.native;if(N){
+  var ig=N.instagram.reduce(function(t,r){return t+r.views;},0),xv=N.x.reduce(function(t,r){return t+r.views;},0);
+  var yl=R.filter(function(r){return typeof r.likes=='number';}),YL=yl[yl.length-1],yv=R.filter(function(r){return typeof r.views=='number';}).pop();
+  document.getElementById('allStats').innerHTML=[[ig,'Instagram, '+N.instagram.length+' native reels'],[xv,'X, '+N.x.length+' native videos'],[yv?yv.views:null,'YouTube counter (held low)'],[ig+xv+(yv?yv.views:0),'Counted so far, all three']].map(function(c){return '<div class="tr-stat"><b>'+f(c[0])+'</b><span>'+c[1]+'</span></div>';}).join('');
+  var rows=N.instagram.map(function(r){return ['Instagram',r.who,'@'+r.handle,r.url,r.shown,''];}).concat(N.x.map(function(r){return ['X',r.who,'@'+r.handle,r.url,f(r.views),f(r.likes)];}));
+  rows.sort(function(a,b){return 0;});
+  document.getElementById('allTbl').innerHTML='<tr><th>Platform</th><th>Posted by</th><th>Views</th><th>Likes</th></tr>'+rows.map(function(r){return '<tr><td>'+r[0]+'</td><td style="text-align:left"><a href="'+r[3]+'" target="_blank" rel="noopener">'+r[1]+'</a> <small>'+r[2]+'</small></td><td>'+r[4]+'</td><td>'+r[5]+'</td></tr>';}).join('');
+  document.getElementById('allNote').innerHTML='Read '+N.read.slice(11,16)+' IST. Instagram shows rounded figures (1.6M = 1,600,000 counted). Not posted yet at that time: '+N.not_yet.join(', ')+'. Trade and fan accounts that re-uploaded the trailer are not counted.';
+  if(D.estimate&&YL){var B=D.estimate.basis,rt=B.map(function(b){return b.views/b.likes;}),lo=Math.min.apply(null,rt),hi=Math.max.apply(null,rt),e1=YL.likes*lo,e2=YL.likes*hi,r5=function(n){return (n/1e6).toFixed(1)+' million';};
+   document.getElementById('est').innerHTML='<b>YouTube, real views: about '+r5(e1)+' to '+r5(e2)+'</b> at '+YL.t.slice(11,16)+' IST.<br><small>How: YouTube shows likes live but holds views back. KING\'s own songs give the ratio: '+B.map(function(b,i){return b.video+' had '+Math.round(rt[i])+' views per like';}).join('; ')+'. '+f(YL.likes)+' likes × '+Math.round(lo)+' to '+Math.round(hi)+' = the range.</small><br><b style="display:block;margin-top:8px">The trailer everywhere: about '+r5(e1+ig+xv)+' to '+r5(e2+ig+xv)+'</b><small>= that YouTube range + '+f(ig+xv)+' native views counted on Instagram and X. An estimate, labelled as one; the counted figures above are exact as shown.</small>';}
+ }
  var W=900,H=300,pd=46,xs=R.map(function(r){return r.ms;}),x0=REL,x1=Math.max(REL+24*36e5,xs[xs.length-1]);
  function line(k,col){var pts=R.filter(function(r){return r[k]!=null;});if(!pts.length)return '';var mx=Math.max.apply(null,pts.map(function(r){return r[k];}))||1;
   return '<polyline fill="none" stroke="'+col+'" stroke-width="3" points="'+pts.map(function(r){return (pd+(r.ms-x0)/(x1-x0)*(W-2*pd)).toFixed(1)+','+(H-pd-(r[k]/mx)*(H-2*pd)).toFixed(1);}).join(' ')+'"/>'+pts.map(function(r){return '<circle r="3.5" fill="'+col+'" cx="'+(pd+(r.ms-x0)/(x1-x0)*(W-2*pd)).toFixed(1)+'" cy="'+(H-pd-(r[k]/mx)*(H-2*pd)).toFixed(1)+'"/>';}).join('');}
