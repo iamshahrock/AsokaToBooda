@@ -178,6 +178,9 @@ body{background:var(--bg)}
 .fp .ehf em{display:inline-block;margin-top:8px;font-style:normal;color:var(--gold);font-weight:700;font-size:13px}
 .fp .ehf:hover b{color:var(--red-hi)}
 /* Trailer eve banner (owner, 13 Dec 2026: 'post it on the MAIN HOME PAGE with a headline about the trailer releasing tomorrow') */
+.kt-story{display:block;margin:14px 0 0;padding:12px 14px;border:1px solid #3a2020;background:#140c0c;text-decoration:none;color:var(--ink)}.kt-story:hover{border-color:var(--red-hi)}
+.kt-story b{display:block;margin:6px 0 8px;font:400 clamp(22px,2.8vw,34px)/1.08 Anton,Impact,sans-serif;text-transform:uppercase;color:#fff}.kt-story span{display:block;font:500 15px/1.45 Archivo,sans-serif;color:#e8dfd8}
+.kt-story strong{display:block;margin-top:8px;font:400 clamp(17px,2vw,22px) Anton,Impact,sans-serif;color:var(--gold)}
 .kt{margin:0 0 16px;padding:14px;border:2px solid var(--red);background:#0f0909}
 .kt-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;margin:0 0 14px}
 .kt-head a{display:block;text-decoration:none;color:var(--ink);padding:12px 14px;border:1px solid #3a2020;background:#140c0c}.kt-head a:hover{border-color:var(--red-hi)}
@@ -219,6 +222,7 @@ body{background:var(--bg)}
       <a href="srk-daily/?p=2026-12-13-this-time-its-personal"><video src="assets/srk-daily/2026-12-13-ttip/this-time-its-personal-540.mp4" muted autoplay loop playsinline preload="metadata"></video><b>This Time It's Personal</b><small>13 Dec 2026 · Shailja Gupta</small></a>
       <a href="srk-daily/?p=2026-12-15-king-radhe"><video src="assets/srk-daily/2026-12-15-king-radhe.mp4" muted autoplay loop playsinline preload="metadata"></video><b>King Radhe</b><small>15 Dec 2026, 12:14 PM · Shailja Gupta</small></a>
     </div>
+    <a class="kt-story" href="srk-daily/?p=2026-12-15-king-trailer-hour-by-hour"><small>SRK DAILY · KING Buzz · Live, updated every hour</small><b>KING's trailer, hour by hour: YouTube is only one screen</b><span>Shah Rukh Khan, Red Chillies and the cast uploaded the trailer natively on Instagram and X, and fans are re-uploading it in full. Nobody is stopping them: the end of YouTube's monopoly on the trailer count.</span><strong data-ktlive="mini"></strong><em>Read the article →</em></a>
   </section>
   <div class="fp-grid">
     <div class="fp-l">
@@ -401,5 +405,6 @@ au.addEventListener('ended',function(){ga('anthem_complete',base({seconds:Math.r
 [].forEach.call(document.querySelectorAll('#homeSongs [data-ga="composer"], #homeSongs2 [data-ga="composer"]'),function(cl){cl.addEventListener('click',function(){ga('anthem_composer_click',{composer:'Pragnesh S. Singh',anthem_version:cl.closest('#homeSongs2')?'Version 2':'Version 1',link_url:cl.href,page_section:'home'});});});})();
 </script>
 <script>fetch('data/king-trailer-hourly.json?'+Date.now()).then(function(r){return r.json()}).then(function(D){var R=D.readings,L={},T='';R.forEach(function(r){['views','likes','comments'].forEach(function(k){if(r[k]!=null){L[k]=r[k];T=r.t;}})});L.t=T;var f=function(n){return n==null?'N/A':typeof n=='string'?n:Number(n).toLocaleString('en-IN')};var b=document.querySelectorAll('#ktN b');b[0].textContent=f(L.views);b[1].textContent=f(L.likes);b[2].textContent=f(L.comments);document.getElementById('ktAs').textContent='Read '+L.t.slice(11,16)+' IST · updated every hour';var N=D.native,F=D.fans;if(N&&F&&D.estimate&&typeof L.likes=='number'){var nv=N.instagram.concat(N.x).reduce(function(t,r){return t+r.views},0),fm=F.measured.reduce(function(t,r){return t+r.views},0),fl=F.measured.reduce(function(t,r){return t+r.likes},0),fe=(F.likes_found-F.likes_of_measured_at_search)*fm/fl,rt=D.estimate.basis.map(function(b){return b.views/b.likes}),lo=Math.min.apply(null,rt),hi=Math.max.apply(null,rt),m=function(n){return (n/1e6).toFixed(1)};document.getElementById('ktAll').textContent='Everywhere: about '+m(L.likes*lo+nv+fm+fe)+' to '+m(L.likes*hi+nv+fm+fe)+' million views';}}).catch(function(){});</script>
+<script src="assets/king-trailer-live.js" defer></script>
 </body>
 </html>
