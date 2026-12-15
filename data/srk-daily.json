@@ -2,6 +2,98 @@
   "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
   "posts": [
     {
+      "id": "2026-12-15-king-radhe",
+      "n": -1,
+      "date": "2026-12-15",
+      "time": "12:14 IST",
+      "kicker": "SRK DAILY · Special edition · KING Trailer Day",
+      "title": "KING RADHE: one minute before the King",
+      "deck": "At 12:14 PM, one minute before Red Chillies released KING's trailer, Shailja Gupta posted King Radhe: 23 seconds of Shah Rukh Khan turning into Radha, sealed on Bitcoin before it went out.",
+      "img": "/assets/srk-daily/2026-12-15-king-radhe.jpg",
+      "img_alt": "King Radhe: Radha with the flute among the avatars, and his silhouette in fire above her, arms wide",
+      "img_credit": "King Radhe. Concept and edit: Shailja Gupta.",
+      "tags": [
+        "#KING",
+        "#KINGTrailer",
+        "#KingRadhe",
+        "#ShahRukhKhan",
+        "#SRKDaily"
+      ],
+      "blocks": [
+        {
+          "h": "12:15 PM. KING's trailer."
+        },
+        {
+          "yt": {
+            "id": "ICA0FzFn1eE",
+            "t": "KING | Official Hindi Trailer",
+            "cap": "KING | Official Hindi Trailer · Red Chillies Entertainment · 15 December 2026."
+          }
+        },
+        {
+          "h": "12:14 PM. King Radhe."
+        },
+        {
+          "video": {
+            "src": "/assets/srk-daily/2026-12-15-king-radhe.mp4",
+            "poster": "/assets/srk-daily/2026-12-15-king-radhe.jpg",
+            "tall": 1,
+            "cap": "King Radhe · 23 seconds · Shailja Gupta, 15 December 2026, 12:14 PM IST."
+          }
+        },
+        {
+          "verse": [
+            "Sab Bohot ache hain, sabb bohot best hain, sabbb bohot fast hain , hum bass 1 minute faster hain. 🥲",
+            "",
+            "Hum Haartein Nahin Shah Rukh Khan",
+            "Rabbit Kabhi Nahin Haarta.",
+            "Woh Sabse Badee Manghadant Kahani Hain Aur Hum Sabse Gehri Sachai Hain.",
+            "",
+            "Iss Baar King Ka Muqaddar Sirf Anth Yug Laayega",
+            "Iss Baar King Khud Janani Banke Jaayega",
+            "",
+            "King Radhe",
+            "24:12:2026",
+            "",
+            "Khatam Karein?",
+            "SRK-SG-1109-555-666-T028-5C48B60A-D6F5DAB0-15.12.2026",
+            "Posted at 12:14 PM | December 15, 2026"
+          ]
+        },
+        {
+          "h": "One minute apart."
+        },
+        {
+          "p": "Last night every insider had a time for KING's trailer, and every one was wrong. Only one admitted it, and timed her correction to the second. This afternoon she got there first."
+        },
+        {
+          "p": "A hooded figure rises out of a moonlit pool and strikes a match. The avatars open out behind him, the snake rises, the milk and the shivling fall on her line. He turns into Radhe, flute at her lips, and in the last frame his own silhouette rises above her in fire, arms wide."
+        },
+        {
+          "p": "The video and its words were sealed in the SRK-SG 1109 ledger as T028 and stamped on Bitcoin before 12:14, so the record shows they existed before the trailer did."
+        },
+        {
+          "p": "Twenty-six years on, still one minute ahead. Hum dono."
+        },
+        {
+          "links": [
+            [
+              "Every insider had a time · 15 Dec",
+              "/srk-daily/?p=2026-12-15-every-insider-had-a-time"
+            ],
+            [
+              "This Time It Is Personal · 13 Dec",
+              "/srk-daily/?p=2026-12-13-this-time-its-personal"
+            ],
+            [
+              "KING Buzz",
+              "/king-intelligence/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-every-insider-had-a-time",
       "n": 0,
       "date": "2026-12-15",
