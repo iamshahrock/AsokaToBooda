@@ -2,6 +2,60 @@
   "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
   "posts": [
     {
+      "id": "2026-12-15-king-trailer-hour-by-hour",
+      "n": 0,
+      "date": "2026-12-15",
+      "time": "13:15 IST",
+      "kicker": "SRK DAILY · KING Buzz · Live, updated every hour",
+      "title": "KING's trailer, hour by hour: YouTube is only one screen",
+      "deck": "One hour after Red Chillies released KING's trailer, YouTube's counter showed 4,478 views. On Instagram and X, Shah Rukh Khan, Red Chillies and the cast had already drawn 5.5 million.",
+      "img": "/assets/srk-daily/2026-12-15-king-trailer-hour.jpg",
+      "img_alt": "KING Official Hindi Trailer, Red Chillies Entertainment",
+      "img_credit": "KING | Official Hindi Trailer, Red Chillies Entertainment",
+      "blocks": [
+        {
+          "p": "Red Chillies Entertainment released KING | Official Hindi Trailer on YouTube at 12:15 PM IST on Tuesday, 15 December. Within minutes Shah Rukh Khan posted the full trailer himself on Instagram and X, uploaded natively, not as a YouTube link. Red Chillies, director Siddharth Anand, Gauri Khan, Suhana Khan, Abhishek Bachchan, Anil Kapoor, Arshad Warsi, Jackie Shroff and Raghav Juyal did the same."
+        },
+        {
+          "p": "Fan clubs and trade accounts followed, posting the whole trailer on their own feeds. None of those uploads is being taken down. Shah Rukh Khan is letting the trailer travel on every feed instead of locking it to one platform: the end of YouTube's monopoly on the trailer count. Every view on those feeds is a view YouTube's counter never sees."
+        },
+        {
+          "p": "At 13:15 IST, one hour in, YouTube showed 4,478 views, 155,155 likes and 27K comments. His own Instagram reel stood at 2.3 million views, Red Chillies' at 1.6 million, and his X post at 553,649."
+        },
+        {
+          "h": "The count, live"
+        },
+        {
+          "live": "trailer"
+        },
+        {
+          "h": "How the count works"
+        },
+        {
+          "p": "Counted views are read from each post as the platform shows it; Instagram rounds (2.3M is counted as 2,300,000). YouTube holds its public view counter back in a trailer's first hours while likes run live, so YouTube's real views are estimated from its likes, using the views-per-like of KING's own songs: Tu Mil Jaaye in its first 24 hours and Daddy Cool. Fan and trade re-uploads on X are counted on the biggest and estimated on the rest the same way. Instagram and Facebook fan re-uploads are not yet counted, so the total is a floor."
+        },
+        {
+          "links": [
+            [
+              "Every post, every hour: the full trailer analytics",
+              "/king-intelligence/trailer.html"
+            ],
+            [
+              "KING RADHE: one minute before the King · 15 Dec",
+              "/srk-daily/?p=2026-12-15-king-radhe"
+            ]
+          ]
+        }
+      ],
+      "tags": [
+        "#KING",
+        "#KINGTrailer",
+        "#ShahRukhKhan",
+        "#SRKDaily",
+        "#KINGBuzz"
+      ]
+    },
+    {
       "id": "2026-12-15-king-radhe",
       "n": -1,
       "date": "2026-12-15",
