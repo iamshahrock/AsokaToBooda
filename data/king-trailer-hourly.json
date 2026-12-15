@@ -61,77 +61,91 @@
   }
  ],
  "native": {
-  "read": "2026-12-15T13:09+05:30",
+  "read": "2026-12-15T19:05+05:30",
   "instagram": [
-   {
-    "who": "Shah Rukh Khan",
-    "handle": "iamsrk",
-    "url": "https://www.instagram.com/reel/Dg9a3Q9IdZ-/",
-    "views": 2300000,
-    "shown": "2.3M"
-   },
    {
     "who": "Red Chillies Entertainment",
     "handle": "redchilliesent",
     "url": "https://www.instagram.com/reel/Dg9Z4R4obNZ/",
-    "views": 1600000,
-    "shown": "1.6M"
+    "views": 14800000,
+    "shown": "14.8M"
+   },
+   {
+    "who": "Shah Rukh Khan",
+    "handle": "iamsrk",
+    "url": "https://www.instagram.com/reel/Dg9a3Q9IdZ-/",
+    "views": 9400000,
+    "shown": "9.4M"
+   },
+   {
+    "who": "Deepika Padukone",
+    "handle": "deepikapadukone",
+    "url": "https://www.instagram.com/reel/Dg9sgEntYMw/",
+    "views": 2500000,
+    "shown": "2.5M"
    },
    {
     "who": "Raghav Juyal",
     "handle": "raghavjuyal",
     "url": "https://www.instagram.com/reel/Dg9b2txK_vj/",
-    "views": 370000,
-    "shown": "370K"
+    "views": 1300000,
+    "shown": "1.3M"
    },
    {
     "who": "Suhana Khan",
     "handle": "suhanakhan2",
     "url": "https://www.instagram.com/reel/Dg9a1ssxK5L/",
-    "views": 219000,
-    "shown": "219K"
+    "views": 1000000,
+    "shown": "1M"
    },
    {
     "who": "Abhishek Bachchan",
     "handle": "bachchan",
     "url": "https://www.instagram.com/reel/Dg9agL_oDtR/",
-    "views": 122000,
-    "shown": "122K"
-   },
-   {
-    "who": "Siddharth Anand",
-    "handle": "s1danand",
-    "url": "https://www.instagram.com/reel/Dg9aKcDNmL3/",
-    "views": 42700,
-    "shown": "42.7K"
-   },
-   {
-    "who": "Arshad Warsi",
-    "handle": "arshad_warsi",
-    "url": "https://www.instagram.com/reel/Dg9aBoKIqGI/",
-    "views": 36500,
-    "shown": "36.5K"
-   },
-   {
-    "who": "Gauri Khan",
-    "handle": "gaurikhan",
-    "url": "https://www.instagram.com/reel/Dg9cDQuoclb/",
-    "views": 29200,
-    "shown": "29.2K"
+    "views": 357000,
+    "shown": "357K"
    },
    {
     "who": "Anil Kapoor",
     "handle": "anilskapoor",
     "url": "https://www.instagram.com/reel/Dg9aas6R4Pj/",
-    "views": 28200,
-    "shown": "28.2K"
+    "views": 226000,
+    "shown": "226K"
+   },
+   {
+    "who": "Arshad Warsi",
+    "handle": "arshad_warsi",
+    "url": "https://www.instagram.com/reel/Dg9aBoKIqGI/",
+    "views": 160000,
+    "shown": "160K"
+   },
+   {
+    "who": "Gauri Khan",
+    "handle": "gaurikhan",
+    "url": "https://www.instagram.com/reel/Dg9cDQuoclb/",
+    "views": 158000,
+    "shown": "158K"
+   },
+   {
+    "who": "Siddharth Anand",
+    "handle": "s1danand",
+    "url": "https://www.instagram.com/reel/Dg9aKcDNmL3/",
+    "views": 144000,
+    "shown": "144K"
+   },
+   {
+    "who": "Jaideep Ahlawat",
+    "handle": "jaideepahlawat",
+    "url": "https://www.instagram.com/reel/Dg90SozNxRY/",
+    "views": 140000,
+    "shown": "140K"
    },
    {
     "who": "Jackie Shroff",
     "handle": "apnabhidu",
     "url": "https://www.instagram.com/reel/Dg9bKg_IMGO/",
-    "views": 9515,
-    "shown": "9,515"
+    "views": 46400,
+    "shown": "46.4K"
    }
   ],
   "x": [
@@ -139,54 +153,52 @@
     "who": "Shah Rukh Khan",
     "handle": "iamsrk",
     "url": "https://x.com/iamsrk/status/2132729277766619468",
-    "views": 553649,
-    "likes": 17410
+    "views": 2212970,
+    "likes": 34773
    },
    {
     "who": "Siddharth Anand",
     "handle": "justSidAnand",
     "url": "https://x.com/justSidAnand/status/2132730518626263259",
-    "views": 67863,
-    "likes": 7151
+    "views": 500858,
+    "likes": 13709
    },
    {
     "who": "Red Chillies Entertainment",
     "handle": "RedChilliesEnt",
     "url": "https://x.com/RedChilliesEnt/status/2132729385128218626",
-    "views": 50864,
-    "likes": 4396
+    "views": 310886,
+    "likes": 10636
    },
    {
     "who": "Abhishek Bachchan",
     "handle": "juniorbachchan",
     "url": "https://x.com/juniorbachchan/status/2132730685383487683",
-    "views": 43195,
-    "likes": 4092
+    "views": 187404,
+    "likes": 11011
    },
    {
     "who": "Anil Kapoor",
     "handle": "AnilKapoor",
     "url": "https://x.com/AnilKapoor/status/2132732133542412406",
-    "views": 17735,
-    "likes": 2061
+    "views": 118335,
+    "likes": 8372
    },
    {
     "who": "Arshad Warsi",
     "handle": "ArshadWarsi",
     "url": "https://x.com/ArshadWarsi/status/2132735684045930550",
-    "views": 3257,
-    "likes": 218
+    "views": 46596,
+    "likes": 5250
    }
   ],
   "not_yet": [
-   "Deepika Padukone",
    "Kareena Kapoor Khan",
-   "Jaideep Ahlawat",
    "Rani Mukerji (not on social media)",
    "Abhay Verma (account not found)",
    "Mamta Anand (account not found)"
   ],
-  "read_note": "SRK, Red Chillies, Raghav Juyal, Suhana Khan, Abhishek Bachchan (Instagram) and SRK (X) re-read 13:07-13:09 IST; the rest as read at 12:52 IST."
+  "read_note": "Every Instagram and X upload re-read 18:58–19:05 IST. Deepika Padukone and Jaideep Ahlawat posted the trailer on Instagram after the first reading."
  },
  "estimate": {
   "basis": [
@@ -213,65 +225,66 @@
     "who": "taran adarsh (trade)",
     "handle": "taran_adarsh",
     "url": "https://x.com/taran_adarsh/status/2132729860296708240",
-    "views": 106733,
-    "likes": 4536
-   },
-   {
-    "who": "Sumit Kadel (trade)",
-    "handle": "SumitkadeI",
-    "url": "https://x.com/SumitkadeI/status/2132730950404735327",
-    "views": 34224,
-    "likes": 1529
-   },
-   {
-    "who": "Its CineHub",
-    "handle": "Its_CineHub",
-    "url": "https://x.com/Its_CineHub/status/2132729185642987974",
-    "views": 29385,
-    "likes": 1636
-   },
-   {
-    "who": "Aavishkar",
-    "handle": "aavishhkar",
-    "url": "https://x.com/aavishhkar/status/2132731149596438861",
-    "views": 16112,
-    "likes": 1598
+    "views": 769749,
+    "likes": 11409
    },
    {
     "who": "iamsrk_brk (fan)",
     "handle": "iamsrk_brk",
     "url": "https://x.com/iamsrk_brk/status/2132733078993043934",
-    "views": 14156,
-    "likes": 446
+    "views": 131694,
+    "likes": 966
+   },
+   {
+    "who": "Sumit Kadel (trade)",
+    "handle": "SumitkadeI",
+    "url": "https://x.com/SumitkadeI/status/2132730950404735327",
+    "views": 99722,
+    "likes": 2766
+   },
+   {
+    "who": "Its CineHub",
+    "handle": "Its_CineHub",
+    "url": "https://x.com/Its_CineHub/status/2132729185642987974",
+    "views": 54800,
+    "likes": 2920
+   },
+   {
+    "who": "Aavishkar",
+    "handle": "aavishhkar",
+    "url": "https://x.com/aavishhkar/status/2132731149596438861",
+    "views": 28853,
+    "likes": 2616
    },
    {
     "who": "Joginder Tuteja (trade)",
     "handle": "Tutejajoginder",
     "url": "https://x.com/Tutejajoginder/status/2132730767822422237",
-    "views": 9173,
-    "likes": 470
-   },
-   {
-    "who": "SAMTHEBESTEST_ (fan)",
-    "handle": "SAMTHEBESTEST_",
-    "url": "https://x.com/SAMTHEBESTEST_/status/2132731146396156203",
-    "views": 8959,
-    "likes": 464
+    "views": 19338,
+    "likes": 924
    },
    {
     "who": "wwsrkx (fan)",
     "handle": "wwsrkx",
     "url": "https://x.com/wwsrkx/status/2132731022064353547",
-    "views": 6335,
-    "likes": 417
+    "views": 15919,
+    "likes": 803
+   },
+   {
+    "who": "SAMTHEBESTEST_ (fan)",
+    "handle": "SAMTHEBESTEST_",
+    "url": "https://x.com/SAMTHEBESTEST_/status/2132731146396156203",
+    "views": 15093,
+    "likes": 808
    },
    {
     "who": "SRK Universe Fan Club",
     "handle": "SRKUniverse",
     "url": "https://x.com/SRKUniverse/status/2132730857949741181",
-    "views": 5106,
-    "likes": 220
+    "views": 7324,
+    "likes": 296
    }
-  ]
+  ],
+  "read_measured": "2026-12-15T19:03+05:30"
  }
 }
