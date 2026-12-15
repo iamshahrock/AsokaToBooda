@@ -233,9 +233,9 @@
   "likes_of_measured_at_search": 12083,
   "measured": [
    {
-    "who": "taran adarsh (trade)",
-    "handle": "taran_adarsh",
-    "url": "https://x.com/taran_adarsh/status/2132729860296708240",
+    "who": "Trade account",
+    "handle": "",
+    "url": "",
     "views": 769749,
     "likes": 11409
    },
@@ -247,9 +247,9 @@
     "likes": 966
    },
    {
-    "who": "Sumit Kadel (trade)",
-    "handle": "SumitkadeI",
-    "url": "https://x.com/SumitkadeI/status/2132730950404735327",
+    "who": "Trade account",
+    "handle": "",
+    "url": "",
     "views": 99722,
     "likes": 2766
    },
@@ -268,9 +268,9 @@
     "likes": 2616
    },
    {
-    "who": "Joginder Tuteja (trade)",
-    "handle": "Tutejajoginder",
-    "url": "https://x.com/Tutejajoginder/status/2132730767822422237",
+    "who": "Trade account",
+    "handle": "",
+    "url": "",
     "views": 19338,
     "likes": 924
    },
@@ -413,8 +413,7 @@
     "Kuch khas nahi, AI generated scenes hai",
     "newest"
    ]
-  ],
-  "trade": "Trade analyst Taran Adarsh on X (12:19 IST): the trailer 'more than lives up to the monumental expectations'; 769,749 views on his post by 19:03 IST."
+  ]
  },
  "doom": {
   "title": "Avengers: Doomsday final trailer",
