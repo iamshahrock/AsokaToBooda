@@ -1,39 +1,67 @@
 {
  "about": "Top of /king-intelligence/: the latest KING news (owner, 27 Oct 2026) and every official KING release by Shah Rukh Khan / Red Chillies Entertainment. Video views are read live from the daily ledger (series_id). Update 'latest' when a new official asset drops. Posters on Instagram have no public view count: shown as N/A, never estimated.",
  "latest": {
-  "date": "2026-12-07",
-  "kicker": "News · Music",
-  "headline": "Daddy Cool plays at Barcelona's Camp Nou, and passes 50 million views on YouTube",
-  "deck": "KING's second song went out over the stadium speakers at half-time of Barcelona's 4-1 win over Celta Vigo on 5 Dec, as reported by Gulf News; Kareena Kapoor Khan called it a 'Worldwide Takeover'. Daddy Cool had 50,094,457 YouTube views by 07:03 IST on 7 Dec, and KING's four official videos 264,347,250. Siddharth Anand answered a fan asking for the trailer: 'Sabr. Shukr'.",
-  "quote": "Worldwide Takeover",
-  "quote_by": "Kareena Kapoor Khan on Instagram Stories, as reported by News18",
-  "image": "/assets/srk-daily/2026-12-07-daddy-cool-camp-nou.jpg",
-  "image_alt": "Shah Rukh Khan in the Daddy Cool song beside Barcelona players at Camp Nou",
-  "image_credit": "Picture: Gulf News",
+  "date": "2026-12-15",
+  "kicker": "News · Trailer",
+  "headline": "KING's official trailer is out, and passes 26 million YouTube views in seven hours",
+  "deck": "Red Chillies Entertainment posted KING's official Hindi trailer on YouTube on 15 Dec 2026 at 12:15 PM IST, nine days before the film opens on 24 Dec. By 19:15 IST it had 26,771,329 views and 451,202 likes. Shah Rukh Khan's own post of it on X had 2,212,970 views by 19:05 IST, and his Instagram reel 9.4M views as shown. KING's five official videos now stand at 318,860,785 YouTube views.",
+  "image": "https://i.ytimg.com/vi/ICA0FzFn1eE/maxresdefault.jpg",
+  "image_alt": "KING official trailer thumbnail, Red Chillies Entertainment",
+  "image_credit": "Picture: Red Chillies Entertainment on YouTube",
   "sources": [
    {
-    "name": "SRK DAILY · Issue 33",
-    "url": "/srk-daily/?p=2026-12-07-daddy-cool-camp-nou"
+    "name": "KING · Official Hindi Trailer (YouTube)",
+    "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE"
    },
    {
-    "name": "Gulf News · Daddy Cool at Camp Nou",
-    "url": "https://gulfnews.com/sport/football/shah-rukh-khan-fever-reaches-barcelona-as-daddy-cool-from-upcoming-film-king-plays-at-camp-nou-1.500773398"
+    "name": "Shah Rukh Khan on X",
+    "url": "https://x.com/iamsrk/status/2132729277766619468"
    },
    {
-    "name": "News18 · Kareena reacts",
-    "url": "https://www.news18.com/movies/bollywood/king-shah-rukh-khan-kareena-kapoors-daddy-cool-plays-during-barcelona-vs-celta-vigo-match-actress-reacts-ws-kl-10455099.html"
+    "name": "Shah Rukh Khan on Instagram",
+    "url": "https://www.instagram.com/reel/Dg9a3Q9IdZ-/"
    },
    {
-    "name": "Siddharth Anand on X · Sabr. Shukr",
-    "url": "https://x.com/justSidAnand/status/2129519167615422803"
+    "name": "Red Chillies Entertainment on X",
+    "url": "https://x.com/RedChilliesEnt/status/2132729385128218626"
    },
    {
-    "name": "KING Buzz · 7 Dec",
-    "url": "/king-intelligence/daily.html?date=2026-12-07"
+    "name": "KING's trailer, hour by hour",
+    "url": "/king-intelligence/trailer.html"
    }
   ]
  },
  "releases": [
+  {
+   "date": "2026-12-15",
+   "time": "12:15 IST",
+   "type": "Trailer",
+   "title": "KING · Official Hindi Trailer",
+   "by": "Red Chillies Entertainment",
+   "platform": "YouTube",
+   "thumb": "https://i.ytimg.com/vi/ICA0FzFn1eE/mqdefault.jpg",
+   "links": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE"
+    },
+    {
+     "name": "SRK on X",
+     "url": "https://x.com/iamsrk/status/2132729277766619468"
+    },
+    {
+     "name": "SRK Instagram",
+     "url": "https://www.instagram.com/reel/Dg9a3Q9IdZ-/"
+    },
+    {
+     "name": "Red Chillies on X",
+     "url": "https://x.com/RedChilliesEnt/status/2132729385128218626"
+    }
+   ],
+   "series_id": "king_trailer_views",
+   "release": "king-trailer-2026-12-15",
+   "note": "Shah Rukh Khan · directed by Siddharth Anand · in cinemas 24.12.26 · 26,771,329 YouTube views and 451,202 likes by 19:15 IST on 15 Dec"
+  },
   {
    "date": "2026-12-05",
    "time": "12:00 IST",

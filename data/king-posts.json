@@ -2168,6 +2168,82 @@
      }
     }
    ]
+  },
+  {
+   "id": "king-trailer-srk-x-2026-12-15",
+   "release": "king-trailer-2026-12-15",
+   "title": "KING · Official Hindi Trailer (Shah Rukh Khan's post)",
+   "account": "@iamsrk",
+   "platform": "X",
+   "url": "https://x.com/iamsrk/status/2132729277766619468",
+   "posted_at": "2026-12-15T12:17:38+05:30",
+   "readings": [
+    {
+     "at": "2026-12-15T19:05:00+05:30",
+     "metrics": {
+      "replies": 3991,
+      "reposts": 11176,
+      "likes": 34773,
+      "views": 2212970
+     }
+    }
+   ]
+  },
+  {
+   "id": "king-trailer-rce-x-2026-12-15",
+   "release": "king-trailer-2026-12-15",
+   "title": "KING · Official Hindi Trailer (Red Chillies Entertainment's post)",
+   "account": "@redchilliesent",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2132729385128218626",
+   "posted_at": "2026-12-15T12:18:04+05:30",
+   "readings": [
+    {
+     "at": "2026-12-15T19:05:00+05:30",
+     "metrics": {
+      "replies": 232,
+      "reposts": 2421,
+      "likes": 10636,
+      "views": 310886
+     }
+    }
+   ]
+  },
+  {
+   "id": "king-trailer-srk-ig-2026-12-15",
+   "release": "king-trailer-2026-12-15",
+   "title": "KING · Official Hindi Trailer (reel)",
+   "account": "@iamsrk",
+   "platform": "Instagram",
+   "url": "https://www.instagram.com/reel/Dg9a3Q9IdZ-/",
+   "posted_at": "2026-12-15T12:17:43+05:30",
+   "readings": [
+    {
+     "at": "2026-12-15T19:05:00+05:30",
+     "metrics": {
+      "views": 9400000
+     },
+     "note": "9.4M views as shown by Instagram (rounded)"
+    }
+   ]
+  },
+  {
+   "id": "king-trailer-rce-ig-2026-12-15",
+   "release": "king-trailer-2026-12-15",
+   "title": "KING · Official Hindi Trailer (reel)",
+   "account": "@redchilliesent",
+   "platform": "Instagram",
+   "url": "https://www.instagram.com/reel/Dg9Z4R4obNZ/",
+   "posted_at": "2026-12-15T12:09:07+05:30",
+   "readings": [
+    {
+     "at": "2026-12-15T19:05:00+05:30",
+     "metrics": {
+      "views": 14800000
+     },
+     "note": "14.8M views as shown by Instagram (rounded)"
+    }
+   ]
   }
  ]
 }
