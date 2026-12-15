@@ -64,6 +64,11 @@
    "views": 26771329,
    "likes": 451113,
    "comments": "58K"
+  },
+  {
+   "t": "2026-12-15T19:21+05:30",
+   "views": 27813001,
+   "likes": 454549
   }
  ],
  "native": {
@@ -292,5 +297,162 @@
    }
   ],
   "read_measured": "2026-12-15T19:03+05:30"
+ },
+ "sentiment": {
+  "read": "2026-12-15T19:15+05:30",
+  "method": "Our reading of real comments on the official YouTube trailer, labelled by hand. Positive = praise or excitement; Critical = dislike, mockery, 'flop' calls, 'AI-made', 'copied story', 'paid PR'; Neutral = names, emoji, jokes, questions, other fandoms. X could not be sampled the same way (its search shows hashtag spam and one post at a time), so X is not in the chart.",
+  "samples": [
+   {
+    "name": "100 newest comments",
+    "note": "posted within about 10 minutes, around 19:10 IST; every one read and labelled",
+    "pos": 49,
+    "crit": 19,
+    "mixed": 1,
+    "neu": 31
+   },
+   {
+    "name": "560 Top comments",
+    "note": "YouTube's own 'Top' order, the most-liked first; every comment matching praise or criticism words was read by eye",
+    "pos": 286,
+    "crit": 0,
+    "mixed": 0,
+    "neu": 274,
+    "neu_label": "not sorted (emoji, names, Hindi lines)"
+   }
+  ],
+  "themes": {
+   "title": "What the 560 Top comments talk about",
+   "rows": [
+    [
+     "Abhishek Bachchan (the villain look)",
+     42
+    ],
+    [
+     "Anil Kapoor",
+     39
+    ],
+    [
+     "Suhana Khan",
+     27
+    ],
+    [
+     "Action, visuals, scale",
+     21
+    ],
+    [
+     "The 90s SRK: Baazigar, Darr",
+     20
+    ],
+    [
+     "Doomsday / Marvel",
+     20
+    ],
+    [
+     "Box office (1,000 crore and up)",
+     18
+    ],
+    [
+     "Music and background score",
+     8
+    ],
+    [
+     "His age: 61 and still",
+     7
+    ]
+   ]
+  },
+  "crit_themes": {
+   "title": "What the 19 critical comments in the newest 100 say",
+   "rows": [
+    [
+     "The story: old, copied or given away in the trailer",
+     5
+    ],
+    [
+     "It will flop / it is bad",
+     5
+    ],
+    [
+     "It looks AI-made",
+     3
+    ],
+    [
+     "Paid PR, bots",
+     3
+    ],
+    [
+     "Rival fans, abuse",
+     3
+    ]
+   ]
+  },
+  "quotes_pos": [
+   [
+    "Only SRK knows how to present Abhishek like this! That villain look",
+    "13K likes"
+   ],
+   [
+    "1993's Baazigar to 2026's King. That's SRK's 3 Decade+ elevation",
+    "2K likes"
+   ],
+   [
+    "Pehli baar 5-10 mins comment section scroll karne ke baad bhi ek negative comment nhi mila",
+    "1.2K likes"
+   ]
+  ],
+  "quotes_crit": [
+   [
+    "Why oh why would they reveal the plot in the trailer",
+    "newest"
+   ],
+   [
+    "Same predictable story.. mediocre action scenes",
+    "newest"
+   ],
+   [
+    "Kuch khas nahi, AI generated scenes hai",
+    "newest"
+   ]
+  ],
+  "trade": "Trade analyst Taran Adarsh on X (12:19 IST): the trailer 'more than lives up to the monumental expectations'; 769,749 views on his post by 19:03 IST."
+ },
+ "doom": {
+  "title": "Avengers: Doomsday final trailer",
+  "video": "Wb8Tq_HD4E8",
+  "channel": "Marvel Entertainment",
+  "released": "2026-11-23T19:30:01+05:30",
+  "points": [
+   [
+    0,
+    0,
+    null
+   ],
+   [
+    11.6,
+    28721477,
+    1255436
+   ],
+   [
+    35.55,
+    45885588,
+    null
+   ],
+   [
+    59.55,
+    53960113,
+    null
+   ],
+   [
+    83.55,
+    61026480,
+    null
+   ]
+  ],
+  "now": {
+   "t": "2026-12-15T19:21+05:30",
+   "views": 104181736,
+   "likes": 1882306
+  },
+  "note": "Doomsday points are our own daily readings of Marvel's upload (07:03-07:06 IST each morning, 24-27 Nov); hours counted from its release, 23 Nov 19:30 IST. KING's YouTube counter was held low for its first hours, so KING's early points understate it."
  }
 }
