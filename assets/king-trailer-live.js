@@ -9,16 +9,16 @@ function calc(D){
  var ig=N.instagram.reduce(function(t,r){return t+r.views;},0),xv=N.x.reduce(function(t,r){return t+r.views;},0),fm=0,fe=0;
  if(F){fm=F.measured.reduce(function(t,r){return t+r.views;},0);var fl=F.measured.reduce(function(t,r){return t+r.likes;},0);fe=Math.round(Math.max(0,F.likes_found-F.likes_of_measured_at_search)*fm/fl);}
  var rt=(D.estimate?D.estimate.basis:[]).map(function(b){return b.views/b.likes;}),lo=Math.min.apply(null,rt),hi=Math.max.apply(null,rt);
- var yl=typeof L.likes=='number'?L.likes:0;
- return {L:L,N:N,ig:ig,xv:xv,fm:fm,fe:fe,counted:ig+xv+fm+(typeof L.views=='number'?L.views:0),lo:yl*lo,hi:yl*hi,all_lo:yl*lo+ig+xv+fm+fe,all_hi:yl*hi+ig+xv+fm+fe,rlo:lo,rhi:hi,hrs:((Date.parse(L.likes_t||L.views_t)-REL)/36e5)};
+ var yl=typeof L.likes=='number'?L.likes:0;var yv=typeof L.views=='number'?L.views:0;
+ return {L:L,N:N,ig:ig,xv:xv,fm:fm,fe:fe,counted:ig+xv+fm+(typeof L.views=='number'?L.views:0),lo:Math.max(yl*lo,yv),hi:Math.max(yl*hi,yv),all_lo:Math.max(yl*lo,yv)+ig+xv+fm+fe,all_hi:Math.max(yl*hi,yv)+ig+xv+fm+fe,rlo:lo,rhi:hi,hrs:((Date.parse(L.likes_t||L.views_t)-REL)/36e5)};
 }
-function hm(h){var a=Math.floor(h),b=Math.round((h-a)*60);return a+'h '+(b<10?'0':'')+b+'m';}
+function hm(h){var t=Math.round(h*60),a=Math.floor(t/60),b=t%60;return a+'h '+(b<10?'0':'')+b+'m';}
 function full(el,D){var c=calc(D),L=c.L,top=c.N.instagram.concat(c.N.x.map(function(r){return {who:r.who,handle:r.handle,url:r.url,views:r.views,shown:f(r.views),x:1};})).sort(function(a,b){return b.views-a.views;}).slice(0,6);
  el.innerHTML='<div style="border:2px solid #b8121b;background:#140c0c;color:#f3ece6;padding:14px 16px;margin:14px 0;font-family:Archivo,Arial,sans-serif">'+
  '<div style="font:700 11px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ff5a5f">Live · read '+(L.likes_t||'').slice(11,16)+' IST, '+hm(c.hrs)+' after release · updated every hour</div>'+
  '<div style="font:400 clamp(26px,4vw,40px)/1.1 Anton,Impact,sans-serif;color:#e8c15a;margin:8px 0 2px">About '+m(c.all_lo)+' to '+m(c.all_hi)+' million views</div><div style="font-size:13px;color:#ccc">everywhere, estimated: YouTube + Instagram + X</div>'+
  '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0">'+
- [[f(c.counted),'views counted, exact as shown'],[f(L.views),'YouTube counter (held low)'],[f(L.likes),'YouTube likes'],[m(c.lo)+'–'+m(c.hi)+'M','YouTube real views, estimated'],[f(c.ig),'Instagram, native reels'],[f(c.xv),'X, native videos'],[f(c.fm+c.fe),'X, fan + trade re-uploads']].map(function(s){return '<div style="border:1px solid #3a2020;padding:8px 10px"><b style="display:block;font:400 22px Anton,Impact,sans-serif;color:#fff">'+s[0]+'</b><span style="font-size:12px;color:#bbb">'+s[1]+'</span></div>';}).join('')+'</div>'+
+ [[f(c.counted),'views counted, exact as shown'],[f(L.views),'YouTube counter'],[f(L.likes),'YouTube likes'],[m(c.lo)+'–'+m(c.hi)+'M','YouTube real views, estimated'],[f(c.ig),'Instagram, native reels'],[f(c.xv),'X, native videos'],[f(c.fm+c.fe),'X, fan + trade re-uploads']].map(function(s){return '<div style="border:1px solid #3a2020;padding:8px 10px"><b style="display:block;font:400 22px Anton,Impact,sans-serif;color:#fff">'+s[0]+'</b><span style="font-size:12px;color:#bbb">'+s[1]+'</span></div>';}).join('')+'</div>'+
  '<div style="font-size:13px;line-height:1.6"><b>Biggest uploads:</b> '+top.map(function(r){return '<a style="color:#e8c15a" href="'+r.url+'" target="_blank" rel="noopener">'+r.who+(r.x?' (X)':' (Instagram)')+'</a> '+r.shown;}).join(' · ')+'</div>'+
  '<div style="font-size:12px;color:#aaa;margin-top:8px">Estimate: YouTube holds its view counter back in the first hours, so real YouTube views = likes × KING\'s own songs\' views per like ('+Math.round(c.rlo)+' to '+Math.round(c.rhi)+'). <a style="color:#e8c15a" href="/king-intelligence/trailer.html">Every post, every hour, the method →</a></div></div>';}
 function mini(el,D){var c=calc(D);el.innerHTML='About '+m(c.all_lo)+' to '+m(c.all_hi)+' million views everywhere · '+f(c.counted)+' counted · read '+(c.L.likes_t||'').slice(11,16)+' IST';}
