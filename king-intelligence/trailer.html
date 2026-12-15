@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/crown-32.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KING Buzz — KING Trailer, live hour by hour</title>
+<meta name="description" content="KING Official Hindi Trailer, released 15 Dec 2026 12:15 PM IST: views, likes and comments read every hour for its first 24 hours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/intel.css">
+<style>
+.tr-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;align-items:start;margin:0 0 24px}
+.tr-yt{position:relative;width:100%;aspect-ratio:16/9;background:#000;cursor:pointer;border-radius:8px;overflow:hidden;border:1px solid var(--ki-line)}
+.tr-yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.tr-yt span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:48px;border-radius:12px;background:#c00;color:#fff;font-size:26px;line-height:48px;text-align:center}
+.tr-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tr-kick{display:inline-block;font:700 11px var(--ki-font);letter-spacing:.14em;text-transform:uppercase;color:var(--ki-red-hi);margin:0 0 8px}
+.tr-top h2{margin:0 0 10px;font:700 clamp(24px,3.2vw,36px)/1.15 var(--ki-font)}.tr-top p{margin:0 0 10px;line-height:1.6}
+.tr-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 24px}
+.tr-stat{background:var(--ki-bg-1);border:1px solid var(--ki-line);border-radius:8px;padding:12px 14px}
+.tr-stat b{display:block;font:700 clamp(20px,2.6vw,30px) var(--ki-font)}.tr-stat span{display:block;font-size:12px;color:var(--ki-muted);margin-top:4px;line-height:1.4}
+.tr-stat em{font-style:normal;color:#7fe0a0;font-size:13px}
+.tr-sec{margin:0 0 28px}.tr-sec h3{margin:0 0 10px;font:700 20px var(--ki-font)}
+.tr-chart{background:var(--ki-bg-1);border:1px solid var(--ki-line);border-radius:8px;padding:14px}.tr-chart svg{width:100%;height:auto;display:block}
+table.tr-t{width:100%;border-collapse:collapse;font-size:14px}.tr-t th,.tr-t td{padding:8px 10px;border-bottom:1px solid var(--ki-line);text-align:right}.tr-t th:first-child,.tr-t td:first-child{text-align:left}
+.tr-t td.up{color:#7fe0a0}.tr-note{font-size:12px;color:var(--ki-muted);line-height:1.6}
+.tr-marker{background:#2a1c2e;border:1px solid #5a3a66;border-radius:8px;padding:10px 14px;margin:0 0 24px;line-height:1.55}
+@media (max-width:820px){.tr-top{grid-template-columns:minmax(0,1fr)}.tr-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.tr-t{font-size:12px}}
+</style>
+</head><body class="ki">
+<script src="../assets/header.js"></script><main class="ki-wrap">
+<nav class="ki-crumbs" aria-label="KING Intelligence pages"><!-- one menu for every KING Intelligence page (owner, 27 Oct 2026): Dashboard / Daily reports / Platforms / Launch-week archive. Change it in ALL KING Intelligence pages together. -->
+  <span class="ki-crumbs-home" style="pointer-events:none">KING Intelligence</span><span class="sep" aria-hidden="true">/</span>
+  <a href="/king-intelligence/">Dashboard</a>
+  <a href="/king-intelligence/daily.html">Daily reports</a>
+  <a href="/king-intelligence/platforms.html">Platforms</a>
+  <a href="/king-intelligence/archive.html">Launch-week archive</a>
+</nav>
+<section class="tr-top">
+  <div class="tr-yt" onclick="this.innerHTML='<iframe src=&quot;https://www.youtube.com/embed/ICA0FzFn1eE?autoplay=1&amp;rel=0&amp;playsinline=1&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture&quot; allowfullscreen></iframe>'"><img src="https://i.ytimg.com/vi/ICA0FzFn1eE/maxresdefault.jpg" alt="KING Official Hindi Trailer" referrerpolicy="no-referrer"><span>&#9654;</span></div>
+  <div><span class="tr-kick">KING Buzz · Live · first 24 hours</span>
+  <h2>KING Trailer, hour by hour</h2>
+  <p>Red Chillies Entertainment released <b>KING | Official Hindi Trailer</b> on YouTube at <b>12:15 PM IST, 15 December 2026</b>. This page reads it every hour on the :15 for its first 24 hours: views, likes and comments on YouTube, and Shah Rukh Khan's own trailer post on X.</p>
+  <p id="asof" class="tr-note"></p></div>
+</section>
+<div class="tr-marker"><b>12:14 PM · one minute before the trailer:</b> King Radhe, 23 seconds of Shah Rukh Khan turning into Radha, sealed as SRK-SG-1109-555-666-T028-5C48B60A-D6F5DAB0-15.12.2026. <a href="/srk-daily/?p=2026-12-15-king-radhe">Watch it on SRK DAILY →</a></div>
+<div class="tr-stats" id="stats"></div>
+<section class="tr-sec"><h3>The climb</h3><div class="tr-chart" id="chart"></div></section>
+<section class="tr-sec"><h3>Every hour, the jump</h3><div style="overflow-x:auto"><table class="tr-t" id="tbl"></table></div>
+<p class="tr-note" id="note"></p></section>
+</main>
+<script>
+(function(){
+var REL=Date.parse('2026-12-15T12:15:15+05:30');
+function f(n){return n==null?'N/A':typeof n=='string'?n:Number(n).toLocaleString('en-IN');}
+function d(a,b){return (typeof a!='number'||typeof b!='number')?'':(a-b>=0?'+':'')+Number(a-b).toLocaleString('en-IN');}
+function hm(ms){var h=Math.floor(ms/36e5),m=Math.round(ms%36e5/6e4);return h+'h '+(m<10?'0':'')+m+'m';}
+fetch('/data/king-trailer-hourly.json?'+Date.now()).then(function(r){return r.json();}).then(function(D){
+ var R=D.readings.map(function(r){r.ms=Date.parse(r.t);return r;}).sort(function(a,b){return a.ms-b.ms;});
+ var L=R[R.length-1],P=R.length>1?R[R.length-2]:null;
+ document.getElementById('asof').textContent='Last read '+L.t.slice(11,16)+' IST, '+hm(L.ms-REL)+' after release. Next reading on the hour at :15.';
+ var S=[['views','YouTube views'],['likes','YouTube likes'],['comments','YouTube comments'],['x_likes','@iamsrk trailer post, likes on X']];
+ document.getElementById('stats').innerHTML=S.map(function(s){var k=s[0],h=R.filter(function(r){return r[k]!=null;}),a=h[h.length-1],b=h[h.length-2];return '<div class="tr-stat"><b>'+f(a&&a[k])+'</b><span>'+s[1]+(a?' · '+a.t.slice(11,16)+' IST':'')+(b&&d(a[k],b[k])?' <em>'+d(a[k],b[k])+' since '+b.t.slice(11,16)+'</em>':'')+'</span></div>';}).join('');
+ var cols=[['views','Views'],['likes','Likes'],['comments','Comments'],['x_likes','X likes'],['x_reposts','X reposts'],['x_replies','X replies']];
+ var h='<tr><th>Read (IST)</th><th>After release</th>'+cols.map(function(c){return '<th>'+c[1]+'</th>';}).join('')+'</tr>';
+ R.slice().reverse().forEach(function(r,i,a){var p=a[i+1];h+='<tr><td>'+r.t.slice(5,16).replace('T',' ')+'</td><td>'+hm(r.ms-REL)+'</td>'+cols.map(function(c){var v=r[c[0]];return '<td>'+f(v)+(p&&v!=null&&p[c[0]]!=null?'<br><small class="up">'+d(v,p[c[0]])+'</small>':'')+'</td>';}).join('')+'</tr>';});
+ document.getElementById('tbl').innerHTML=h;
+ document.getElementById('note').innerHTML=(D.note||'');
+ var W=900,H=300,pd=46,xs=R.map(function(r){return r.ms;}),x0=REL,x1=Math.max(REL+24*36e5,xs[xs.length-1]);
+ function line(k,col){var pts=R.filter(function(r){return r[k]!=null;});if(!pts.length)return '';var mx=Math.max.apply(null,pts.map(function(r){return r[k];}))||1;
+  return '<polyline fill="none" stroke="'+col+'" stroke-width="3" points="'+pts.map(function(r){return (pd+(r.ms-x0)/(x1-x0)*(W-2*pd)).toFixed(1)+','+(H-pd-(r[k]/mx)*(H-2*pd)).toFixed(1);}).join(' ')+'"/>'+pts.map(function(r){return '<circle r="3.5" fill="'+col+'" cx="'+(pd+(r.ms-x0)/(x1-x0)*(W-2*pd)).toFixed(1)+'" cy="'+(H-pd-(r[k]/mx)*(H-2*pd)).toFixed(1)+'"/>';}).join('');}
+ var ax='';for(var i=0;i<=24;i+=3){var x=pd+i/24*(W-2*pd);ax+='<line x1="'+x+'" x2="'+x+'" y1="'+pd+'" y2="'+(H-pd)+'" stroke="#333"/><text x="'+x+'" y="'+(H-pd+18)+'" fill="#999" font-size="12" text-anchor="middle">+'+i+'h</text>';}
+ document.getElementById('chart').innerHTML='<svg viewBox="0 0 '+W+' '+H+'">'+ax+line('likes','#e03a3a')+line('views','#f2cf6b')+line('x_likes','#7fb8ff')+'<text x="'+pd+'" y="20" fill="#e03a3a" font-size="13">● YouTube likes</text><text x="'+(pd+150)+'" y="20" fill="#f2cf6b" font-size="13">● YouTube views</text><text x="'+(pd+300)+'" y="20" fill="#7fb8ff" font-size="13">● @iamsrk X likes</text><text x="'+(W-pd)+'" y="20" fill="#999" font-size="12" text-anchor="end">each line on its own scale</text></svg>';
+});
+})();
+</script>
+<script src="../assets/footer.js" defer></script>
+</body></html>
