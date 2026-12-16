@@ -219,11 +219,15 @@ body{background:var(--bg)}
     </div>
     <div class="kt-yt" onclick="this.innerHTML='<iframe src=&quot;https://www.youtube.com/embed/ICA0FzFn1eE?autoplay=1&amp;rel=0&amp;playsinline=1&quot; title=&quot;KING Official Hindi Trailer&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture&quot; allowfullscreen></iframe>'"><img src="https://i.ytimg.com/vi/ICA0FzFn1eE/maxresdefault.jpg" alt="KING Official Hindi Trailer, Red Chillies Entertainment" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ICA0FzFn1eE/hqdefault.jpg'"><span>&#9654;</span><u>KING · Official Hindi Trailer · Red Chillies Entertainment · 15 Dec 2026, 12:15 PM IST</u></div>
     <div class="kt-v">
-      <a href="srk-daily/?p=2026-12-13-this-time-its-personal"><video src="assets/srk-daily/2026-12-13-ttip/this-time-its-personal-540.mp4" muted autoplay loop playsinline preload="metadata"></video><b>This Time It's Personal</b><small>13 Dec 2026 · Shailja Gupta</small></a>
-      <a href="srk-daily/?p=2026-12-15-king-radhe"><video src="assets/srk-daily/2026-12-15-king-radhe.mp4" muted autoplay loop playsinline preload="metadata"></video><b>King Radhe</b><small>15 Dec 2026, 12:14 PM · Shailja Gupta</small></a>
+      <a href="srk-daily/?p=2026-12-13-this-time-its-personal"><video src="assets/srk-daily/2026-12-13-ttip/this-time-its-personal-540-30fps.mp4" poster="assets/srk-daily/2026-12-13-ttip/this-time-its-personal-poster.jpg" muted autoplay loop playsinline preload="metadata"></video><b>This Time It's Personal</b><small>13 Dec 2026 · Shailja Gupta</small></a>
+      <a href="srk-daily/?p=2026-12-15-king-radhe"><video src="assets/srk-daily/2026-12-15-king-radhe.mp4" poster="assets/srk-daily/2026-12-15-king-radhe-poster.jpg" muted autoplay loop playsinline preload="metadata"></video><b>King Radhe</b><small>15 Dec 2026, 12:14 PM · Shailja Gupta</small></a>
     </div>
     <a class="kt-story" href="srk-daily/?p=2026-12-15-king-trailer-hour-by-hour"><small>SRK DAILY · KING Buzz · Live, updated every hour</small><b>KING's trailer, hour by hour: YouTube is only one screen</b><span>Shah Rukh Khan, Red Chillies and the cast uploaded the trailer natively on Instagram and X, and fans are re-uploading it in full. Nobody is stopping them: the end of YouTube's monopoly on the trailer count.</span><strong data-ktlive="mini"></strong><em>Read the article →</em></a>
   </section>
+<script>/* her two videos: show the picture at once, start playing (muted) when on screen; some browsers skip autoplay */
+(function(){var vs=document.querySelectorAll('.kt-v video');if(!vs.length)return;function go(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)go(e.target);else e.target.pause();});},{threshold:0.25});vs.forEach(function(v){io.observe(v);});}else vs.forEach(go);})();</script>
+
   <div class="fp-grid">
     <div class="fp-l">
       <section class="bx r"><h2>KING BUZZ of the day</h2><div class="in">
