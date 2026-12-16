@@ -2,6 +2,233 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-16-the-counter-is-not-the-crowd",
+   "n": 0,
+   "date": "2026-12-16",
+   "time": "12:45 IST",
+   "kicker": "SRK DAILY · Issue 42 · Special report · KING's first 24 hours",
+   "title": "The Counter Is Not the Crowd: why YouTube's days as Bollywood's only yardstick are over",
+   "deck": "In its first day, KING's official trailer drew 71.5 million views on its one YouTube upload, and about 160.7 million across the channels that can be counted. Bollywood quoted one of those numbers. Almost nobody said what it counted.",
+   "img": "/assets/srk-daily/2026-12-16-counter/exhibit-1.jpg",
+   "img_alt": "Exhibit 1 · KING's first 24 hours by channel",
+   "img_credit": "Exhibit 1 · SRK DAILY readings of every official upload",
+   "tags": [
+    "#KING",
+    "#KINGTrailer",
+    "#ShahRukhKhan",
+    "#YouTube",
+    "#Bollywood"
+   ],
+   "blocks": [
+    {
+     "h": "Key findings"
+    },
+    {
+     "list": [
+      "KING's official Hindi trailer drew 71,456,947 views and 646,834 likes on YouTube by 12:23 IST on 16 December, 24 hours and 8 minutes after release, on one upload in one language.",
+      "Across the channels that can be counted (YouTube, Instagram, X and measured re-uploads) it reached about 160.7 million. YouTube was 48% of that.",
+      "Across 11 big films released since December 2024, trailer views explain about 16% of the difference in worldwide gross.",
+      "Two pairs of films with near-equal trailer views ended about three and six times apart at the box office.",
+      "YouTube's public counter includes views paid for as ads. YouTube leaves them out only of its own 24-hour records, and no Indian trailer is on that list.",
+      "A fix exists: the Crowd Count, six rules for measuring an audience, not a counter."
+     ]
+    },
+    {
+     "h": "KING's 24 hours"
+    },
+    {
+     "p": "By 12:23 IST on 16 December, eight minutes past the 24-hour mark after it went up on Red Chillies Entertainment's channel, KING's official Hindi trailer stood at 71,456,947 views and 646,834 likes. It was one upload, in one language, with no Tamil or Telugu version. By the label this paper argues for (one upload, one language, first 24 hours), it was the most-viewed trailer upload of any Indian film. The closest reliably reported figure was KGF Chapter 2's Hindi trailer in 2022, at 51 million, as its makers announced."
+    },
+    {
+     "p": "That headline number was everywhere by lunch. Very few of the people repeating it could say what it counted, and that is the problem this article is about."
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-16-counter/exhibit-2.jpg",
+      "alt": "Exhibit 2 · KING's official Hindi trailer on YouTube, hour by hour",
+      "cap": "Exhibit 2 · KING's official Hindi trailer on YouTube, hour by hour",
+      "plain": true
+     }
+    },
+    {
+     "h": "YouTube is not the villain"
+    },
+    {
+     "p": "YouTube is one of the most ingenious inventions of our time. It is a free stage for every film, every fan and every village with a phone, and a public counter that anyone can read. The problem is what India's film business has turned that counter into: the only yardstick. That era is over, and the industry is the last to notice."
+    },
+    {
+     "h": "One channel of several"
+    },
+    {
+     "p": "KING's trailer did not travel on YouTube alone. Shah Rukh Khan, Red Chillies and the cast posted it directly on Instagram, where its reels showed 76.5 million views, and on X, where the official posts showed 5.5 million. Fans and trade accounts re-posted it as their own videos: 154 such posts on X alone, of which the nine measured carried 1.4 million. None of these appear in any YouTube figure."
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-16-counter/exhibit-1.jpg",
+      "alt": "Exhibit 1 · KING's first 24 hours: YouTube is one channel of several",
+      "cap": "Exhibit 1 · KING's first 24 hours: YouTube is one channel of several",
+      "plain": true
+     }
+    },
+    {
+     "p": "Then there is what no counter will ever see. In India a trailer travels as a file in family WhatsApp groups and on Status, and in the Gulf it moves the same way through community groups. YouTube says 120 million Indian adults watch it on connected TVs, on about 40 million sets: three people to a screen, counted as one view. One play on a family television can be a whole household."
+    },
+    {
+     "p": "The audience is not only in India either. About one in five searches for the KING trailer came from outside the country, led by Pakistan and Bangladesh, where the film may never open. That is a search estimate; YouTube's own country split is visible only to the uploader."
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-16-counter/exhibit-5.jpg",
+      "alt": "Exhibit 5 · About 1 in 5 searches for the KING trailer came from outside India",
+      "cap": "Exhibit 5 · About 1 in 5 searches for the KING trailer came from outside India",
+      "plain": true
+     }
+    },
+    {
+     "h": "The bar was always borrowed"
+    },
+    {
+     "p": "Bollywood has never measured its audience with its own instrument. It rents one. For four decades it was Binaca Geetmala, a weekly countdown of film songs on radio from 1952 to 1994, whose name changed with each new sponsor. Then came television ratings: India's TV rating agency, accredited in 2015, measures a country of 1.4 billion through roughly 55,000 metered homes. Trailers were bought into the slots those ratings said mattered: Chennai Express in the IPL 2013 final, Happy New Year during IPL 2014, Laal Singh Chaddha in a strategic timeout of the IPL 2022 final. Then the YouTube counter arrived, and the industry simply moved its faith across."
+    },
+    {
+     "p": "At each step the question was the same: what does this number say about how many people will buy a ticket? The countdown measured a sponsor's reach, the rating a panel's sample, and the counter measures plays. None of them was ever built to measure the crowd. The basis was never there. The industry just stopped asking."
+    },
+    {
+     "h": "What the counter counts"
+    },
+    {
+     "p": "YouTube is honest about this, but almost nobody reads the fine print. Google's own help page defines a video's public view count as views “paid as ads, and viewed organically”. Since September 2019, YouTube has left paid views out of its own 24-hour debut records, after a music video claimed 75 million views in a day and Bloomberg reported that many came from Google ads. No Indian trailer is on YouTube's record list. Every “biggest trailer in 24 hours” headline in Indian cinema is the makers' claim, not a certified record."
+    },
+    {
+     "p": "So the most-quoted number in Indian film marketing is also the least checked one."
+    },
+    {
+     "h": "The last two years, in seven films"
+    },
+    {
+     "p": "If views predicted the box office, the big films of the last two years would line up in order. They do not. Saiyaara's trailer had 81 million views and the film grossed about ₹570 crore worldwide, as Hindustan Times reported. Sikandar's had 71 million; it grossed about ₹200 crore and the Economic Times listed it among the year's flops. Dhurandhar's trailer had 102 million views and the film went past ₹1,300 crore. Thamma's had 101 million and stopped at about ₹200 crore."
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-16-counter/exhibit-3.jpg",
+      "alt": "Exhibit 3 · Same trailer views, opposite results: 11 big films, Dec 2024 to Dec 2026",
+      "cap": "Exhibit 3 · Same trailer views, opposite results: 11 big films, Dec 2024 to Dec 2026",
+      "plain": true
+     }
+    },
+    {
+     "p": "The films that over-delivered had modest trailers. Mahavatar Narsimha had 27 million views on its Hindi trailer and earned ₹326 crore, about eight times its budget, according to Hindustan Times. Kantara: Chapter 1 had 40 million and made ₹852 crore on a ₹125-crore budget, the Indian Express reported. Their audiences reached the cinema without a record trailer."
+    },
+    {
+     "p": "Across eleven major releases since December 2024, trailer views explain about 16% of the difference in worldwide gross. A Hollywood Reporter study of 421 American releases found a far stronger link in 2019, and even there studios had stopped treating YouTube views as their main forecast. A million trailer views were worth ₹30.9 crore to Ramayana and ₹2 crore to Thamma."
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-16-counter/exhibit-4.jpg",
+      "alt": "Exhibit 4 · What one million trailer views were worth at the box office",
+      "cap": "Exhibit 4 · What one million trailer views were worth at the box office",
+      "plain": true
+     }
+    },
+    {
+     "p": "Then there is the number that travels on its own. Ramayana's “1 billion views across all platforms” was printed by 11 outlets in ten days in August. Three of them said what was counted. Four months later, its seven official YouTube uploads add up to 176.8 million."
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-16-counter/exhibit-6.jpg",
+      "alt": "Exhibit 6 · Ramayana's 'billion': printed by 11 outlets, explained by 3",
+      "cap": "Exhibit 6 · Ramayana's 'billion': printed by 11 outlets, explained by 3",
+      "plain": true
+     }
+    },
+    {
+     "h": "We copied the counter, not the method"
+    },
+    {
+     "p": "India spent two centuries cursing the British and now copies America by the hour: its sitcoms, its slang, its lifestyle. It even copies America's metrics, but only half of them. Hollywood announces 24-hour trailer counts across all platforms, measured by an outside firm, and forecasts openings from tracking surveys of who intends to buy a ticket. China does not use YouTube at all: it reads Maoyan's “want to watch” counts and advance sales, and adjusts its forecasts as tickets sell."
+    },
+    {
+     "p": "India has an equivalent to each: advance booking, BookMyShow interest and audience-appeal tracking. They get a fraction of the headlines a view count gets. Bollywood took the counter and skipped the method."
+    },
+    {
+     "p": "The press closes the loop. It prints the claim without asking what it counts, and in India, where 44% of people say they are comfortable with AI-written news (Reuters Institute, 2025; the UK figure is 11%), more and more copy is assembled rather than reported, for readers who skim rather than read. Nobody puts the thinking cap on."
+    },
+    {
+     "h": "A landfill of noise"
+    },
+    {
+     "p": "YouTube gave a generation a counter, and the generation stopped thinking. Self-made analysts and critics with a phone appear overnight, post a number, and thousands repeat it without spending a single brain cell on what it counts. Marketing, analysis and film journalism were already in decline; now they are a landfill of noise, piled one screenshot at a time."
+    },
+    {
+     "h": "Who feeds it"
+    },
+    {
+     "p": "The parrots repeat it, but the producers and official marketing feed it. They buy the number: ad money goes into the counter and comes back announced as love. They pick whichever metric wins that day, one upload, all languages or all platforms, and never label which. They keep the real data, ticket intent, regional pull, paid against earned views, to themselves. And the so-called geniuses of film marketing have handed their judgment to a counter they do not control, following an archaic, jaded playbook because everyone else does."
+    },
+    {
+     "h": "The circle, and what it costs"
+    },
+    {
+     "p": "The marketer buys the number. The analyst with a phone quotes it, the press repeats it, and the marketer quotes the press. Everyone congratulates everyone else, and the people being fooled are the audience: the only ones who buy a ticket, and the only ones who matter."
+    },
+    {
+     "p": "The loss is trust. The actor no longer hears his audience, only a dashboard. The fan is no longer a person, just one more view in somebody's screenshot. Every “record” widens the gap between them. And the negative outbursts are not treated as dissent. They are farmed: outrage gets more clicks than love, so “flop” posts, trolling and fan wars are counted as buzz and fed back into the same scoreboard."
+    },
+    {
+     "h": "The crowd"
+    },
+    {
+     "p": "The crowd did not fall silent. It went berserk. It has every tool ever made for humour: memes, edits, AI, a camera in every hand. It uses them for two things only. One is worship: oh god, SRK, sooo great. The other is abuse. There is nothing in between: no satire, no clever roast, no joke that needs ten seconds of thought before it lands. The machine taught everyone that a reaction pays and a thought doesn't, so nobody writes one."
+    },
+    {
+     "quote": {
+      "q": "The counter grew louder, and the crowd has lost its wit and articulation: worship or abuse, and not one good joke in between."
+     }
+    },
+    {
+     "h": "What should replace it: the Crowd Count"
+    },
+    {
+     "p": "Complaining is easy. Here is a system the industry could adopt tomorrow."
+    },
+    {
+     "list": [
+      "Count every channel, separately. YouTube, Instagram, X and Facebook each get their own line, never one pooled headline.",
+      "Label every number. One upload, all languages or all platforms, and the hour it was read. No label, no headline.",
+      "Show paid views apart from earned ones. If a trailer was promoted with ads, say how much of the count was bought. YouTube already does this for its own records.",
+      "Count intent, not just attention. Advance bookings, presales and “want to watch” carry more weight than plays. A view is curiosity; a booking is money.",
+      "Count people, not plays. Add a household factor for television screens and shared phones. One screen is not one viewer.",
+      "Timestamp it and publish it. Every reading sealed and stamped, so nobody can rewrite it later."
+     ]
+    },
+    {
+     "p": "KING Buzz, on this site, has done rules 1, 2 and 6 every day for KING since October, against a fixed baseline. It is how this paper counted the Instagram and X views that the YouTube headline left out."
+    },
+    {
+     "p": "YouTube will stay what it is: the greatest free stage ever built. It just cannot keep being the judge as well."
+    },
+    {
+     "p": "*Method. YouTube counts read from each video's public watch page: KING hourly from release, every 10 minutes through the night, and at 12:23 IST on 16 Dec 2026; the 11 films' main uploads on 16 Dec 2026. Instagram and X counts read by hand from each official post (YouTube 16 Dec 12:23 IST; Instagram 12:30 IST (seven largest reels; five smaller ones from 15 Dec 23:45); X 12:28 IST; fan re-uploads 15 Dec 23:45), as the apps display them. Box office as reported by Hindustan Times, Indian Express, Times of India, Mint, News18 and Economic Times. Outside-India share: Google Trends regional interest for 'King trailer', weighted by internet users (an estimate). Every reading is sealed in the SRK-SG 1109 ledger.*"
+    },
+    {
+     "links": [
+      [
+       "KING trailer: the 24-hour live page",
+       "/king-intelligence/trailer.html"
+      ],
+      [
+       "KING Buzz",
+       "/king-intelligence/"
+      ],
+      [
+       "KING trailer on YouTube (Red Chillies Entertainment)",
+       "https://www.youtube.com/watch?v=ICA0FzFn1eE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-15-king-trailer-hour-by-hour",
    "n": 0,
    "date": "2026-12-15",
