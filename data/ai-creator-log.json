@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Fan-made AI works about KING / Shah Rukh Khan, discovered daily across YouTube, Instagram, X and Facebook. Each item links to the creator's original post; nothing is re-hosted. Views are as reported on the date in views_asof.",
   "items": [
     {
@@ -1730,6 +1730,17 @@
         "facebook": 0
       },
       "method": "daily web scan + fan submissions (no pending submissions; 7 searches across YouTube/Instagram/X/Facebook and #KingsLairs returned mostly news and fact-checks about the May 2026 AI leak clip and the Dec 2025 SRK-Deepika fake song clip, plus unrelated 'Kings' pages; rAqWMpUVKMY (Movie Cruzzer) is a fan-made mashup of film footage that does not say AI, so it was not added; YouTube candidates UBdmqmyCk8Q, sEHGlGtu0K4, 4mkxiwi-e8U and -eTGBMmYixk could not be opened (fetch rate limit / bot check), so none added)"
+    },
+    {
+      "day": "2026-12-17",
+      "new": 0,
+      "platforms": {
+        "youtube": 0,
+        "instagram": 0,
+        "x": 0,
+        "facebook": 0
+      },
+      "method": "daily web scan + fan submissions (no pending submissions; 8 searches across YouTube/Instagram/X/Facebook, Daddy Cool AI covers, KING trailer AI versions and #KingsLairs returned only news and fact-checks about the May 2026 AI leak clip and the Dec 2025 SRK-Deepika fake song clip, trailer-record coverage and unrelated pages; YouTube results QsH7f-Q-UPY, SyHf8HU9xGk, Q8GhNKatgD8, 8cl36348i-4, kf7NyHWqAZ8 are titled as trailers with no AI or fan-made label and could not be opened (bot check / fetch rate limit), so none added)"
     }
   ],
   "reviewed": []
