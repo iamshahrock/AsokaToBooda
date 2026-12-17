@@ -14225,30 +14225,150 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2026-12-17-king-buzz",
+   "n": 1,
+   "date": "2026-12-17",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 43 · KING Buzz",
+   "title": "KING's trailer reaches 88.3 million YouTube views in 44 hours, and the five official videos pass 385 million",
+   "deck": "Red Chillies Entertainment's trailer, posted at 12:15 PM on Tuesday, gained 23.8 million views in 24 hours. KING opens in seven days.",
+   "img": "/assets/srk-daily/2026-12-17-king.jpg",
+   "img_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "img_alt": "Rani Mukerji in KING's official trailer",
+   "img_credit": "Picture: frame from KING's official trailer, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's official trailer stood at 88,252,489 views and 711,107 likes on YouTube at 07:03 IST on Thursday, 44 hours after Red Chillies Entertainment posted it at 12:15 PM on Tuesday 15 December, a gain of 23,750,713 views in 24 hours. Counting the trailer, KING's five official videos on the platform stand at 385,039,088 views."
+    },
+    {
+     "stats": [
+      [
+       "KING · 5 official videos",
+       "385,039,088",
+       "read 17 Dec 07:03 IST"
+      ],
+      [
+       "KING · Official Trailer",
+       "88,252,489",
+       "711,107 likes · +23,750,713"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "146,513,194",
+       "+2,074,573"
+      ],
+      [
+       "Daddy Cool",
+       "60,401,098",
+       "+876,600"
+      ],
+      [
+       "Title Reveal",
+       "56,073,452",
+       "+103,686"
+      ],
+      [
+       "Date Announcement",
+       "33,798,855",
+       "+25,077"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "96,261,598",
+       "+379,815"
+      ]
+     ]
+    },
+    {
+     "p": "The four earlier videos together gained 3,079,936 views in 24 hours, to 296,786,599. The trailer is 8,009,109 views behind the Doomsday official trailer's 96,261,598, down from 31.4 million a day earlier. KING opens on 24 December, seven days from today; Avengers: Doomsday opens in India today, 17 December."
+    },
+    {
+     "links": [
+      [
+       "KING's trailer, hour by hour",
+       "/king-intelligence/trailer.html"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "KING Buzz · 17 Dec",
+       "/king-intelligence/daily.html?date=2026-12-17"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGTrailer",
+    "#TuMilJaaye",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-17-ramayana-day-42",
+   "n": 2,
+   "date": "2026-12-17",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 43 · Box office",
+   "title": "Ramayana makes ₹1.25 crore on its 42nd day and stands at ₹1,098 crore net in India",
+   "deck": "As reported by Sacnilk, Wednesday's figure was down 26.5% on Tuesday.",
+   "img": "/assets/srk-daily/2026-12-17-ram.jpg",
+   "img_url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_42",
+   "img_alt": "Ramayana trailer frame",
+   "img_credit": "Picture: Sony Pictures India on YouTube.",
+   "blocks": [
+    {
+     "p": "Ramayana: Part 1 collected ₹1.25 crore net in India on its 42nd day, Wednesday 16 December, as reported by Sacnilk, a fall of 26.5% on day 41's ₹1.70 crore. India net stands at ₹1,098.00 crore after 42 days, India gross at ₹1,310.79 crore and worldwide gross at ₹1,950.54 crore, according to the same tracker, updated at 10:34 PM IST. The film completed six weeks on Wednesday."
+    },
+    {
+     "p": "KING, which opens on 24 December, is seven days away."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 42",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_42"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#KING",
+    "#SRKDaily"
+   ]
   }
  ],
  "poll": {
-  "id": "trailer-2026-12-16",
-  "q": "KING's trailer has 64.5 million views in 19 hours. How many times have you watched it?",
+  "id": "trailer-2026-12-17",
+  "q": "KING's trailer has 88.3 million views in 44 hours. Which scene did you replay first?",
   "o": [
-   "Once",
-   "Two to five times",
-   "More than five times",
-   "I am saving myself for the cinema"
+   "The opening",
+   "A song or dance moment",
+   "An action scene",
+   "I have not stopped replaying all of it"
   ]
  },
  "beat": [
   {
-   "t": "KING trailer: 64.5M views",
-   "d": "19 hours on YouTube; five videos at 358.2M.",
-   "img": "/assets/srk-daily/2026-12-16-king.jpg",
-   "url": "?p=2026-12-16-king-buzz"
+   "t": "KING trailer: 88.3M views",
+   "d": "44 hours on YouTube; five videos at 385.0M.",
+   "img": "/assets/srk-daily/2026-12-17-king.jpg",
+   "url": "?p=2026-12-17-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,096.75 cr",
-   "d": "Day 41: ₹1.70 crore net.",
-   "img": "/assets/srk-daily/2026-12-16-ram.jpg",
-   "url": "?p=2026-12-16-ramayana-day-41"
+   "t": "Ramayana: ₹1,098 cr",
+   "d": "Day 42: ₹1.25 crore net.",
+   "img": "/assets/srk-daily/2026-12-17-ram.jpg",
+   "url": "?p=2026-12-17-ramayana-day-42"
   }
  ],
  "fanverse": {
