@@ -2,6 +2,126 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-18-king-buzz",
+   "n": 1,
+   "date": "2026-12-18",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 44 · KING Buzz",
+   "title": "KING's trailer passes the Avengers: Doomsday trailer on YouTube, 67 hours after release",
+   "deck": "Red Chillies Entertainment's trailer stands at 97.4 million views against 96.7 million for Doomsday's official trailer. KING opens in six days.",
+   "img": "/assets/srk-daily/2026-12-18-king.jpg",
+   "img_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "img_alt": "Rani Mukerji in KING's official trailer",
+   "img_credit": "Picture: frame from KING's official trailer, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's official trailer stood at 97,404,767 views on YouTube at 07:03 IST on Friday, 67 hours after Red Chillies Entertainment posted it at 12:15 PM on Tuesday 15 December. That is 754,277 views ahead of the Avengers: Doomsday official trailer, which stood at 96,650,490. The trailer gained 9,152,278 views in the last 24 hours, against 23,750,713 in the 24 hours before. Counting it, KING's five official videos on the platform stand at 397,111,976 views."
+    },
+    {
+     "stats": [
+      [
+       "KING · 5 official videos",
+       "397,111,976",
+       "read 18 Dec 07:03 IST"
+      ],
+      [
+       "KING · Official Trailer",
+       "97,404,767",
+       "+9,152,278"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "148,503,619",
+       "+1,990,425"
+      ],
+      [
+       "Daddy Cool",
+       "61,257,709",
+       "+856,611"
+      ],
+      [
+       "Title Reveal",
+       "56,130,233",
+       "+56,781"
+      ],
+      [
+       "Date Announcement",
+       "33,815,648",
+       "+16,793"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "96,650,490",
+       "+388,892"
+      ]
+     ]
+    },
+    {
+     "p": "The four earlier videos together gained 2,920,610 views in 24 hours, to 299,707,209. Avengers: Doomsday opened in India on Thursday 17 December. KING opens on 24 December, six days from today."
+    },
+    {
+     "links": [
+      [
+       "KING's trailer, hour by hour",
+       "/king-intelligence/trailer.html"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "KING Buzz · 18 Dec",
+       "/king-intelligence/daily.html?date=2026-12-18"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGTrailer",
+    "#TuMilJaaye",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-18-ramayana-day-43",
+   "n": 2,
+   "date": "2026-12-18",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 44 · Box office",
+   "title": "Ramayana makes ₹30 lakh on its 43rd day and stands at ₹1,098.30 crore net in India",
+   "deck": "As reported by Sacnilk, Thursday's figure was down 76.0% on Wednesday, the day Avengers: Doomsday opened in India.",
+   "img": "/assets/srk-daily/2026-12-18-ram.jpg",
+   "img_url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_43",
+   "img_alt": "Ramayana trailer frame",
+   "img_credit": "Picture: Sony Pictures India on YouTube.",
+   "blocks": [
+    {
+     "p": "Ramayana: Part 1 collected ₹30 lakh net in India on its 43rd day, Thursday 17 December, across 539 shows, as reported by Sacnilk, a fall of 76.0% on day 42's ₹1.25 crore. India net stands at ₹1,098.30 crore after 43 days, India gross at ₹1,311.15 crore and worldwide gross at ₹1,951.15 crore, according to the same tracker, updated at 10:32 PM IST."
+    },
+    {
+     "p": "KING, which opens on 24 December, is six days away."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 43",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_43"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-16-the-counter-is-not-the-crowd",
    "n": 0,
    "date": "2026-12-16",
@@ -14348,27 +14468,27 @@
   }
  ],
  "poll": {
-  "id": "trailer-2026-12-17",
-  "q": "KING's trailer has 88.3 million views in 44 hours. Which scene did you replay first?",
+  "id": "trailer-2026-12-18",
+  "q": "KING's trailer has passed the Doomsday trailer on YouTube. Where will you watch KING first?",
   "o": [
-   "The opening",
-   "A song or dance moment",
-   "An action scene",
-   "I have not stopped replaying all of it"
+   "Opening night, 24 December",
+   "The first day, any show",
+   "With my family on the weekend",
+   "I will wait for the reviews"
   ]
  },
  "beat": [
   {
-   "t": "KING trailer: 88.3M views",
-   "d": "44 hours on YouTube; five videos at 385.0M.",
-   "img": "/assets/srk-daily/2026-12-17-king.jpg",
-   "url": "?p=2026-12-17-king-buzz"
+   "t": "KING trailer passes Doomsday",
+   "d": "97.4M views in 67 hours; five videos at 397.1M.",
+   "img": "/assets/srk-daily/2026-12-18-king.jpg",
+   "url": "?p=2026-12-18-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,098 cr",
-   "d": "Day 42: ₹1.25 crore net.",
-   "img": "/assets/srk-daily/2026-12-17-ram.jpg",
-   "url": "?p=2026-12-17-ramayana-day-42"
+   "t": "Ramayana: ₹1,098.3 cr",
+   "d": "Day 43: ₹30 lakh net.",
+   "img": "/assets/srk-daily/2026-12-18-ram.jpg",
+   "url": "?p=2026-12-18-ramayana-day-43"
   }
  ],
  "fanverse": {
