@@ -2,6 +2,126 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-19-king-buzz",
+   "n": 1,
+   "date": "2026-12-19",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 45 · KING Buzz",
+   "title": "KING's trailer passes 106 million YouTube views, and the five official videos pass 409 million",
+   "deck": "Red Chillies Entertainment's trailer gained 9.1 million views in 24 hours and leads the Avengers: Doomsday official trailer by 9.5 million. KING opens in five days.",
+   "img": "/assets/srk-daily/2026-12-19-king.jpg",
+   "img_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "img_alt": "Shah Rukh Khan in KING's official trailer",
+   "img_credit": "Picture: frame from KING's official trailer, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's official trailer stood at 106,467,109 views on YouTube at 07:03 IST on Saturday, 91 hours after Red Chillies Entertainment posted it at 12:15 PM on Tuesday 15 December. It gained 9,062,342 views in the last 24 hours, against 9,152,278 in the 24 hours before, and is 9,463,892 views ahead of the Avengers: Doomsday official trailer, which stood at 97,003,217. Counting it, KING's five official videos on the platform stand at 409,166,737 views."
+    },
+    {
+     "stats": [
+      [
+       "KING · 5 official videos",
+       "409,166,737",
+       "read 19 Dec 07:03 IST"
+      ],
+      [
+       "KING · Official Trailer",
+       "106,467,109",
+       "+9,062,342"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "150,583,279",
+       "+2,079,660"
+      ],
+      [
+       "Daddy Cool",
+       "62,109,919",
+       "+852,210"
+      ],
+      [
+       "Title Reveal",
+       "56,175,832",
+       "+45,599"
+      ],
+      [
+       "Date Announcement",
+       "33,830,598",
+       "+14,950"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "97,003,217",
+       "+352,727"
+      ]
+     ]
+    },
+    {
+     "p": "Tu Mil Jaaye, KING's first song, crossed 150 million views overnight. The four earlier videos together gained 2,992,419 views in 24 hours, to 302,699,628. KING opens on 24 December, five days from today."
+    },
+    {
+     "links": [
+      [
+       "KING's trailer, hour by hour",
+       "/king-intelligence/trailer.html"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "KING Buzz · 19 Dec",
+       "/king-intelligence/daily.html?date=2026-12-19"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGTrailer",
+    "#TuMilJaaye",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-19-ramayana-day-44",
+   "n": 2,
+   "date": "2026-12-19",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 45 · Box office",
+   "title": "Ramayana makes ₹77 lakh on its 44th day and stands at ₹1,099.07 crore net in India",
+   "deck": "As reported by Sacnilk, Friday's figure took the film past ₹1,099 crore net in India after 44 days.",
+   "img": "/assets/srk-daily/2026-12-19-ram.jpg",
+   "img_url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_44",
+   "img_alt": "Ramayana trailer frame",
+   "img_credit": "Picture: Sony Pictures India on YouTube.",
+   "blocks": [
+    {
+     "p": "Ramayana: Part 1 collected ₹77 lakh net in India on its 44th day, Friday 18 December, as reported by Sacnilk. India net stands at ₹1,099.07 crore after 44 days, according to the same tracker, updated at 10:35 PM IST."
+    },
+    {
+     "p": "KING, which opens on 24 December, is five days away."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 44",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_44"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-18-king-buzz",
    "n": 1,
    "date": "2026-12-18",
@@ -14468,27 +14588,27 @@
   }
  ],
  "poll": {
-  "id": "trailer-2026-12-18",
-  "q": "KING's trailer has passed the Doomsday trailer on YouTube. Where will you watch KING first?",
+  "id": "trailer-2026-12-19",
+  "q": "KING's trailer has crossed 106 million views. What is your favourite moment in it?",
   "o": [
-   "Opening night, 24 December",
-   "The first day, any show",
-   "With my family on the weekend",
-   "I will wait for the reviews"
+   "The first look at the King",
+   "The action",
+   "The music and the mood",
+   "I am saving it for the big screen"
   ]
  },
  "beat": [
   {
-   "t": "KING trailer passes Doomsday",
-   "d": "97.4M views in 67 hours; five videos at 397.1M.",
-   "img": "/assets/srk-daily/2026-12-18-king.jpg",
-   "url": "?p=2026-12-18-king-buzz"
+   "t": "KING trailer: 106.5M views",
+   "d": "Ahead of Doomsday by 9.5M; five videos at 409.2M.",
+   "img": "/assets/srk-daily/2026-12-19-king.jpg",
+   "url": "?p=2026-12-19-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,098.3 cr",
-   "d": "Day 43: ₹30 lakh net.",
-   "img": "/assets/srk-daily/2026-12-18-ram.jpg",
-   "url": "?p=2026-12-18-ramayana-day-43"
+   "t": "Ramayana: ₹1,099.07 cr",
+   "d": "Day 44: ₹77 lakh net.",
+   "img": "/assets/srk-daily/2026-12-19-ram.jpg",
+   "url": "?p=2026-12-19-ramayana-day-44"
   }
  ],
  "fanverse": {
