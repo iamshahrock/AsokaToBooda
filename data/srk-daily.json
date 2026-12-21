@@ -2,6 +2,233 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-21-king-dubai",
+   "n": 0,
+   "date": "2026-12-21",
+   "time": "12:45 IST",
+   "kicker": "SRK DAILY · Issue 47 · Special edition · KING in Dubai",
+   "title": "The King took Dubai. Now India has three days to answer.",
+   "deck": "Two days, two malls, one stadium. Shah Rukh Khan took KING to Dubai with some of his co-stars: the Burj Khalifa played his trailer, the trailer had its best day since launch week, and his Knight Riders won the ILT20 final on the way out. Back home, KING's day-one advance stands at ₹13.72 crore, and Gaiety-Galaxy in Mumbai will open at 5:30 AM on Thursday for the first time, for KING. Avengers: Doomsday has made ₹358.65 crore in four days.",
+   "img": "/assets/srk-daily/2026-12-21-dubai.jpg",
+   "img_alt": "Fans reach out behind the barricades at Reel Cinemas, The Dubai Mall, 19 December 2026",
+   "cap": "Reel Cinemas, The Dubai Mall, 19 December. Frame from Red Chillies Entertainment's video.",
+   "blocks": [
+    {
+     "p": "Four days before release, Shah Rukh Khan took KING to Dubai with some of his co-stars."
+    },
+    {
+     "p": "They came dressed in black. At 5 pm on Saturday, 19 December, the doors of Reel Cinemas in The Dubai Mall gave way to a crowd that had been chanting his name for an hour. By night, the world's tallest building was playing his trailer floor to floor, and the man who has spent 34 years opening his arms to his fans did it once more, in front of the Burj Khalifa."
+    },
+    {
+     "p": "Some of the cast of KING were with SRK: Suhana Khan, Abhishek Bachchan, Jaideep Ahlawat, Jackie Shroff, Raghav Juyal and Abhay Verma. Anil Kapoor, Arshad Warsi, Saurabh Shukla and the film's women other than Suhana Khan, Deepika Padukone and Rani Mukerji among them, were not at the event."
+    },
+    {
+     "h": "What they said"
+    },
+    {
+     "list": [
+      "Shah Rukh Khan, asked about the film's villains: \"Honestly, the spoilers should not be out.\"",
+      "Suhana Khan, on working with her father: \"He is the best dad and the best co-star. It was the best experience of my life.\"",
+      "Abhishek Bachchan: \"Please don't whistle at Suhana. Hum log sab bodyguard khade hai yahan pe,\" we are all bodyguards here, Gulf News reported.",
+      "Jackie Shroff, before SRK walked over to hug him: \"Apna raja hai industry ka,\" ours is the king of the industry.",
+      "Jaideep Ahlawat, on getting action and not romance in his first film with SRK: if he romanced \"sir\", it wouldn't look nice, so action was \"much, much better\". And: \"I'm in this film because of him.\"",
+      "Raghav Juyal said it without words: at a Dubai club later that night he slow-walked to Daddy Cool beside SRK, and SRK slow-walked back.",
+      "Abhay Verma stood with the cast through the evening; no line of his was reported."
+     ]
+    },
+    {
+     "h": "Day two: Dubai Hills, then the final"
+    },
+    {
+     "p": "On Sunday, 20 December, he went to ROXY Cinemas in Dubai Hills Mall, where fans waited by the escalator behind barricades. He walked in, waved, blew a kiss, opened his arms, and sang Tu Mil Jaaye with the crowd singing it back, Khaleej Times reported. To the youngest in the hall he said, \"Before you knew me, your parents knew me,\" Gulf News reported, and he asked them once more to keep the villains' secrets off the internet."
+    },
+    {
+     "p": "Across town at Dubai International Stadium, his Abu Dhabi Knight Riders were beating Gulf Giants by ten wickets with 23 balls to spare: Gulf Giants 144 for 4, Andre Fletcher 71 not out and Finn Allen 68 not out, Sunil Narine player of the match. It is the team's first ILT20 title. He went to the dressing room; his own post carries the picture, SRK in the middle of the champions with the trophy at his feet."
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-21-dubai/adkr-dressing-room.jpg",
+      "alt": "Shah Rukh Khan with the Abu Dhabi Knight Riders and the ILT20 trophy in the dressing room",
+      "cap": "Abu Dhabi Knight Riders, ILT20 champions, 20 December. Picture from @iamsrk's post on X.",
+      "url": "https://x.com/iamsrk/status/2134787244812898434"
+     }
+    },
+    {
+     "p": "At 4:35 am IST he wrote:"
+    },
+    {
+     "quote": {
+      "q": "Good end to the Dubai outing. Crowned it with an @ADKRiders win. Congratulations to the whole team and staff for making this victory possible and now having a trophy in every league Knight Riders play in! Love u all."
+     }
+    },
+    {
+     "p": "By 11 am it had 533,700 views on X and 234,000 likes on Instagram. Red Chillies called it \"a happies ending\"."
+    },
+    {
+     "h": "What they posted"
+    },
+    {
+     "p": "Red Chillies ran the first night on Instagram stories under #KINGTakesOverDubai: \"The cast of KING is ruling hearts\", \"The KING ensemble looking effortlessly COOL\", and over a cinema full of Team Shah Rukh Khan fans, \"Yeh FANDOM nahi, KINGDOM hai\". Gauri Khan reshared them. Its two Dubai reels, the Reel Cinemas crowd and the Dubai Opera stage, now have 220K and 167K plays on Instagram; on X, 37.1K and 20.2K views. Above the Palm Jumeirah, skydivers flew KING's branding, and he answered on X: \"Oh wow this is bigger than the stunts in the film!! Brilliant.\" And four days before Dubai, KING had already spoken Arabic: Tu Mil Jaaye (Arabic Version) on T-Series stands at 2,125,091 views."
+    },
+    {
+     "h": "Fan videos from the two days"
+    },
+    {
+     "yt": {
+      "id": "iTFdNLS9V9g",
+      "t": "EMOTIONAL & FUNNY Moments At SRK's KING Movie Dubai Promotion",
+      "cap": "Snap Bollywood · 159,742 views."
+     }
+    },
+    {
+     "stats": [
+      [
+       "govind vlog 4u · KING टीम दुबई में",
+       "133,160",
+       "views"
+      ],
+      [
+       "Unsuccessful INSAAN · SRK at the Dubai KING event",
+       "110,554",
+       "views"
+      ],
+      [
+       "MyDubai · KING at Skydive Dubai",
+       "58,537",
+       "views"
+      ],
+      [
+       "mr.pyaro_vlog · Dubai Hills Mall",
+       "46,308",
+       "views"
+      ]
+     ]
+    },
+    {
+     "p": "Since Saturday evening: 54 videos on the visit from 40 channels, 831,368 views. 87 news headlines from 54 outlets led with the Burj Khalifa (45), Suhana Khan (16), Abhishek Bachchan (11) and the ILT20 win (6)."
+    },
+    {
+     "h": "The impact"
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-21-dubai/c1.png",
+      "alt": "KING trailer, YouTube views added per day",
+      "cap": "KING's official Hindi trailer, YouTube views added per day.",
+      "plain": true
+     }
+    },
+    {
+     "p": "The trailer had slowed to 7.8 million views a day. Bookings opened, then Dubai happened, and it climbed back: 9.5 million, then 13.1 million on the Dubai day, its best since launch week, and 7.2 million on the second day. At 12:35 IST it stood at 128,459,101, ahead of the Avengers: Doomsday final trailer (114,237,433 at 11:02 IST), which had a three-week head start."
+    },
+    {
+     "h": "The count that matters now"
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-21-dubai/c2.png",
+      "alt": "Day-one advance booking compared",
+      "cap": "KING's day-one advance against the final figure of every big opener.",
+      "plain": true
+     }
+    },
+    {
+     "p": "India's day-one advance booking (Sacnilk, 10:20 AM IST, data as of 9:24 AM): ₹13.72 crore gross, ₹11.10 crore without blocked seats, 3.57 lakh tickets across 8,194 shows in 452 cities. NCR leads at ₹2.10 crore, then Mumbai ₹1.67 crore and Bengaluru ₹1.49 crore; Kolkata's shows are 67 per cent full, Hyderabad has 14 of the 45 housefull shows. Across its first three days, KING has sold ₹25.77 crore. In the USA, premieres and day one have sold $572,448 from 37,225 tickets; all five days on sale, $865,553 (Sacnilk, 10:51 AM IST)."
+    },
+    {
+     "p": "Those are numbers three days out, set against the final figures of every big opener. Jawan closed at ₹40.75 crore, Pathaan at ₹32.01 crore, Dunki at ₹15.41 crore. Shah Rukh Khan's audience has never been an early-booking audience; it walks in."
+    },
+    {
+     "h": "5:30 AM at Gaiety-Galaxy"
+    },
+    {
+     "p": "India's answer starts before sunrise. On 18 December the Shah Rukh Khan Universe fan club promised \"the earliest show ever\" at Gaiety-Galaxy in Bandra, and SRK replied at 3:21 PM: \"Yeah if an early morning show is there I will also come quietly and watch the festivities.\" His reply has 145,700 views on X."
+    },
+    {
+     "p": "Two days later the club had it. On Thursday, 24 December, Gaiety-Galaxy opens its doors at 5:30 AM for KING: by the club's account the first 5:30 AM show in the cinema's history, its earliest since 1972, a first in 54 years, and the earliest KING show in India. \"You said early morning show, KING… so we got you THE EARLIEST!\" it posted. On BookMyShow, KING's earliest shows elsewhere in Mumbai that morning start at 6:05 AM."
+    },
+    {
+     "h": "The film in the way"
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-21-dubai/c3.png",
+      "alt": "Avengers: Doomsday India net per day",
+      "cap": "Avengers: Doomsday in India, net per day.",
+      "plain": true
+     }
+    },
+    {
+     "p": "Avengers: Doomsday opened in India on Thursday, 17 December, with ₹126.50 crore net, the biggest Hollywood opening the country has seen. Four days in: ₹358.65 crore net, ₹427.45 crore gross; Sunday alone ₹82.50 crore (Sacnilk, 10:03 AM IST, 21 Dec). In America it took a record $75 million from Thursday previews and $180 million on opening day (The Numbers)."
+    },
+    {
+     "p": "The critics did not love it: Rotten Tomatoes 40 per cent from 303 reviews, the lowest of any Marvel Studios film; Metacritic 38; CinemaScore B, the lowest for an Avengers film. The audience did: Popcornmeter 83 per cent. Its Monday advance in India is ₹15.40 crore, and it will still hold screens on 24 December."
+    },
+    {
+     "h": "Our projection"
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-21-dubai/c4.png",
+      "alt": "Day-one India net, KING projection",
+      "cap": "India net, day one. KING is SRK DAILY's projection.",
+      "plain": true
+     }
+    },
+    {
+     "p": "For every big opener above, day-one net came to 1.5 to 1.9 times its final advance. If KING's advance doubles or trebles by Thursday morning, as star films' bookings do in the last three days:"
+    },
+    {
+     "list": [
+      "Day one, Christmas Eve: ₹35–45 crore net in India; our point figure ₹40 crore.",
+      "Christmas Day, a holiday, bigger than Thursday.",
+      "Thursday to Sunday: ₹140–180 crore net."
+     ]
+    },
+    {
+     "p": "Two things can move it. Walk-ins, which no advance count sees, and which have always been his. And screens: at 3 hours 17 minutes against Doomsday's 2 hours 35 minutes in its second week, KING gets fewer shows a day."
+    },
+    {
+     "p": "Dubai gave him the sky and a trophy. On Thursday, Bandra opens its doors at 5:30 AM."
+    },
+    {
+     "p": "How the count works: official posts as displayed, read 21 Dec 10:59–11:10 IST; YouTube = 22 searches, videos naming Dubai, Burj Khalifa or the ILT20 posted since the event; news = Google News headlines naming Dubai, Burj Khalifa or the ILT20, 19–21 Dec (a floor); box office and advance = Sacnilk; the projection is ours, from the table."
+    },
+    {
+     "links": [
+      [
+       "KING's trailer, hour by hour",
+       "/king-intelligence/trailer.html"
+      ],
+      [
+       "KING Buzz · 21 Dec",
+       "/king-intelligence/daily.html?date=2026-12-21"
+      ],
+      [
+       "DOOM to KING",
+       "/doom-to-king/"
+      ],
+      [
+       "SRK Universe fan club: the 5:30 AM show",
+       "https://x.com/SRKUniverse/status/2134615348691239031"
+      ],
+      [
+       "Shah Rukh Khan: \"I will also come quietly\"",
+       "https://x.com/iamsrk/status/2133862720189636610"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGTakesOverDubai",
+    "#KingFDFS",
+    "#ShahRukhKhan",
+    "#SRKDaily",
+    "#AgarMainKingHota"
+   ]
+  },
+  {
    "id": "2026-12-19-king-buzz",
    "n": 1,
    "date": "2026-12-19",
