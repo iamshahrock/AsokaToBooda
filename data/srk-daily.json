@@ -2,6 +2,174 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-23-king-album-spotify",
+   "n": 0,
+   "date": "2026-12-23",
+   "time": "02:30 IST",
+   "kicker": "SRK DAILY · Special edition · T-SERIES · SPOTIFY",
+   "title": "WHY DID BHUSHAN KUMAR OF T-SERIES BURY SHAH RUKH KHAN'S KING ALBUM BY RELEASING HIS OWN \"KING\" ONE WEEK BEFORE? USERS COULDN'T FIND THE ALBUM 24 HOURS AFTER THE OFFICIAL RELEASE. SRK HAD TO POST A LINK.",
+   "deck": "Shah Rukh Khan's KING album went out on Sunday night with one word for a title and no Shah Rukh Khan on it. Fifteen hours later, Spotify's search for \"king\" could not find it. A week earlier, T-Series had already released another \"KING\" on Spotify, with three of the same songs. Its own EP buried its own album. So the star of the film had to post a Linktree, built from WhatsApp forwards, with a private video in it. Bhushan Kumar, answer this.",
+   "img": "/assets/srk-daily/2026-12-23-king-album/spotify-one-minute.jpg",
+   "img_alt": "Two phone screenshots one minute apart: the KING album on Spotify at 12:11 pm, and Spotify search for king at 12:12 pm without it",
+   "cap": "22 December 2026, one phone, one minute apart. 12:11 pm: the KING album on Spotify. 12:12 pm: Spotify search for \"king\". Screenshots sealed SRK-SG 1109-555-666-T032-0E626876-9FEA6D79.",
+   "blocks": [
+    {
+     "p": "12:11 pm, Tuesday, 22 December. Spotify. KING. \"Album · Yesterday · New release.\" Shah Rukh Khan's face on the cover. Nine songs."
+    },
+    {
+     "p": "12:12 pm. Same phone. One minute later. Search \"king\"."
+    },
+    {
+     "p": "A fan's playlist. A single. Kingdom Come. An artist called King. A Telugu album from 2008. Spotify's New Music Hindi. A song by Zayde Wølf."
+    },
+    {
+     "p": "No KING."
+    },
+    {
+     "p": "Fifteen hours after release, you could not find Shah Rukh Khan's album by typing the name of his film."
+    },
+    {
+     "h": "Why? Look at what T-Series gave Spotify."
+    },
+    {
+     "p": "One word. On Apple Music, the album is \"KING (Original Motion Picture Soundtrack)\". On Spotify, T-Series called it \"KING\". One word, in a search box that holds every King ever recorded."
+    },
+    {
+     "p": "No Shah Rukh Khan. The album is credited to Sachin-Jigar, Anirudh Ravichander, Kumaar and Priya Saraiya. His face is on the cover. His name is nowhere on the release."
+    },
+    {
+     "p": "A second \"KING\", from the same label, a week earlier. On 14 December, the day before the trailer, T-Series put \"KING - EP\" on Spotify: Tu Mil Jaaye, Daddy Cool (KING Version) and They Call Him King (KING Theme), three songs already out. A week of plays on it. Then on 21 December, the nine-song album, under the same name, with the same three songs inside it, and zero plays."
+    },
+    {
+     "p": "Spotify's search did what search does: it showed the KING people were already playing. T-Series' own EP buried T-Series' own album. Even today, search \"KING album\" on Spotify and the shelf shows the three-song EP. Not the album."
+    },
+    {
+     "h": "So the King had to do the label's job."
+    },
+    {
+     "p": "8:07 pm, Sunday, 21 December: a Linktree page called KingAlbum_ is made. That was the plan, before a single song was out."
+    },
+    {
+     "p": "9:00 pm: T-Series puts the songs on YouTube. On X, T-Series posts: \"KING's album is here to take over your playlist! #KINGAlbum out now. linktr.ee/KingAlbum_\""
+    },
+    {
+     "p": "9:06 pm: Siddharth Anand, the director, posts the same words, the same link."
+    },
+    {
+     "p": "9:10 pm: Shah Rukh Khan: \"King Album out now.\" The same link."
+    },
+    {
+     "p": "9:36 pm: Abhishek Bachchan. The same words, the same link."
+    },
+    {
+     "p": "12:00 midnight: still on SRK's feed. \"ALBUM OUT NOW.\""
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-23-king-album/srk-x-album-link.jpg",
+      "alt": "Shah Rukh Khan's post on X: King Album out now, with the Linktree link",
+      "cap": "12:00 midnight, 22 December: @iamsrk on X, still pushing the Linktree. Screenshot sealed SRK-SG 1109-555-666-T032-0E626876-9FEA6D79."
+     }
+    },
+    {
+     "p": "The biggest star in the world handing his fans a URL, because his own label did not make his album findable."
+    },
+    {
+     "h": "Open the link. It is broken."
+    },
+    {
+     "list": [
+      "Spotify: a link copied out of a WhatsApp chat. It carries the tag \"utm_source=whatsapp\".",
+      "JioSaavn: copied from WhatsApp too.",
+      "Amazon Music: the American store, \"musicTerritory=US\".",
+      "YouTube: a private video. Tap it, and nothing plays."
+     ]
+    },
+    {
+     "p": "Made at 8:07 pm on 21 December. Not touched since. This is the link T-Series posted and Shah Rukh Khan put his name on."
+    },
+    {
+     "h": "No launch. No bang."
+    },
+    {
+     "p": "The trailer's time was announced in advance. It came at 12:15 pm to the minute, played on the Burj Khalifa, and got 419 articles in a day."
+    },
+    {
+     "p": "The album got a Sunday night. No date on a poster, no time, no event. The songs came out in pieces: eight at 9:00 pm, They Call Him King at 12:03 am, the full album at 12:50 am. In the first hour, Karo Swagat had 12,858 views on YouTube. The trailer had 155,155 likes in its first hour."
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-23-king-album/views.jpg",
+      "alt": "KING's album on YouTube: views per upload",
+      "cap": "KING's nine official YouTube uploads, read 23 December 2026, 01:03 IST: 4,638,146 views.",
+      "plain": true
+     }
+    },
+    {
+     "fig": {
+      "src": "/assets/srk-daily/2026-12-23-king-album/likerate.jpg",
+      "alt": "Which song the listeners like most: likes as a share of views",
+      "cap": "Likes as a share of views, per upload.",
+      "plain": true
+     }
+    },
+    {
+     "p": "After the album, T-Series' next KING post on X was about advance bookings."
+    },
+    {
+     "h": "Nobody asked."
+    },
+    {
+     "p": "About 20 news stories on the album in its first 24 hours. Not one mentions Spotify, the two KINGs, the title, or the link."
+    },
+    {
+     "p": "On X, in two days, one fan asked: \"KING album mein saare gaane ek saath kyu nhi dikh rahe on Spotify\". Nobody answered. Nobody tagged T-Series. Nobody tagged Spotify. The same fans who count trailer views by the hour let this pass in silence."
+    },
+    {
+     "h": "Bhushan Kumar, answer this."
+    },
+    {
+     "list": [
+      "1. Why did T-Series call the album just \"KING\" on Spotify, when it is \"KING (Original Motion Picture Soundtrack)\" on Apple Music?",
+      "2. Why did T-Series release a second \"KING\" a week after the first, so that your own EP buries your own album?",
+      "3. Why is Shah Rukh Khan's name on neither release?",
+      "4. Why did T-Series post a Linktree built from WhatsApp links, with an American store and a private video in it, instead of the album?",
+      "5. Who at T-Series opened Spotify on 22 December and searched for the album? Anyone?"
+     ]
+    },
+    {
+     "h": "Spotify, answer this."
+    },
+    {
+     "list": [
+      "6. The album was on your platform, dated 21 December. Why could your search not find it fifteen hours later, and why does it still show the EP today?",
+      "7. How many people typed \"king\" and never heard the album? You have that number. Publish it."
+     ]
+    },
+    {
+     "h": "The verdict"
+    },
+    {
+     "p": "Money. Muscle. Marketing. The biggest brand in Indian cinema. And the King's album went out under one word, behind its own label's older release, with no name on it, and the King himself had to carry a broken link to his fans."
+    },
+    {
+     "p": "Not a glitch. A label that did not do its job, a platform that did not notice, a press that did not ask, and fans who did not shout. If this is what Shah Rukh Khan gets, what is every other artist getting?"
+    },
+    {
+     "small": "Sources: Spotify: album KING (release date 21 Dec 2026) and KING - EP (14 Dec 2026, 3 songs), © Super Cassettes Industries Private Limited; Apple Music: KING (Original Motion Picture Soundtrack); phone screenshots 22 Dec 2026 (sealed T032); linktr.ee/KingAlbum_ (created 21 Dec 2026, 8:07 pm IST, not changed since; read 23 Dec ~01:35 IST); YouTube mcsOPgUE4AU (\"Private video\"); T-Series YouTube channel feed; Internet Archive; posts on X by @TSeries, @iamsrk, @justSidAnand, @juniorbachchan, @SRK_Worshipper, @RedChilliesEnt; Google News."
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGAlbum",
+    "#TSeries",
+    "#Spotify",
+    "#ShahRukhKhan",
+    "#SRKDaily",
+    "#AgarMainKingHota"
+   ]
+  },
+  {
    "id": "2026-12-21-king-dubai",
    "n": 0,
    "date": "2026-12-21",
