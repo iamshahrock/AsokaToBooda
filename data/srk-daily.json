@@ -2,6 +2,126 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-23-king-buzz",
+   "n": 1,
+   "date": "2026-12-23",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 49 · KING Buzz",
+   "title": "KING's trailer passes 132 million YouTube views, and the five official videos pass 449 million, on the eve of release",
+   "deck": "Red Chillies Entertainment's trailer gained 1.6 million views in 24 hours and leads the Avengers: Doomsday official trailer by 34.7 million. KING opens tomorrow.",
+   "img": "/assets/srk-daily/2026-12-23-king.jpg",
+   "img_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "img_alt": "Rani Mukerji in a title card from KING's official trailer",
+   "img_credit": "Picture: frame from KING's official trailer, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's official trailer stood at 132,584,792 views on YouTube at 07:03 IST on Wednesday, 211 hours after Red Chillies Entertainment posted it at 12:15 PM on Tuesday 15 December. It gained 1,567,324 views in the last 24 hours, against 2,817,326 in the 24 hours before, and is 34,712,875 views ahead of the Avengers: Doomsday official trailer, which stood at 97,871,917. Counting it, KING's five official videos on the platform stand at 449,029,819 views."
+    },
+    {
+     "stats": [
+      [
+       "KING · 5 official videos",
+       "449,029,819",
+       "read 23 Dec 07:03 IST"
+      ],
+      [
+       "KING · Official Trailer",
+       "132,584,792",
+       "+1,567,324"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "160,366,521",
+       "+2,449,491"
+      ],
+      [
+       "Daddy Cool",
+       "65,879,082",
+       "+920,690"
+      ],
+      [
+       "Title Reveal",
+       "56,325,490",
+       "+31,186"
+      ],
+      [
+       "Date Announcement",
+       "33,873,934",
+       "+8,784"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "97,871,917",
+       "+154,182"
+      ]
+     ]
+    },
+    {
+     "p": "The four earlier videos together gained 3,410,151 views in 24 hours, to 316,445,027. KING opens tomorrow, Thursday 24 December."
+    },
+    {
+     "links": [
+      [
+       "KING's trailer, hour by hour",
+       "/king-intelligence/trailer.html"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ],
+      [
+       "KING Buzz · 23 Dec",
+       "/king-intelligence/daily.html?date=2026-12-23"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGTrailer",
+    "#TuMilJaaye",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-23-ramayana-day-48",
+   "n": 2,
+   "date": "2026-12-23",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 49 · Box office",
+   "title": "Ramayana makes ₹33 lakh on its 48th day and stands at ₹1,100.65 crore net in India",
+   "deck": "As reported by Sacnilk, Tuesday's figure was up 13.8% on Monday. The film's India gross is ₹1,313.95 crore.",
+   "img": "/assets/srk-daily/2026-12-23-ram.jpg",
+   "img_url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_48",
+   "img_alt": "Two women walking down a torch-lit palace corridor, a frame from the Ramayana trailer",
+   "img_credit": "Picture: Sony Pictures India on YouTube.",
+   "blocks": [
+    {
+     "p": "Ramayana: Part 1 collected ₹33 lakh net in India on its 48th day, Tuesday 22 December, as reported by Sacnilk, up 13.8% from Monday's ₹29 lakh. India net stands at ₹1,100.65 crore after 48 days and India gross at ₹1,313.95 crore, according to the same tracker, updated at 10:34 PM IST. Overseas, the film has grossed ₹640.75 crore."
+    },
+    {
+     "p": "KING opens tomorrow."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 48",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_48"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#KING",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-23-king-album-spotify",
    "n": 0,
    "date": "2026-12-23",
@@ -15343,27 +15463,27 @@
   }
  ],
  "poll": {
-  "id": "trailer-2026-12-22",
-  "q": "KING opens in two days. Who are you watching it with?",
+  "id": "eve-2026-12-23",
+  "q": "KING opens tomorrow. Which show are you booking?",
   "o": [
-   "My family",
-   "My fan club",
-   "Friends",
-   "On my own, first show"
+   "First day, first show",
+   "Evening show",
+   "The weekend",
+   "I have already booked"
   ]
  },
  "beat": [
   {
-   "t": "KING trailer: 131.0M views",
-   "d": "Ahead of Doomsday by 33.3M; five videos at 444.1M.",
-   "img": "/assets/srk-daily/2026-12-22-king.jpg",
-   "url": "?p=2026-12-22-king-buzz"
+   "t": "KING trailer: 132.6M views",
+   "d": "Ahead of Doomsday by 34.7M; five videos at 449.0M.",
+   "img": "/assets/srk-daily/2026-12-23-king.jpg",
+   "url": "?p=2026-12-23-king-buzz"
   },
   {
-   "t": "Ramayana: ₹1,100.32 cr",
-   "d": "Day 47: ₹29 lakh net.",
-   "img": "/assets/srk-daily/2026-12-22-ram.jpg",
-   "url": "?p=2026-12-22-ramayana-day-47"
+   "t": "Ramayana: ₹1,100.65 cr",
+   "d": "Day 48: ₹33 lakh net.",
+   "img": "/assets/srk-daily/2026-12-23-ram.jpg",
+   "url": "?p=2026-12-23-ramayana-day-48"
   }
  ],
  "fanverse": {
@@ -15511,6 +15631,7 @@
   "2026-12-19": "pdf/SRK-DAILY-Issue-45-2026-12-19.pdf",
   "2026-12-20": "pdf/SRK-DAILY-Issue-46-2026-12-20.pdf",
   "2026-12-21": "pdf/SRK-DAILY-Issue-47-2026-12-21.pdf",
-  "2026-12-22": "pdf/SRK-DAILY-Issue-48-2026-12-22.pdf"
+  "2026-12-22": "pdf/SRK-DAILY-Issue-48-2026-12-22.pdf",
+  "2026-12-23": "pdf/SRK-DAILY-Issue-49-2026-12-23.pdf"
  }
 }
