@@ -244,7 +244,7 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
   @page{size:A4;margin:0}
   html,body{background:#fbf8f1!important}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  #site-footer,.sh-top,.back,.np-head .np-btn,.np-bar button,.ar .by button,.kb,.mo,.tags{display:none!important}
+  #site-footer,.sh-top,.back,.np-head .np-btn,.np-bar button,.np-bar .np-btn,.ar .by button,.kb,.mo,.tags,.sn,.si{display:none!important}
   main.wrap{padding:0!important;max-width:none!important}
   .np{box-shadow:none;margin:0;max-width:none;padding:12mm 14mm;min-height:100vh;-webkit-box-decoration-break:clone;box-decoration-break:clone}
   .np-head{grid-template-columns:90px 1fr}
@@ -335,7 +335,7 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
   function front(D,P){
     var lead=P[0],rest=P.slice(1);
     var c='<section class="bx"><h2>Framed</h2><a class="fr" href="?p='+esc(lead.id)+'"><div class="ph">'+leadPic(lead)+'</div>'+
-      '<p class="cap"><b>'+esc(lead.title)+'.</b> '+esc(lead.deck||'')+'</p></a><a class="more" href="?p='+esc(lead.id)+'">Read the story…</a></section>';
+      '<p class="cap"><b>'+esc(lead.title)+(/[.!?\u2026]$/.test(lead.title)?'':'.')+'</b> '+esc(lead.deck||'')+'</p></a><a class="more" href="?p='+esc(lead.id)+'">Read the story…</a></section>';
     var boxes=[{t:'The Big Picture',x:rest[0]},{t:'SpeakEasy',x:rest[1]}].filter(function(b){return b.x;});
     c+='<div class="duo'+(boxes.length<2?' one':'')+'">'+boxes.map(function(b){return '<section class="bx r"><h2>'+b.t+'</h2><div class="in"><a class="t" href="?p='+esc(b.x.id)+'">'+esc(b.x.title)+'</a><p>'+esc(short(b.x.deck||firstP(b.x),170))+'</p></div><a class="more" href="?p='+esc(b.x.id)+'">More</a></section>';}).join('')+'</div>';
     c+='<div id="hlBox"></div><div id="kuBox"></div>';
@@ -370,7 +370,7 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
     var c;
     if(!xs.length)c='<section class="bx"><h2>No issue</h2><div class="in"><p>No SRK DAILY was published on '+fmt(d)+'. Pick a red date in the calendar.</p></div></section>';
     else{var lead=xs[0];
-      c='<section class="bx"><h2>'+(lead.n===0?'Special edition':'Framed')+'</h2><a class="fr" href="?p='+esc(lead.id)+'"><div class="ph">'+leadPic(lead)+'</div><p class="cap"><b>'+esc(lead.title)+'.</b> '+esc(lead.deck||'')+'</p></a><a class="more" href="?p='+esc(lead.id)+'">Read the story…</a></section>';
+      c='<section class="bx"><h2>'+(lead.n===0?'Special edition':'Framed')+'</h2><a class="fr" href="?p='+esc(lead.id)+'"><div class="ph">'+leadPic(lead)+'</div><p class="cap"><b>'+esc(lead.title)+(/[.!?\u2026]$/.test(lead.title)?'':'.')+'</b> '+esc(lead.deck||'')+'</p></a><a class="more" href="?p='+esc(lead.id)+'">Read the story…</a></section>';
       if(xs.length>1)c+='<section class="bx r"><h2>Also in this issue</h2>'+xs.slice(1).map(function(x){return '<a class="dc" href="?p='+esc(x.id)+'">'+(x.img?'<img src="'+esc(x.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':'<i></i>')+'<div><small>'+(x.n===0?'Special edition':esc(x.kicker||''))+'</small><b>'+esc(x.title)+'</b><span>'+esc(short(x.deck||firstP(x),170))+'</span></div></a>';}).join('')+'</section>';}
     return h+epaper(d)+'<div class="np-grid dayv"><div class="np-c">'+c+'</div><div class="np-r">'+cal(P,d)+'</div></div>';
   }
@@ -405,7 +405,7 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
       '<div class="body">'+x.blocks.map(block).join('')+'</div>'+(x.tags?'<p class="tags">'+x.tags.map(esc).join(' ')+'</p>':'')+
       (more.length?'<section class="mo"><h3>More from SRK DAILY</h3>'+more.map(function(m){return '<a href="?p='+esc(m.id)+'"><small>'+fmt(m.date)+'</small><b>'+esc(m.title)+'</b><span>'+esc(short(m.deck||firstP(m),160))+'</span></a>';}).join('')+'</section>':'')+
       (function(){var i=P.indexOf(x),nw=i>0?P[i-1]:null,od=i<P.length-1?P[i+1]:null;return (nw||od)?'<nav class="sn">'+(od?'<a href="?p='+esc(od.id)+'"><small>← Next story · '+fmt(od.date)+'</small><b>'+esc(od.title)+'</b></a>':'')+(nw?'<a class="nx" href="?p='+esc(nw.id)+'"><small>Previous story · '+fmt(nw.date)+' →</small><b>'+esc(nw.title)+'</b></a>':'')+'</nav>':'';})()+
-      '<p><a href="?d='+esc(x.date)+'">This story\'s issue: '+fmt(x.date)+'</a> · <a href="?archive=1">All past issues</a></p>'+
+      '<p class="si"><a href="?d='+esc(x.date)+'">This story\'s issue: '+fmt(x.date)+'</a> · <a href="?archive=1">All past issues</a></p>'+
       '<a class="back end" href="./">← Back to the SRK DAILY front page</a>'+
       '<div class="pr-only pr-end"><b>SRK DAILY · every day at AGARMAINKINGHOTA.COM/SRK-DAILY</b>Read the full edition, vote in the Poll Station, see KING BUZZ of the day and subscribe.</div></article>';
   }

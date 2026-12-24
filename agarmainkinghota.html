@@ -214,7 +214,7 @@ body{background:var(--bg)}
   <div class="fp-bar"><span id="fpDate"></span><span class="site">WWW.AGARMAINKINGHOTA.COM</span><span><b id="fpDays">50</b> days to KING · 24 Dec 2026</span></div>
   <section class="kt" aria-label="KING trailer day">
     <div class="kt-head">
-      <a class="kt-art" href="srk-daily/?p=2026-12-16-the-counter-is-not-the-crowd"><small>SRK DAILY · Issue 42 · Special report · 16 December 2026</small><b>The Counter Is Not the Crowd: why YouTube's days as Bollywood's only yardstick are over</b><span>In its first day, KING's official trailer drew 71.5 million views on its one YouTube upload, and about 160.7 million across the channels that can be counted.</span><em>Read the article →</em></a>
+      <a class="kt-art" href="srk-daily/?p=2026-12-24-king-fans"><small>SRK DAILY · Issue 50 · Special edition · Release day · 24 December 2026</small><b>"THEY" said cinema was dead. Then the King walked in.</b><span>Whether the film continues its reign or the fans go quiet is left to be seen, but the excitement, celebration and joy the fans are expressing is a love story that began in the dark of a theatre in 1992, and 34 years later it is the same dark, the same love, the same King.</span><em>Read the article →</em></a>
       <a class="kt-an" href="king-intelligence/trailer.html"><small>KING Buzz · Trailer · live, every hour</small><div class="kt-n" id="ktN"><span><b>…</b>views</span><span><b>…</b>likes</span><span><b>…</b>comments</span></div><strong id="ktAll" style="display:block;margin:6px 0 2px;font:400 clamp(18px,2vw,24px) Anton,Impact,sans-serif;color:var(--gold)"></strong><i id="ktAs"></i><em>Live trailer analytics →</em></a>
     </div>
     <div class="kt-yt" onclick="this.innerHTML='<iframe src=&quot;https://www.youtube.com/embed/ICA0FzFn1eE?autoplay=1&amp;rel=0&amp;playsinline=1&quot; title=&quot;KING Official Hindi Trailer&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture&quot; allowfullscreen></iframe>'"><img src="https://i.ytimg.com/vi/ICA0FzFn1eE/maxresdefault.jpg" alt="KING Official Hindi Trailer, Red Chillies Entertainment" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ICA0FzFn1eE/hqdefault.jpg'"><span>&#9654;</span><u>KING · Official Hindi Trailer · Red Chillies Entertainment · 15 Dec 2026, 12:15 PM IST</u></div>
@@ -392,7 +392,7 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
   var k=document.getElementById('fpDays');if(k)k.textContent=Math.max(0,Math.ceil((Date.parse('2026-12-24T00:00:00+05:30')-Date.now())/864e5));
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   fetch('data/srk-daily.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(D){
-    var P=D.posts.slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:((a.n||9)-(b.n||9));}),x=P[0];if(!x)return;
+    var P=D.posts.slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:((a.n==null?9:a.n)-(b.n==null?9:b.n));}),x=P[0];if(!x)return;
     document.getElementById('sdBox').innerHTML='<a class="sd" href="srk-daily/?p='+esc(x.id)+'"><small>'+esc(x.kicker)+'</small><b>'+esc(x.title)+'</b><span>'+esc(x.deck||'')+'</span><em>Read the story →</em></a><a class="more" href="srk-daily/">The whole paper →</a>';
   }).catch(function(){});
 })();
