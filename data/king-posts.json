@@ -2244,6 +2244,83 @@
      "note": "14.8M views as shown by Instagram (rounded)"
     }
    ]
+  },
+  {
+   "id": "king-eve-srk-x-2026-12-23",
+   "release": "king-release-2026-12-24",
+   "title": "'The ladies are armed… and I'm all arms!!!' #1DayToGo (Shah Rukh Khan's post)",
+   "account": "@iamsrk",
+   "platform": "X",
+   "url": "https://x.com/iamsrk/status/2135684475879374943",
+   "posted_at": "2026-12-23T16:00:00+05:30",
+   "readings": [
+    {
+     "at": "2026-12-24T13:35:00+05:30",
+     "metrics": {
+      "replies": 739,
+      "reposts": 3500,
+      "likes": 19000
+     },
+     "note": "as shown by X (reposts and likes rounded)"
+    }
+   ]
+  },
+  {
+   "id": "king-release-rce-x-midnight-2026-12-24",
+   "release": "king-release-2026-12-24",
+   "title": "'Har theatre mein goonjega bas ek hi naam... KING!' (Red Chillies Entertainment's post)",
+   "account": "@RedChilliesEnt",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2135805311604986303",
+   "posted_at": "2026-12-24T00:00:00+05:30",
+   "readings": [
+    {
+     "at": "2026-12-24T13:37:00+05:30",
+     "metrics": {
+      "replies": 39,
+      "reposts": 623,
+      "likes": 2281
+     }
+    }
+   ]
+  },
+  {
+   "id": "king-release-rce-x-showtime-2026-12-24",
+   "release": "king-release-2026-12-24",
+   "title": "'It's SHOWTIME! Experience the World of KING on the big screen!' (Red Chillies Entertainment's post)",
+   "account": "@RedChilliesEnt",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2135888709144957327",
+   "posted_at": "2026-12-24T05:32:00+05:30",
+   "readings": [
+    {
+     "at": "2026-12-24T13:37:00+05:30",
+     "metrics": {
+      "replies": 19,
+      "reposts": 390,
+      "likes": 1237
+     }
+    }
+   ]
+  },
+  {
+   "id": "king-release-rce-x-makeway-2026-12-24",
+   "release": "king-release-2026-12-24",
+   "title": "'Make way for THE KING!' (Red Chillies Entertainment's post)",
+   "account": "@RedChilliesEnt",
+   "platform": "X",
+   "url": "https://x.com/RedChilliesEnt/status/2135956817675210774",
+   "posted_at": "2026-12-24T10:02:00+05:30",
+   "readings": [
+    {
+     "at": "2026-12-24T13:37:00+05:30",
+     "metrics": {
+      "replies": 5,
+      "reposts": 173,
+      "likes": 680
+     }
+    }
+   ]
   }
  ]
 }
