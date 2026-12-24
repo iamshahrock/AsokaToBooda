@@ -1,29 +1,66 @@
 {
  "about": "Top of /king-intelligence/: the latest KING news (owner, 27 Oct 2026) and every official KING release by Shah Rukh Khan / Red Chillies Entertainment. Video views are read live from the daily ledger (series_id). Update 'latest' when a new official asset drops. Posters on Instagram have no public view count: shown as N/A, never estimated.",
  "latest": {
-  "date": "2026-12-23",
-  "kicker": "News · KING album · Spotify",
-  "headline": "T-Series' own \"KING\" EP buried Shah Rukh Khan's KING album on Spotify. SRK had to post a link.",
-  "deck": "KING's nine-song album came out on 21 Dec 2026 at 9:00 pm IST under the one-word title \"KING\", with no Shah Rukh Khan credit, a week after T-Series' three-song \"KING - EP\" (14 Dec). At 12:12 pm on 22 Dec, Spotify's search for \"king\" did not show the album, which was live at 12:11 pm. SRK, Siddharth Anand, Abhishek Bachchan and T-Series all posted a Linktree made at 8:07 pm; its Spotify and JioSaavn buttons are WhatsApp share links, Amazon goes to the US store and the YouTube button opens a private video. Album on YouTube by 23 Dec 01:03 IST: 4,638,146 views across nine official uploads.",
-  "image": "/assets/srk-daily/2026-12-23-king-album/spotify-one-minute.jpg",
-  "image_alt": "The KING album on Spotify at 12:11 pm and Spotify search for king at 12:12 pm without it",
-  "image_credit": "Phone screenshots, 22 Dec 2026, sealed SRK-SG 1109-555-666-T032",
+  "date": "2026-12-24",
+  "kicker": "Release day · KING in cinemas",
+  "headline": "\"THEY\" said cinema was dead. Then the King walked in.",
+  "deck": "KING opened in cinemas worldwide on Thursday 24 December in Hindi, Tamil and Telugu. Before the first show the fans had bought about 8.34 lakh first-day tickets in 975 cities, and by 1:03 PM IST it had made ₹14.98 crore net in India, according to Sacnilk. Red Chillies Entertainment marked midnight with 'Har theatre mein goonjega bas ek hi naam... KING!'",
+  "image": "/assets/srk-daily/2026-12-24-king-fans.jpg",
+  "image_alt": "Shah Rukh Khan in the KING look, arms out, surrounded by women in red saris holding blades",
+  "image_credit": "Frame from Shah Rukh Khan's video post on X, 23 December 2026",
   "sources": [
    {
-    "name": "SRK DAILY · T-Series buried the KING album",
-    "url": "/srk-daily/?p=2026-12-23-king-album-spotify"
+    "name": "SRK DAILY · They said cinema was dead",
+    "url": "/srk-daily/?p=2026-12-24-king-fans"
    },
    {
-    "name": "KING on Spotify",
-    "url": "https://open.spotify.com/album/4jwlRm5FNPIfTehYDvu1si"
+    "name": "Shah Rukh Khan on X, eve of release",
+    "url": "https://x.com/iamsrk/status/2135684475879374943"
    },
    {
-    "name": "Shah Rukh Khan on X",
-    "url": "https://x.com/iamsrk"
+    "name": "Red Chillies on X, midnight",
+    "url": "https://x.com/RedChilliesEnt/status/2135805311604986303"
+   },
+   {
+    "name": "Red Chillies on X, 'Make way for THE KING!'",
+    "url": "https://x.com/RedChilliesEnt/status/2135956817675210774"
    }
   ]
  },
  "releases": [
+  {
+   "date": "2026-12-24",
+   "time": "00:00 IST",
+   "type": "Release",
+   "title": "KING · in cinemas worldwide",
+   "by": "Red Chillies Entertainment",
+   "platform": "Cinemas",
+   "thumb": "/assets/srk-daily/2026-12-24-king-fans/rce-make-way.jpg",
+   "links": [
+    {
+     "name": "SRK DAILY",
+     "url": "/srk-daily/?p=2026-12-24-king-fans"
+    },
+    {
+     "name": "SRK on X",
+     "url": "https://x.com/iamsrk/status/2135684475879374943"
+    },
+    {
+     "name": "Red Chillies on X, midnight",
+     "url": "https://x.com/RedChilliesEnt/status/2135805311604986303"
+    },
+    {
+     "name": "Red Chillies on X, 'It's SHOWTIME!'",
+     "url": "https://x.com/RedChilliesEnt/status/2135888709144957327"
+    },
+    {
+     "name": "Red Chillies on X, 'Make way for THE KING!'",
+     "url": "https://x.com/RedChilliesEnt/status/2135956817675210774"
+    }
+   ],
+   "release": "king-release-2026-12-24",
+   "note": "Shah Rukh Khan · directed by Siddharth Anand · Hindi, Tamil and Telugu · about 8.34 lakh first-day tickets bought in advance in 975 cities (Sacnilk, 6:00 AM) · ₹14.98 crore net in India by 1:03 PM IST (Sacnilk live estimate)"
+  },
   {
    "date": "2026-12-15",
    "time": "12:15 IST",
