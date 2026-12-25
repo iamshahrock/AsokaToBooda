@@ -15775,30 +15775,221 @@
     "#KING",
     "#SRKDaily"
    ]
+  },
+  {
+   "id": "2026-12-25-king-day-1",
+   "n": 0,
+   "date": "2026-12-25",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 51 · Box office · Day 1",
+   "title": "KING opens with ₹49.25 crore net in India on day one, and ₹99.05 crore worldwide",
+   "deck": "As reported by Sacnilk, the film played 18,232 shows at 44.9% occupancy on Thursday. It is Shah Rukh Khan's third biggest opening, behind Pathaan's ₹57 crore net.",
+   "img": "/assets/srk-daily/2026-12-25-king-day1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "img_alt": "A frame from KING's official trailer",
+   "img_credit": "Picture: frame from KING's official trailer, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "KING collected ₹49.25 crore net in India on its opening day, Thursday 24 December, as reported by Sacnilk in its figures updated at 11:14 PM IST. India gross stood at ₹59.05 crore, overseas gross at ₹40.00 crore and worldwide gross at ₹99.05 crore, from 18,232 shows at an average occupancy of 44.9%. Sacnilk estimated 1,968,696 tickets sold."
+    },
+    {
+     "p": "Hindi accounted for ₹48.25 crore of the net, with Telugu at ₹65 lakh from 618 shows and Tamil at ₹35 lakh from 368 shows. Sacnilk's early estimates described it as Shah Rukh Khan's third biggest opening, with Pathaan, at ₹57 crore net, the next one up."
+    },
+    {
+     "stats": [
+      [
+       "KING · Day 1 India net",
+       "₹49.25 cr",
+       "Sacnilk, 24 Dec 11:14 PM IST"
+      ],
+      [
+       "India gross",
+       "₹59.05 cr",
+       "Day 1"
+      ],
+      [
+       "Overseas gross",
+       "₹40.00 cr",
+       "Day 1"
+      ],
+      [
+       "Worldwide gross",
+       "₹99.05 cr",
+       "Day 1"
+      ],
+      [
+       "Shows · occupancy",
+       "18,232 · 44.9%",
+       "Day 1"
+      ],
+      [
+       "Day 2 advance (India gross)",
+       "₹26.75 cr",
+       "Sacnilk, 25 Dec 6:00 AM IST"
+      ]
+     ]
+    },
+    {
+     "p": "Advance booking for day two, Friday 25 December, stood at ₹26.75 crore gross at 6:00 AM IST, according to Sacnilk."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · KING Day 1 box office",
+       "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_1"
+      ],
+      [
+       "KING Buzz · 25 Dec",
+       "/king-intelligence/daily.html?date=2026-12-25"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBoxOffice",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-25-king-buzz",
+   "n": 1,
+   "date": "2026-12-25",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 51 · KING Buzz",
+   "title": "KING's trailer reaches 136.2 million YouTube views, and the five official videos pass 460 million",
+   "deck": "The trailer stands 38.1 million views ahead of the Avengers: Doomsday trailer on the day after the film's release.",
+   "img": "/assets/srk-daily/2026-12-25-king-day1.jpg",
+   "img_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "img_alt": "A frame from KING's official trailer",
+   "img_credit": "Picture: frame from KING's official trailer, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's official trailer stood at 136,220,476 YouTube views at 07:03 IST on Friday 25 December, ten days after Red Chillies Entertainment posted it, and leads the Avengers: Doomsday official trailer, at 98,144,610, by 38,075,866 views. KING's five official videos on the platform stand at 460,697,802 views."
+    },
+    {
+     "stats": [
+      [
+       "KING · 5 official videos",
+       "460,697,802",
+       "read 25 Dec 07:03 IST"
+      ],
+      [
+       "KING · Official Trailer",
+       "136,220,476",
+       "+1,736,315 since 24 Dec 07:03"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "166,028,462",
+       "+2,461,502"
+      ],
+      [
+       "Daddy Cool",
+       "68,127,867",
+       "+1,007,882"
+      ],
+      [
+       "Title Reveal",
+       "56,421,297",
+       "+50,115"
+      ],
+      [
+       "Date Announcement",
+       "33,899,700",
+       "+12,085"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "98,144,610",
+       "+98,724"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "KING's trailer, hour by hour",
+       "/king-intelligence/trailer.html"
+      ],
+      [
+       "KING Buzz · 25 Dec",
+       "/king-intelligence/daily.html?date=2026-12-25"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-25-ramayana-day-50",
+   "n": 2,
+   "date": "2026-12-25",
+   "time": "07:30 IST",
+   "kicker": "SRK DAILY · Issue 51 · Box office",
+   "title": "Ramayana makes ₹12 lakh on its 50th day and stands at ₹1,101.14 crore net in India",
+   "deck": "As reported by Sacnilk, Thursday's figure came on the day KING opened.",
+   "img": "/assets/srk-daily/2026-12-25-ram.jpg",
+   "img_url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_50",
+   "img_alt": "A frame from the Ramayana trailer",
+   "img_credit": "Picture: Sony Pictures India on YouTube.",
+   "blocks": [
+    {
+     "p": "Ramayana: Part 1 collected ₹12 lakh net in India on its 50th day, Thursday 24 December, as reported by Sacnilk. India net stands at ₹1,101.14 crore after 50 days."
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · Ramayana day 50",
+       "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_50"
+      ],
+      [
+       "RAMAYANA to KING · the report",
+       "/ramayana-to-king/#report"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#Ramayana",
+    "#KING",
+    "#SRKDaily"
+   ]
   }
  ],
  "poll": {
-  "id": "release-2026-12-24",
-  "q": "KING is in cinemas today. When are you watching?",
+  "id": "day2-2026-12-25",
+  "q": "KING is in cinemas. Have you watched it yet?",
   "o": [
-   "Today, first show",
-   "Tonight",
-   "This weekend",
-   "Later this month"
+   "Yes, day one",
+   "Yes, since",
+   "Booked for this weekend",
+   "Not yet"
   ]
  },
  "beat": [
   {
-   "t": "KING opens: ₹34.04 cr advance",
-   "d": "10 lakh tickets booked for day one, as reported by Sacnilk.",
-   "img": "/assets/srk-daily/2026-12-24-king-release.jpg",
-   "url": "?p=2026-12-24-king-buzz"
+   "t": "KING: ₹49.25 cr net on day one",
+   "d": "₹99.05 cr worldwide gross, as reported by Sacnilk.",
+   "img": "/assets/srk-daily/2026-12-25-king-day1.jpg",
+   "url": "?p=2026-12-25-king-day-1"
   },
   {
-   "t": "Ramayana: ₹1,101.02 cr",
-   "d": "Day 49: ₹37 lakh net.",
-   "img": "/assets/srk-daily/2026-12-24-ram.jpg",
-   "url": "?p=2026-12-24-ramayana-day-49"
+   "t": "Trailer: 136.2 million views",
+   "d": "Five official videos: 460.7 million.",
+   "img": "/assets/srk-daily/2026-12-25-king-day1.jpg",
+   "url": "?p=2026-12-25-king-buzz"
+  },
+  {
+   "t": "Ramayana: ₹1,101.14 cr",
+   "d": "Day 50: ₹12 lakh net.",
+   "img": "/assets/srk-daily/2026-12-25-ram.jpg",
+   "url": "?p=2026-12-25-ramayana-day-50"
   }
  ],
  "fanverse": {
