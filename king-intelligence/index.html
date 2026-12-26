@@ -585,7 +585,8 @@ dialog.fv{width:min(960px,94vw);max-height:90vh;padding:18px;background:#0d0909;
   var $=function(q){return document.querySelector(q);};
   function ist(){var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('-');return Date.UTC(+p[0],+p[1]-1,+p[2]);}
   function left(y,m,d){var n=Math.round((Date.UTC(y,m,d)-ist())/864e5);return n>0?String(n):(n===0?'Today':'Out');}
-  $('#gl-dk').textContent=left(2026,11,24); $('#gl-dd').textContent=left(2026,11,18);
+  function count(id,y,m,d,name,date){var el=$(id),n=Math.round((Date.UTC(y,m,d)-ist())/864e5);if(n>0){el.textContent=String(n);return;}el.textContent='Day '+(1-n);if(el.nextElementSibling)el.nextElementSibling.innerHTML=name+' in cinemas<br><small>since '+date+'</small>';}
+  count('#gl-dk',2026,11,24,'KING','24 Dec 2026'); count('#gl-dd',2026,11,18,'Avengers: Doomsday','18 Dec 2026');
   var esc=function(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
   var fmt=function(n){return Number(n).toLocaleString('en-US');};
   var day=function(s){return new Date(s+'T00:00:00+05:30').toLocaleDateString('en-GB',{day:'2-digit',month:'short'});};
@@ -681,7 +682,7 @@ dialog.fv{width:min(960px,94vw);max-height:90vh;padding:18px;background:#0d0909;
       var t0=Date.parse(mine[0].posted_at),hd=function(h){return new Date(t0+h*36e5).toLocaleString('en-GB',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',hour:'numeric',minute:'2-digit',hour12:true});};
       st.innerHTML='<b>Since posting</b><table class="ck"><thead><tr><th>Post</th>'+CK.map(function(c){return '<th>'+c[0]+'<br><small style="font-weight:500;letter-spacing:0;text-transform:none">'+hd(c[1])+'</small></th>';}).join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table><small>Each column is a fixed time after SRK posted; it fills in when we take that reading. Counts as X and Instagram display them.</small>';}
     var today=new Date(Date.now()+5.5*36e5).toISOString().slice(0,10),days=Math.round((Date.UTC(2026,11,24)-Date.parse(today+'T00:00:00Z'))/864e5);
-    $('#nw-when').textContent=dd(n.date)+' · '+days+' days to KING';
+    $('#nw-when').textContent=dd(n.date)+' · '+(days>0?days+' days to KING':'KING in cinemas, day '+(1-days));
     $('#nw-src').innerHTML='Sources: '+(n.sources||[]).map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>';}).join(' · ');
     // readings: ledger first, then archived snapshots
     var real=function(id){var m={};(A.series[id]||[]).forEach(function(p){m[p.date]={v:p.views,k:'archived'};});

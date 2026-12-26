@@ -291,7 +291,7 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
   var $=function(s){return document.querySelector(s);};
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   $('#npDate').textContent=new Date(Date.now()+(330+new Date().getTimezoneOffset())*6e4).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}).replace(/ (\d{4})$/,', $1');
-  var DK=Math.max(0,Math.ceil((Date.parse('2026-12-24T00:00:00+05:30')-Date.now())/864e5));
+  var DK=Math.max(0,Math.ceil((Date.parse('2026-12-24T00:00:00+05:30')-Date.now())/864e5)),KD=Math.floor((Date.now()-Date.parse('2026-12-24T00:00:00+05:30'))/864e5)+1;
   document.addEventListener('play',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.ga&&window.gtag)gtag('event','song_play',{song_file:t.dataset.ga,page_section:'srk-daily'});},true);
   function fmt(d){return new Date(d+'T12:00:00+05:30').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});}
   function block(b){
@@ -328,7 +328,7 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
       '<button type="submit">Submit</button><span class="pr-only pr-vote">Vote at agarmainkinghota.com/srk-daily</span><div class="res" id="plRes"></div><p class="msg" id="plMsg"></p></form></div></section>'+
       (D.fanverse?'<section class="bx r fv"><h2>FANVERSE</h2><div class="in"><small style="color:var(--red);font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 6px">'+esc(D.fanverse.kicker)+'</small><a href="'+esc(D.fanverse.url)+'"><img src="'+esc(D.fanverse.img)+'" alt="INQUILAAB KING KE SAATH" loading="lazy"></a><h3>'+esc(D.fanverse.title)+'</h3><p>'+esc(D.fanverse.line)+'</p>'+
         '<audio controls controlsList="nodownload noplaybackrate" preload="metadata" src="'+esc(D.fanverse.audio)+'"></audio><span class="pr-only pr-vote">Listen at agarmainkinghota.com/inquilab</span><small><a href="'+esc(D.fanverse.credit_url)+'" target="_blank" rel="noopener">'+esc(D.fanverse.credit)+'</a> · <a href="'+esc(D.fanverse.url)+'">The anthem →</a></small></div></section>':'')+
-      '<section class="bx r"><h2>Countdown</h2><div class="in cd"><b>'+DK+'</b><span>days to KING · 24 Dec 2026</span></div></section>'+
+      (KD>0?'<section class="bx r"><h2>KING in cinemas</h2><div class="in cd"><b>Day '+KD+'</b><span>in cinemas since 24 Dec 2026</span></div></section>':'<section class="bx r"><h2>Countdown</h2><div class="in cd"><b>'+DK+'</b><span>days to KING · 24 Dec 2026</span></div></section>')+
       '<section class="bx r" id="sub"><h2>Subscribe</h2><form class="in sb" id="sbF" novalidate><p>The day\'s King news and numbers in your inbox. One email a day at most; we never share your address.</p>'+
       '<input id="sbName" maxlength="60" placeholder="Your name (optional)" autocomplete="name"><input id="sbMail" type="email" maxlength="120" placeholder="Your email" autocomplete="email"><button type="submit">Subscribe to SRK DAILY</button><span class="pr-only pr-vote">Subscribe at agarmainkinghota.com/srk-daily</span><p class="msg" id="sbMsg"></p></form></section>';
   }
