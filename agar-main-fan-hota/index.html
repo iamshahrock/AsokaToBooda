@@ -577,7 +577,7 @@ const fans=[['Priya','Pune',1],['Aamir','Dhaka',1],['Meera','London',1],['Kabir'
 $('#strip').innerHTML=fans.map(f=>`<div class="fan"><div class="av${f[2]?' live':''}">${f[0][0]}</div><small>${f[0]}</small></div>`).join('');
 const nf=n=>(n===null||n===undefined)?'N/A':Number(n).toLocaleString('en-IN');
 function showStats(s){s=s||{};
-  const tiles=[[nf(s.posters),'Posters made','Today: '+nf(s.postersToday)],[nf(s.comments),'Fan Wall posts','Today: '+nf(s.commentsToday)],[nf(s.players),'Fans playing','STARKS players'],[String(daysTo),'Days to KING','24 Dec 2026']];
+  const tiles=[[nf(s.posters),'Posters made','Today: '+nf(s.postersToday)],[nf(s.comments),'Fan Wall posts','Today: '+nf(s.commentsToday)],[nf(s.players),'Fans playing','STARKS players'],(daysTo>0?[String(daysTo),'Days to KING','24 Dec 2026']:['Day '+(Math.floor((now-new Date('2026-12-24T00:00:00+05:30'))/864e5)+1),'KING in cinemas','since 24 Dec 2026'])];
   $('#tiles').innerHTML=tiles.map(t=>`<div class="tile"><b>${t[0]}</b><span>${t[1]}</span><em>${t[2]}</em></div>`).join('');}
 showStats(null);
 $('#waveBtn').addEventListener('click',()=>{

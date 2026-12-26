@@ -16,6 +16,12 @@ import json, sys, html, datetime, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://agarmainkinghota.com'
 KING = datetime.date(2026, 12, 24)
+
+
+def king_count(day):
+    """'N DAYS TO KING' before the release, 'KING IN CINEMAS · DAY N' from 24 Dec 2026 (24 Dec = day 1)."""
+    d = (KING - day).days
+    return f'{d} DAYS TO KING' if d > 0 else f'KING IN CINEMAS \u00b7 DAY {1 - d}'
 START = datetime.date(2026, 11, 4)          # day 0 of the daily rotation (same as the page)
 
 PAPER, INK, RED, BLUE, MAROON, MUTED, RULE = '#fbf8f1', '#1d1a17', '#c8102e', '#22409a', '#8a1c2b', '#6b6258', '#c9bfae'
@@ -68,7 +74,7 @@ def build(day):
                 f'</tr></table></a><div style="text-align:center;font:italic 15px {SERIF};color:{INK};padding-top:8px">The news about the King, every day. Real numbers, read by hand.</div></td></tr>')
     rows.append(f'<tr><td style="padding:4px 24px 10px;border-bottom:3px double {RED}"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
                 f'<td style="font:bold 15px {SERIF};color:{INK}">{fmt_date(day)}</td>'
-                f'<td align="right" style="font:bold 12px {SANS};letter-spacing:1px;color:{RED}">{(KING - day).days} DAYS TO KING</td></tr></table></td></tr>')
+                f'<td align="right" style="font:bold 12px {SANS};letter-spacing:1px;color:{RED}">{king_count(day)}</td></tr></table></td></tr>')
 
     # the day's stories
     for i, p in enumerate(todays):

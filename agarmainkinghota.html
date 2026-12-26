@@ -343,7 +343,7 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
 <script>
 (function(){
   var t=Date.parse('2026-12-24T00:00:00+05:30');
-  function tick(){var d=Math.max(0,t-Date.now());document.getElementById('cd-d').textContent=Math.floor(d/864e5);document.getElementById('cd-h').textContent=String(Math.floor(d/36e5)%24).padStart(2,'0');document.getElementById('cd-m').textContent=String(Math.floor(d/6e4)%60).padStart(2,'0');}
+  function tick(){if(Date.now()>=t){var c=document.querySelector('.cd[aria-label]');if(c){c.setAttribute('aria-label','KING in cinemas');c.style.gridTemplateColumns='repeat(2,minmax(0,1fr))';c.innerHTML='<div class="k"><b>'+(Math.floor((Date.now()-t)/864e5)+1)+'</b><small>days in cinemas</small></div><div><b>24.12</b><small>released</small></div>';}return;}var d=Math.max(0,t-Date.now());document.getElementById('cd-d').textContent=Math.floor(d/864e5);document.getElementById('cd-h').textContent=String(Math.floor(d/36e5)%24).padStart(2,'0');document.getElementById('cd-m').textContent=String(Math.floor(d/6e4)%60).padStart(2,'0');}
   tick();setInterval(tick,30000);
 
   // Fan Made Universe: a new random set of 3 fan works on every visit, one per creator, so every fan gets seen.
@@ -389,7 +389,7 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
   function fitH(){var h=document.getElementById('hh');if(!h)return;h.style.fontSize='';var room=h.parentElement.clientWidth-parseFloat(getComputedStyle(h.parentElement).paddingLeft)-parseFloat(getComputedStyle(h.parentElement).paddingRight),f=parseFloat(getComputedStyle(h).fontSize);while(h.scrollWidth>room&&f>12){f-=0.5;h.style.fontSize=f+'px';}}
   fitH();window.addEventListener('resize',fitH);if(document.fonts)document.fonts.ready.then(fitH);
   var d=document.getElementById('fpDate');if(d)d.textContent=IST.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-  var k=document.getElementById('fpDays');if(k)k.textContent=Math.max(0,Math.ceil((Date.parse('2026-12-24T00:00:00+05:30')-Date.now())/864e5));
+  var k=document.getElementById('fpDays'),kt=Date.parse('2026-12-24T00:00:00+05:30');if(k){if(Date.now()>=kt)k.parentNode.innerHTML='KING in cinemas · <b>Day '+(Math.floor((Date.now()-kt)/864e5)+1)+'</b>';else k.textContent=Math.ceil((kt-Date.now())/864e5);}
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   fetch('data/srk-daily.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(D){
     var P=D.posts.slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:((a.n==null?9:a.n)-(b.n==null?9:b.n));}),x=P[0];if(!x)return;
