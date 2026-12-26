@@ -77,7 +77,7 @@ def build(day):
                     f'<h1 style="margin:6px 0 8px;font:bold {"28" if i == 0 else "22"}px/1.2 {SERIF};color:{INK}">{e(p["title"])}</h1>'
                     f'<p style="margin:0 0 12px;font:italic 17px/1.5 {SERIF};color:#3d3630">{e(p.get("deck"))}</p></td></tr>')
         if i == 0 and p.get('img'):
-            rows.append(f'<tr><td style="padding:0 24px"><a href="{SITE}/srk-daily/?p={e(p["id"])}"><img src="{e(p["img"])}" width="552" alt="{e(p.get("img_alt"))}" '
+            rows.append(f'<tr><td style="padding:0 24px"><a href="{SITE}/srk-daily/?p={e(p["id"])}"><img src="{e(url(p["img"]))}" width="552" alt="{e(p.get("img_alt"))}" '
                         f'style="display:block;width:100%;max-width:552px;height:auto;border:1px solid {RULE}"></a>'
                         f'<div style="font:italic 12px {SERIF};color:{MUTED};padding-top:4px">{e(p.get("img_credit"))}</div></td></tr>')
         stats = next((b['stats'] for b in p['blocks'] if b.get('stats')), None)
