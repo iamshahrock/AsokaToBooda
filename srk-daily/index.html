@@ -316,7 +316,7 @@ html.snap #site-header,html.snap #site-footer,html.snap .sh-top{display:none!imp
   function firstP(x){for(var i=0;i<x.blocks.length;i++)if(x.blocks[i].p)return x.blocks[i].p;return '';}
   function short(t,n){t=String(t||'');return t.length>n?t.slice(0,t.lastIndexOf(' ',n))+'…':t;}
   /* owner, 13 Dec 2026: 'remove the image. only the video.' A story that opens with a video shows the video (muted, small) on the front page. */
-  function leadPic(l){var v=l.blocks&&l.blocks[0]&&l.blocks[0].video;if(v&&v.tall)return '<video class="lv" style="display:block;max-height:420px;width:auto;max-width:100%;margin:0 auto" muted autoplay loop playsinline preload="auto"'+(v.poster?' poster="'+esc(v.poster)+'"':'')+' src="'+esc(v.src)+'"></video>';return '<img src="'+esc(l.img||'')+'" alt="'+esc(l.img_alt||'')+'" referrerpolicy="no-referrer">';}
+  function leadPic(l){var v=l.blocks&&l.blocks[0]&&l.blocks[0].video;if(v&&v.tall)return '<video class="lv" style="display:block;max-height:420px;width:auto;max-width:100%;margin:0 auto" muted autoplay loop playsinline preload="auto"'+(v.poster?' poster="'+esc(v.poster)+'"':'')+' src="'+esc(v.src)+'"></video>';return '<img src="'+esc(l.img||'')+'" alt="'+esc(l.img_alt||'')+'"'+(l.img_whole?' style="aspect-ratio:auto"':'')+' referrerpolicy="no-referrer">';}
   function beat(D){return '<section class="bx"><h2>The Beat</h2>'+D.beat.map(function(b){return '<a class="bt" href="'+esc(b.url)+'"><img src="'+esc(b.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer"><div><h3>'+esc(b.t)+'</h3><p>'+esc(b.d)+'</p><span>More</span></div></a>';}).join('')+'</section>';}
 
   // KINGNAMA feature (owner, 30 Nov 2026: Elaan-e-Hung had no link anywhere on the site)
