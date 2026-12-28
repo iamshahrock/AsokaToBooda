@@ -2,6 +2,153 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2026-12-28-king-day-4",
+   "n": 0,
+   "kicker": "SRK DAILY · Issue 54 · Box office · Day 4",
+   "title": "KING collects ₹36.75 crore on its first Sunday and stands at ₹168.30 crore net in India after four days",
+   "deck": "As reported by Sacnilk, Sunday edged 0.5% above Saturday's revised figure, and the worldwide gross stands at ₹326.82 crore.",
+   "date": "2026-12-28",
+   "time": "07:30 IST",
+   "img": "/assets/srk-daily/2026-12-28-king.jpg",
+   "img_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "img_alt": "A frame from KING's official trailer",
+   "img_credit": "Picture: frame from KING's official trailer, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "KING collected ₹36.75 crore net in India on Sunday 27 December, its fourth day, as reported by Sacnilk in figures updated at 10:09 PM IST. Saturday's figure was revised to ₹36.55 crore, so Sunday was 0.5% higher. India net stands at ₹168.30 crore after four days, with India gross at ₹201.82 crore."
+    },
+    {
+     "p": "Overseas gross on day four was ₹25.00 crore, according to Sacnilk, taking the overseas total to ₹125.00 crore and the worldwide gross to ₹326.82 crore. Hindi accounted for ₹36.25 crore of the day's net, with Telugu at ₹35 lakh from 438 shows and Tamil at ₹15 lakh from 146 shows. The film ran 15,915 shows, and Sacnilk estimates 1,475,137 tickets were sold on the day. Monday's advance booking is listed on Sacnilk."
+    },
+    {
+     "stats": [
+      [
+       "KING · Day 4 India net",
+       "₹36.75 cr",
+       "Sacnilk, 27 Dec 10:09 PM IST"
+      ],
+      [
+       "India net · 4 days",
+       "₹168.30 cr",
+       "Days 1-4"
+      ],
+      [
+       "India gross · 4 days",
+       "₹201.82 cr",
+       "Days 1-4"
+      ],
+      [
+       "Overseas gross · 4 days",
+       "₹125.00 cr",
+       "Day 4: ₹25.00 cr"
+      ],
+      [
+       "Worldwide gross · 4 days",
+       "₹326.82 cr",
+       "Days 1-4"
+      ],
+      [
+       "Shows · tickets",
+       "15,915 · 1,475,137",
+       "Day 4"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · KING Day 4 box office",
+       "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_4"
+      ],
+      [
+       "KING Buzz · 28 Dec",
+       "/king-intelligence/daily.html?date=2026-12-28"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBoxOffice",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-28-king-buzz",
+   "n": 1,
+   "kicker": "SRK DAILY · Issue 54 · KING Buzz",
+   "title": "KING's trailer reaches 142 million YouTube views, and the five official videos pass 480 million",
+   "deck": "Tu Mil Jaaye added 3.1 million views in 24 hours, the most of KING's five videos, on the fifth day of the film's release.",
+   "date": "2026-12-28",
+   "time": "07:30 IST",
+   "img": "/assets/srk-daily/2026-12-28-king.jpg",
+   "img_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "img_alt": "A frame from KING's official trailer",
+   "img_credit": "Picture: frame from KING's official trailer, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "KING's official trailer stood at 142,026,651 YouTube views at 07:03 IST on Monday 28 December, 13 days after Red Chillies Entertainment posted it, and leads the Avengers: Doomsday official trailer, at 98,489,085, by 43,537,566 views. KING's five official videos on the platform stand at 480,937,843 views."
+    },
+    {
+     "stats": [
+      [
+       "KING · 5 official videos",
+       "480,937,843",
+       "read 28 Dec 07:03 IST"
+      ],
+      [
+       "KING · Official Trailer",
+       "142,026,651",
+       "+1,432,217 since 27 Dec 07:03"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "176,234,455",
+       "+3,070,171"
+      ],
+      [
+       "Daddy Cool",
+       "72,151,357",
+       "+1,200,391"
+      ],
+      [
+       "Title Reveal",
+       "56,589,303",
+       "+54,187"
+      ],
+      [
+       "Date Announcement",
+       "33,936,077",
+       "+11,937"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "98,489,085",
+       "+104,101"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "KING's trailer, hour by hour",
+       "/king-intelligence/trailer.html"
+      ],
+      [
+       "KING Buzz · 28 Dec",
+       "/king-intelligence/daily.html?date=2026-12-28"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-23-king-buzz",
    "n": 1,
    "date": "2026-12-23",
@@ -16656,27 +16803,27 @@
   }
  ],
  "poll": {
-  "id": "sunday-2026-12-27",
-  "q": "KING's first Sunday: how are you spending it?",
+  "id": "monday-2026-12-28",
+  "q": "KING's first Monday: will you go back to the cinema this week?",
   "o": [
-   "Watching KING again",
-   "Watching KING for the first time",
-   "Listening to the songs",
-   "Waiting for the crowds to thin"
+   "Already booked again",
+   "Yes, with family",
+   "Maybe on the weekend",
+   "Not this week"
   ]
  },
  "beat": [
   {
-   "t": "KING crosses ₹100 cr net",
-   "d": "₹130.55 cr net in India after three days, as reported by Sacnilk.",
-   "img": "/assets/srk-daily/2026-12-27-king.jpg",
-   "url": "?p=2026-12-27-king-day-3"
+   "t": "First Sunday: ₹36.75 cr",
+   "d": "₹168.30 cr net in India after four days, as reported by Sacnilk.",
+   "img": "/assets/srk-daily/2026-12-28-king.jpg",
+   "url": "?p=2026-12-28-king-day-4"
   },
   {
-   "t": "Trailer: 140.6 million views",
-   "d": "Five official videos: 475.2 million.",
-   "img": "/assets/srk-daily/2026-12-27-king.jpg",
-   "url": "?p=2026-12-27-king-buzz"
+   "t": "Trailer: 142 million views",
+   "d": "Five official videos: 480.9 million.",
+   "img": "/assets/srk-daily/2026-12-28-king.jpg",
+   "url": "?p=2026-12-28-king-buzz"
   },
   {
    "t": "Ramayana: ₹1,101.54 cr",
@@ -16835,6 +16982,7 @@
   "2026-12-24": "pdf/SRK-DAILY-Issue-50-2026-12-24.pdf",
   "2026-12-25": "pdf/SRK-DAILY-Issue-51-2026-12-25.pdf",
   "2026-12-26": "pdf/SRK-DAILY-Issue-52-2026-12-26.pdf",
-  "2026-12-27": "pdf/SRK-DAILY-Issue-53-2026-12-27.pdf"
+  "2026-12-27": "pdf/SRK-DAILY-Issue-53-2026-12-27.pdf",
+  "2026-12-28": "pdf/SRK-DAILY-Issue-54-2026-12-28.pdf"
  }
 }
