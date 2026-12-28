@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-28",
+ "record_id": "KING-2026-12-28",
+ "role": "DAILY UPDATE",
+ "metrics": [
+  {
+   "series_id": "king_title_reveal_views",
+   "value": 56589303,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING | Title Reveal), read 2026-12-28 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_date_announcement_views",
+   "value": 33936077,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING | Date Announcement), read 2026-12-28 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "doomsday_official_trailer_views",
+   "value": 98489085,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday | Official Trailer), read 2026-12-28 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_tu_mil_jaaye_views",
+   "value": 176234455,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2026-12-28 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_trailer_views",
+   "value": 142026651,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=ICA0FzFn1eE (KING | Official Trailer, Red Chillies Entertainment, posted 15 Dec 2026 12:15 PM IST), read 2026-12-28 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_daddy_cool_views",
+   "value": 72151357,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video, posted 27 Nov 2026 19:57 IST), read 2026-12-28 07:03 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srk_instagram_posts",
+   "value": null,
+   "unit": "Instagram #srk posts",
+   "source": "Not read in this run (no signed-in Instagram session available)",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "srkking_instagram_posts",
+   "value": null,
+   "unit": "Instagram #srkking posts",
+   "source": "Not read in this run (no signed-in Instagram session available)",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "fan_ai_works_logged",
+   "value": null,
+   "unit": "fan-made AI works about KING",
+   "source": "Not re-read in this run",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "fan_ai_works_views",
+   "value": null,
+   "unit": "views",
+   "source": "Not re-read in this run",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "iamsrk_instagram_followers",
+   "value": null,
+   "unit": "followers",
+   "source": "Not read in this run (no signed-in Instagram session available)",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "king_public_observable_posts",
+   "value": null,
+   "unit": "posts",
+   "source": "No verified 10 Dec total located",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  }
+ ],
+ "topics": [
+  "KING's five official videos 480,937,843 views at 07:03 IST on 28 Dec, day five of release: trailer 142,026,651, Tu Mil Jaaye 176,234,455, Daddy Cool 72,151,357, Title Reveal 56,589,303, Date Announcement 33,936,077",
+  "KING's trailer is 43,537,566 views ahead of the Doomsday official trailer (98,489,085)",
+  "KING Day 4 (Sun 27 Dec, India): Rs 36.75 cr net (up 0.5% from day 3's revised Rs 36.55 cr), India net Rs 168.30 cr after 4 days, India gross Rs 201.82 cr, overseas gross Rs 125.00 cr, worldwide gross Rs 326.82 cr, 15,915 shows, as reported by Sacnilk, updated 27 Dec 10:09 PM IST",
+  "Ramayana: Sacnilk has published no day 53 report; latest remains day 52 (Rs 20 lakh net, Rs 1,101.54 cr net)"
+ ],
+ "notes": [
+  "Read by curl from the public YouTube watch pages at 07:03 IST and from Sacnilk. Instagram and Google Analytics not read (unattended, no signed-in browser sessions). Posts are not people."
+ ]
+}
