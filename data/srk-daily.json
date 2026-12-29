@@ -16800,36 +16800,182 @@
     "#KING",
     "#SRKDaily"
    ]
+  },
+  {
+   "id": "2026-12-29-king-day-5",
+   "n": 0,
+   "kicker": "SRK DAILY · Issue 55 · Box office · Day 5",
+   "title": "KING collects ₹14.60 crore on its first Monday and stands at ₹184.15 crore net in India after five days",
+   "deck": "As reported by Sacnilk, Monday fell 61.6% from Sunday's revised figure, and the worldwide gross stands at ₹352.73 crore.",
+   "date": "2026-12-29",
+   "time": "07:30 IST",
+   "img": "/assets/srk-daily/2026-12-29-daddy-cool.jpg",
+   "img_url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+   "img_alt": "Kareena Kapoor Khan in a cowboy hat in Daddy Cool (KING Version)",
+   "img_credit": "Picture: frame from Daddy Cool (KING Version), T-Series on YouTube.",
+   "blocks": [
+    {
+     "p": "KING collected ₹14.60 crore net in India on Monday 28 December, its fifth day, across 14,113 shows, as reported by Sacnilk in figures updated at 10:11 PM IST. Sunday's figure was revised up to ₹38.00 crore, so Monday was 61.6% lower. India net stands at ₹184.15 crore after five days, with India gross at ₹220.73 crore."
+    },
+    {
+     "p": "Overseas gross on day five was ₹7.00 crore, according to Sacnilk, taking the overseas total to ₹132.00 crore and the worldwide gross to ₹352.73 crore. Hindi accounted for ₹14.25 crore of the day's net from 13,589 shows, with Telugu at ₹27 lakh from 394 shows and Tamil at ₹8 lakh from 130 shows. Sacnilk lists the film's average at ₹10,345 per show, with 24.8% occupancy. Tuesday's advance booking is listed on Sacnilk."
+    },
+    {
+     "stats": [
+      [
+       "KING · Day 5 India net",
+       "₹14.60 cr",
+       "Sacnilk, 28 Dec 10:11 PM IST"
+      ],
+      [
+       "India net · 5 days",
+       "₹184.15 cr",
+       "Days 1-5"
+      ],
+      [
+       "India gross · 5 days",
+       "₹220.73 cr",
+       "Days 1-5"
+      ],
+      [
+       "Overseas gross · 5 days",
+       "₹132.00 cr",
+       "Day 5: ₹7.00 cr"
+      ],
+      [
+       "Worldwide gross · 5 days",
+       "₹352.73 cr",
+       "Days 1-5"
+      ],
+      [
+       "Shows · occupancy",
+       "14,113 · 24.8%",
+       "Day 5"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · KING Day 5 box office",
+       "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_5"
+      ],
+      [
+       "KING Buzz · 29 Dec",
+       "/king-intelligence/daily.html?date=2026-12-29"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBoxOffice",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2026-12-29-king-buzz",
+   "n": 1,
+   "kicker": "SRK DAILY · Issue 55 · KING Buzz",
+   "title": "Tu Mil Jaaye reaches 178.9 million YouTube views, and KING's official trailer page now reads 'Private video'",
+   "deck": "The song added 2.7 million views in 24 hours. KING's four other public official videos stand at 342.7 million.",
+   "date": "2026-12-29",
+   "time": "07:30 IST",
+   "img": "/assets/srk-daily/2026-12-29-tu-mil-jaaye.jpg",
+   "img_url": "https://www.youtube.com/watch?v=BPZkZpGMpXA",
+   "img_alt": "A frame from Tu Mil Jaaye, KING's first song",
+   "img_credit": "Picture: frame from Tu Mil Jaaye, T-Series on YouTube.",
+   "blocks": [
+    {
+     "p": "Tu Mil Jaaye stood at 178,905,263 YouTube views at 07:03 IST on Tuesday 29 December, up 2,670,808 in 24 hours, the most of KING's public official videos. Daddy Cool is at 73,182,052, the Title Reveal at 56,654,651 and the Date Announcement at 33,949,018. Together the four stand at 342,690,984 views."
+    },
+    {
+     "p": "The official trailer's page on Red Chillies Entertainment's YouTube channel (ICA0FzFn1eE) reads 'Private video' at 07:05 IST, and no view count is shown. It stood at 142,026,651 views at 07:03 IST on Monday 28 December. The channel's public Videos list shows no KING trailer. Red Chillies has not posted a reason. The Avengers: Doomsday official trailer stands at 98,584,415 views."
+    },
+    {
+     "stats": [
+      [
+       "KING · 4 public official videos",
+       "342,690,984",
+       "read 29 Dec 07:03 IST"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "178,905,263",
+       "+2,670,808 since 28 Dec 07:03"
+      ],
+      [
+       "Daddy Cool",
+       "73,182,052",
+       "+1,030,695"
+      ],
+      [
+       "Title Reveal",
+       "56,654,651",
+       "+65,348"
+      ],
+      [
+       "Date Announcement",
+       "33,949,018",
+       "+12,941"
+      ],
+      [
+       "KING · Official Trailer",
+       "Private video",
+       "last read 142,026,651 on 28 Dec"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "98,584,415",
+       "+95,330"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "KING Buzz · 29 Dec",
+       "/king-intelligence/daily.html?date=2026-12-29"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
   }
  ],
  "poll": {
-  "id": "monday-2026-12-28",
-  "q": "KING's first Monday: will you go back to the cinema this week?",
+  "id": "tuesday-2026-12-29",
+  "q": "KING's first week is nearly done: which song are you still playing?",
   "o": [
-   "Already booked again",
-   "Yes, with family",
-   "Maybe on the weekend",
-   "Not this week"
+   "Tu Mil Jaaye",
+   "Daddy Cool",
+   "The title track",
+   "All of them"
   ]
  },
  "beat": [
+  {
+   "t": "First Monday: ₹14.60 cr",
+   "d": "₹184.15 cr net in India after five days, as reported by Sacnilk.",
+   "img": "/assets/srk-daily/2026-12-29-daddy-cool.jpg",
+   "url": "?p=2026-12-29-king-day-5"
+  },
+  {
+   "t": "Tu Mil Jaaye: 178.9 million",
+   "d": "Trailer page reads 'Private video'.",
+   "img": "/assets/srk-daily/2026-12-29-tu-mil-jaaye.jpg",
+   "url": "?p=2026-12-29-king-buzz"
+  },
   {
    "t": "First Sunday: ₹36.75 cr",
    "d": "₹168.30 cr net in India after four days, as reported by Sacnilk.",
    "img": "/assets/srk-daily/2026-12-28-king.jpg",
    "url": "?p=2026-12-28-king-day-4"
-  },
-  {
-   "t": "Trailer: 142 million views",
-   "d": "Five official videos: 480.9 million.",
-   "img": "/assets/srk-daily/2026-12-28-king.jpg",
-   "url": "?p=2026-12-28-king-buzz"
-  },
-  {
-   "t": "Ramayana: ₹1,101.54 cr",
-   "d": "Day 52: ₹20 lakh net.",
-   "img": "/assets/srk-daily/2026-12-27-ram.jpg",
-   "url": "?p=2026-12-27-ramayana-day-52"
   }
  ],
  "fanverse": {
