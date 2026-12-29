@@ -2321,6 +2321,24 @@
      }
     }
    ]
+  },
+  {
+   "id": "king-new-promo-rce-yt-2026-12-29",
+   "release": "king-new-promo-2026-12-29",
+   "title": "KING | New Promo (Red Chillies Entertainment's YouTube upload)",
+   "account": "Red Chillies Entertainment",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=uLz8IfNR1AE",
+   "posted_at": "2026-12-29T18:22:31+05:30",
+   "readings": [
+    {
+     "at": "2026-12-29T20:45:00+05:30",
+     "metrics": {
+      "views": 110368,
+      "likes": 11302
+     }
+    }
+   ]
   }
  ]
 }
