@@ -29,6 +29,24 @@
  },
  "releases": [
   {
+   "date": "2026-12-29",
+   "time": "18:22 IST",
+   "type": "Promo",
+   "title": "KING · New Promo",
+   "by": "Red Chillies Entertainment",
+   "platform": "YouTube",
+   "thumb": "https://i.ytimg.com/vi/uLz8IfNR1AE/mqdefault.jpg",
+   "links": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/watch?v=uLz8IfNR1AE"
+    }
+   ],
+   "series_id": "king_new_promo_views",
+   "release": "king-new-promo-2026-12-29",
+   "note": "92-second promo, #KINGNewPromo · KING in cinemas now · 110,368 YouTube views and 11,302 likes by 20:45 IST on 29 Dec"
+  },
+  {
    "date": "2026-12-24",
    "time": "00:00 IST",
    "type": "Release",
@@ -68,10 +86,10 @@
    "title": "KING · Official Hindi Trailer",
    "by": "Red Chillies Entertainment",
    "platform": "YouTube",
-   "thumb": "https://i.ytimg.com/vi/ICA0FzFn1eE/mqdefault.jpg",
+   "thumb": "/assets/srk-daily/2026-12-15-king-trailer-hour.jpg",
    "links": [
     {
-     "name": "YouTube",
+     "name": "YouTube (private since 29 Dec 2026)",
      "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE"
     },
     {
@@ -89,7 +107,7 @@
    ],
    "series_id": "king_trailer_views",
    "release": "king-trailer-2026-12-15",
-   "note": "Shah Rukh Khan · directed by Siddharth Anand · in cinemas 24.12.26 · 26,771,329 YouTube views and 451,202 likes by 19:15 IST on 15 Dec"
+   "note": "Shah Rukh Khan · directed by Siddharth Anand · in cinemas 24.12.26 · 26,771,329 YouTube views and 451,202 likes by 19:15 IST on 15 Dec · private on YouTube since 29 Dec 2026 (first seen 7:05 AM IST); last public reading 142,026,651 views, 28 Dec, 7:03 AM IST"
   },
   {
    "date": "2026-12-05",
