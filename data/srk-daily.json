@@ -2,6 +2,158 @@
  "about": "SRK DAILY (owner, 4 Nov 2026: 'we need to have a daily blog ... News about SRK, like a newsdaily'). One post per item, newest date first; 'n' orders posts of the same day. Numbers are real readings with the time read, or N/A. Press claims are labelled as reported. Blocks: h (heading), p (paragraph), stats [[label, value, note]], list [..], time [[time, text]], quote {q, by}, links [[label, url]]. poll {id,q,o} = the Poll Station (Worker /daily-poll, D1 daily_votes); beat[] = THE BEAT column {t,d,img,url}. fanverse{} = the FANVERSE song box (audio from assets/inquilab/audio). highlights[] = 'From the site today', one per IST day in order (day 0 = 4 Nov 2026), {t,d,img,url,cta}. 'Today at KING University' picks one lesson a day from data/king-studies.json the same way.",
  "posts": [
   {
+   "id": "2027-01-01-king-day-8",
+   "n": 0,
+   "kicker": "SRK DAILY · Issue 58 · Box office · Day 8",
+   "title": "KING collects ₹10.11 crore on its eighth day, Thursday, and stands at ₹220.56 crore net in India",
+   "deck": "As reported by Sacnilk, New Year's Eve dipped 14.0% from Wednesday's revised figure; the worldwide gross stands at ₹432.51 crore.",
+   "date": "2027-01-01",
+   "time": "07:30 IST",
+   "img": "/assets/srk-daily/2027-01-01-king.jpg",
+   "img_url": "https://www.youtube.com/watch?v=uLz8IfNR1AE",
+   "img_alt": "Shah Rukh Khan in KING | New Promo",
+   "img_credit": "Picture: frame from KING | New Promo, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "KING collected ₹10.11 crore net in India on Thursday 31 December, its eighth day, across 11,384 shows, as reported by Sacnilk in figures updated at 10:10 PM IST. Wednesday's figure was revised to ₹11.75 crore, so Thursday was 14.0% lower. After eight days the film stands at ₹220.56 crore net and ₹264.51 crore gross in India."
+    },
+    {
+     "p": "Overseas gross on day eight was ₹8.00 crore, according to Sacnilk, taking the overseas total to ₹168.00 crore and the worldwide gross to ₹432.51 crore. Hindi accounted for ₹10.00 crore of the day's net from 11,160 shows, with Telugu at ₹10 lakh from 196 shows and Tamil at ₹1 lakh from 28 shows. Of the eight-day India net, Hindi is ₹216.75 crore, Telugu ₹2.72 crore and Tamil ₹1.09 crore. Sacnilk puts footfalls so far at 93,59,888."
+    },
+    {
+     "stats": [
+      [
+       "KING · Day 8 India net",
+       "₹10.11 cr",
+       "Sacnilk, 31 Dec 10:10 PM IST"
+      ],
+      [
+       "India net · 8 days",
+       "₹220.56 cr",
+       "Days 1-8"
+      ],
+      [
+       "India gross · 8 days",
+       "₹264.51 cr",
+       "Days 1-8"
+      ],
+      [
+       "Overseas gross · 8 days",
+       "₹168.00 cr",
+       "Day 8: ₹8.00 cr"
+      ],
+      [
+       "Worldwide gross · 8 days",
+       "₹432.51 cr",
+       "Days 1-8"
+      ],
+      [
+       "Shows",
+       "11,384",
+       "Day 8"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "Sacnilk · KING Day 8 box office",
+       "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_8"
+      ],
+      [
+       "KING Buzz · 1 Jan",
+       "/king-intelligence/daily.html?date=2027-01-01"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#KINGBoxOffice",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
+   "id": "2027-01-01-king-buzz",
+   "n": 1,
+   "kicker": "SRK DAILY · Issue 58 · KING Buzz",
+   "title": "Tu Mil Jaaye passes 187 million YouTube views, and KING's trailer is public again at 142.9 million",
+   "deck": "KING's six public official videos stand at 528.5 million views on New Year's Day.",
+   "date": "2027-01-01",
+   "time": "07:30 IST",
+   "img": "/assets/srk-daily/2027-01-01-king-trailer.jpg",
+   "img_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "img_alt": "Shah Rukh Khan in KING | Official Trailer",
+   "img_credit": "Picture: frame from KING | Official Trailer, Red Chillies Entertainment on YouTube.",
+   "blocks": [
+    {
+     "p": "Tu Mil Jaaye stood at 187,456,714 YouTube views at 07:10 IST on Friday 1 January, up 3,194,168 in 24 hours, the most of KING's official videos. Daddy Cool is at 76,014,612, the New Promo at 31,314,534, the Title Reveal at 56,811,502 and the Date Announcement at 33,977,965."
+    },
+    {
+     "p": "KING's official trailer (ICA0FzFn1eE) on Red Chillies Entertainment's channel, which read 'Private video' at 07:03 IST on Thursday, plays again and shows 142,921,308 views and 901,195 likes. Its last reading before it went private was 142,026,651 on 28 December. With the trailer, KING's six official videos stand at 528,496,635 views. The Avengers: Doomsday official trailer stands at 98,824,026."
+    },
+    {
+     "stats": [
+      [
+       "KING · 6 official videos",
+       "528,496,635",
+       "read 1 Jan 07:10 IST"
+      ],
+      [
+       "Tu Mil Jaaye",
+       "187,456,714",
+       "+3,194,168 since 31 Dec"
+      ],
+      [
+       "KING · Official Trailer",
+       "142,921,308",
+       "901,195 likes; public again"
+      ],
+      [
+       "Daddy Cool",
+       "76,014,612",
+       "+986,460"
+      ],
+      [
+       "Title Reveal",
+       "56,811,502",
+       "+30,067"
+      ],
+      [
+       "Date Announcement",
+       "33,977,965",
+       "+6,700"
+      ],
+      [
+       "KING · New Promo",
+       "31,314,534",
+       "+671,791"
+      ],
+      [
+       "DOOMSDAY · official trailer",
+       "98,824,026",
+       "+68,976"
+      ]
+     ]
+    },
+    {
+     "links": [
+      [
+       "KING Buzz · 1 Jan",
+       "/king-intelligence/daily.html?date=2027-01-01"
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "#KING",
+    "#TuMilJaaye",
+    "#ShahRukhKhan",
+    "#SRKDaily"
+   ]
+  },
+  {
    "id": "2026-12-31-king-day-7",
    "n": 0,
    "kicker": "SRK DAILY · Issue 57 · Box office · Day 7",
@@ -17250,33 +17402,33 @@
   }
  ],
  "poll": {
-  "id": "year-2026-12-31",
-  "q": "As 2026 ends: which KING moment was your favourite of the year?",
+  "id": "newyear-2027-01-01",
+  "q": "KING begins its second week: have you seen it in cinemas yet?",
   "o": [
-   "Tu Mil Jaaye",
-   "Daddy Cool",
-   "The trailer",
-   "The film in cinemas"
+   "Yes, more than once",
+   "Yes, once",
+   "Not yet, but I have booked",
+   "Not yet"
   ]
  },
  "beat": [
+  {
+   "t": "Day 8: ₹10.11 cr",
+   "d": "₹220.56 cr net in India after eight days, as reported by Sacnilk.",
+   "img": "/assets/srk-daily/2027-01-01-king.jpg",
+   "url": "?p=2027-01-01-king-day-8"
+  },
+  {
+   "t": "Tu Mil Jaaye: 187.5 million",
+   "d": "The trailer is public again at 142.9 million.",
+   "img": "/assets/srk-daily/2027-01-01-king-trailer.jpg",
+   "url": "?p=2027-01-01-king-buzz"
+  },
   {
    "t": "Day 7: ₹11.25 cr",
    "d": "₹209.95 cr net in India after seven days, as reported by Sacnilk.",
    "img": "/assets/srk-daily/2026-12-31-king.jpg",
    "url": "?p=2026-12-31-king-day-7"
-  },
-  {
-   "t": "Tu Mil Jaaye: 184.3 million",
-   "d": "New Promo passes 30 million views.",
-   "img": "/assets/srk-daily/2026-12-31-new-promo.jpg",
-   "url": "?p=2026-12-31-king-buzz"
-  },
-  {
-   "t": "First Sunday: ₹36.75 cr",
-   "d": "₹168.30 cr net in India after four days, as reported by Sacnilk.",
-   "img": "/assets/srk-daily/2026-12-28-king.jpg",
-   "url": "?p=2026-12-28-king-day-4"
   }
  ],
  "fanverse": {
