@@ -698,3 +698,6 @@ Chats cannot read each other. At the end of any chat that changes the site, upda
 ## SRK DAILY Issue 56 + daily update (30 Dec 2026, scheduled run, unattended)
 - Stories: 'KING collects Rs 13.30 crore on its sixth day and stands at Rs 198.20 crore net in India' (Sacnilk day 6, 29 Dec 10:09 PM IST; day 5 revised to Rs 15.35 cr; India gross Rs 237.68 cr, overseas Rs 146.00 cr, worldwide Rs 383.68 cr) and 'Tu Mil Jaaye reaches 181.6 million YouTube views' (curl 30 Dec 07:03 IST: four public official videos 346,412,160; trailer ICA0FzFn1eE still 'Private video'; Doomsday trailer 98,673,535). Poll newyear-2026-12-30. Issue numbering counts issue dates (28 Dec = 54, 29 Dec = 55). Instagram, X, GA, press/fan sweeps not done (no signed-in sessions).
 
+
+## SRK DAILY Issue 58 + daily update (1 Jan 2027, scheduled run, unattended)
+- Stories: 'KING collects ₹10.11 crore on its eighth day' (Sacnilk day 8, Thu 31 Dec, updated 10:10 PM IST: India net ₹220.56 cr, gross ₹264.51 cr, overseas ₹168.00 cr, worldwide ₹432.51 cr; day 7 revised to ₹11.75 cr) and 'Tu Mil Jaaye passes 187 million YouTube views, and KING's trailer is public again at 142.9 million' (YouTube by curl 1 Jan 07:10 IST: six videos 528,496,635; trailer ICA0FzFn1eE, 'Private video' on 31 Dec, plays again). Poll newyear-2027-01-01. Instagram, GA/D1, X/press/fan sweeps not done (no signed-in sessions).
