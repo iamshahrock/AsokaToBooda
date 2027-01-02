@@ -701,3 +701,9 @@ Chats cannot read each other. At the end of any chat that changes the site, upda
 
 ## SRK DAILY Issue 58 + daily update (1 Jan 2027, scheduled run, unattended)
 - Stories: 'KING collects ₹10.11 crore on its eighth day' (Sacnilk day 8, Thu 31 Dec, updated 10:10 PM IST: India net ₹220.56 cr, gross ₹264.51 cr, overseas ₹168.00 cr, worldwide ₹432.51 cr; day 7 revised to ₹11.75 cr) and 'Tu Mil Jaaye passes 187 million YouTube views, and KING's trailer is public again at 142.9 million' (YouTube by curl 1 Jan 07:10 IST: six videos 528,496,635; trailer ICA0FzFn1eE, 'Private video' on 31 Dec, plays again). Poll newyear-2027-01-01. Instagram, GA/D1, X/press/fan sweeps not done (no signed-in sessions).
+
+## SRK DAILY Issue 59 + daily update (2 Jan 2027, scheduled run)
+- Stories: SRK's New Year message with a picture from the KING set (lead; X 1 Jan 22:57 IST, 558,300 views at 07:11 on 2 Jan), KING day 9 ₹15.00 cr (Sacnilk: ₹235.95 cr net, ₹462.89 cr WW, footfalls 1,00,84,542) and KING Buzz (seven official videos 535,215,123 at 07:19 IST; Tu Mil Jaaye 190,207,958). Poll wish-2027-01-02.
+- Tere Bina Piya (T-Series EJD51neM5Ko, 30 Dec, SRK posted it) was on no page; wired as series king_tere_bina_piya_views. Check @iamsrk daily for song videos.
+- RAMAYANA to KING report re-read (first time since 15 Dec). Fan videos: 12 removed/private taken off. Google Analytics NOT read: Google asks for a fresh sign-in in the built-in browser; Chrome's account has no access to the property. X: search results no longer show view counts and post pages stop loading after ~16 in a row, so king-social was not filed for 1 Jan.
+- YouTube refuses curl after ~200 reads: take the final readings with fetch() from a youtube.com tab in the built-in browser, and check removed videos there with /oembed.

@@ -11558,6 +11558,606 @@
      "topic": "Security outside star homes"
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "count": 99,
+   "articles": [
+    {
+     "outlet": "Livemint",
+     "title": "King box office collection day 9: New Year brings cheer for Shah Rukh Khan film, enters his top 5 highest-grossing films",
+     "url": "https://www.livemint.com/entertainment/king-box-office-collection-day-9-new-year-brings-cheer-for-shah-rukh-khan-film-enters-his-top-5-highest-grossing-films-11798821224280.html",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "title": "King box office collection day 9: Shah Rukh Khan’s film gets New Year’s Day boost, crosses Dunki’s lifetime haul | Bollywood",
+     "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-9-shah-rukh-khan-suhana-khan-film-sees-jump-on-new-year-day-2027-deepika-padukone-101798819422504.html",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "NDTV Profit",
+     "title": "King Box Office Collection Day 9: Shah Rukh Khan Film Gets New Year Lift, Crosses Rs 225 Crore",
+     "url": "https://www.ndtvprofit.com/entertainment/king-box-office-collection-day-9-shah-rukh-khan-film-crosses-rs-430-crore-worldwide-12538953",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Koimoi",
+     "title": "King Worldwide Box Office: Surpasses Chennai Express To Become 4th Highest Grosser Of Shah Rukh Khan's Career!",
+     "url": "https://www.koimoi.com/box-office/king-worldwide-box-office-surpasses-chennai-express-to-become-4th-highest-grosser-of-shah-rukh-khans-career/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Bollywood Hungama",
+     "title": "King Advance Booking Day 9: Shah Rukh Khan starrer crosses Rs. 5 crores in advance sales for New Years Day; sells nearly 2 lakh tickets",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-advance-booking-day-9-shah-rukh-khan-starrer-crosses-rs-5-crores-in-advance-sales-for-new-years-day-sells-nearly-2-lakh-tickets/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Pinkvilla",
+     "title": "King Opening Week Box Office Collections: Shah Rukh Khan-led action thriller collects Rs 211 crore in 8 days in India",
+     "url": "https://www.pinkvilla.com/entertainment/box-office/king-opening-week-box-office-collections-shah-rukh-khan-led-action-thriller-collects-rs-210-crore-in-8-days-in-india-1407229",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "The Times of India",
+     "title": "'King' box office collection Day 9 [LIVE]: Shah Rukh Khan starrer set to cross Rs 235 crore net milestone",
+     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-9-live-shah-rukh-khan-starrer-set-to-cross-rs-230-crore-net-in-india-amid-rows-over-durga-puja-scene-and-burqa-clad-woman-sequence/articleshow/137220694.cms",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Bollywood Hungama",
+     "title": "King Box Office Estimate Day 9: Shah Rukh Khan starrer witnesses 51% growth on New Years Day; set to collect Rs. 16 crores",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-estimate-day-9-shah-rukh-khan-starrer-witnesses-51-growth-on-new-years-day-set-to-collect-rs-16-crores/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "The Indian Express",
+     "title": "With King, Shah Rukh Khan wants Suhana to earn her stripes, but fails to earn his own",
+     "url": "https://indianexpress.com/article/entertainment/bollywood/king-shah-rukh-khan-wants-daughter-suhana-to-earn-her-stripes-fails-himself-11026677/",
+     "topic": "KING"
+    },
+    {
+     "outlet": "The Times of India",
+     "title": "'King' box office collections day 7: Shah Rukh Khan and Suhana Khan starrer breaches the Rs 200 cr domest",
+     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collections-day-7-shah-rukh-khan-and-suhana-khan-starrer-breaches-the-rs-200-cr-domestic-milestone-posts-39-81-occupancy-on-wednesday/articleshow/137185099.cms",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "The Siasat Daily",
+     "title": "Want to visit ‘diamond bridge’ seen in Shah Rukh Khan’s King?",
+     "url": "https://www.siasat.com/want-to-visit-diamond-bridge-seen-in-shah-rukh-khans-king-3611718/",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Bollywood Hungama",
+     "title": "King Box Office Day 8: Shah Rukh Khan starrer collects Rs. 10.57 crores on New Years Eve; drops 10% despite festive period",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-day-8-shah-rukh-khan-starrer-collects-rs-10-57-crores-on-new-years-eve-drops-10-despite-festive-period/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "The Times of India",
+     "title": "'King' box office collection day 8: Shah Rukh Khan starrer crosses Rs 220.56 cr net; worldwide gross hits",
+     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-8-shah-rukh-khan-starrer-crosses-rs-220-56-cr-net-worldwide-gross-hits-rs-432-51-cr/articleshow/137213210.cms",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Livemint",
+     "title": "King box office collection Day 8: Shah Rukh Khan’s movie maintains solid earnings on New Year’s Eve",
+     "url": "https://www.livemint.com/entertainment/king-box-office-collection-day-8-shah-rukh-khan-s-movie-maintains-solid-earnings-on-new-year-s-eve-11798767877358.html",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "MensXP",
+     "title": "King Box Office: Shah Rukh Khan's Film Becomes 7th Highest Grosser Of 2026; Check Collection",
+     "url": "https://www.mensxp.com/entertainment/bollywood/187564-king-box-office-collection-shah-rukh-khan-suhana.html",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Pinkvilla",
+     "title": "King Opening Week Worldwide Box Office: Shah Rukh Khan and Siddharth Anand film grosses Rs 416 crore in 8 days globally",
+     "url": "https://www.pinkvilla.com/entertainment/box-office/king-opening-week-worldwide-box-office-shah-rukh-khan-and-siddharth-anand-film-grosses-rs-416-crore-in-8-days-globally-1407235",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Cinema Express",
+     "title": "King box office day 8: Shah Rukh Khan-starrer likely to surpass Border 2, Hanuman Ansh on Friday",
+     "url": "https://www.cinemaexpress.com/hindi/news/2027/Jan/01/king-box-office-day-8-shah-rukh-khan-starrer-likely-to-surpass-border-2-hanuman-ansh-on-friday",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Bollywood Hungama",
+     "title": "King Advance Booking Day 10: Shah Rukh Khan starrer crosses Rs. 2 crores in advance sales for second Saturday; sells over 80,000 tickets",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-advance-booking-day-10-shah-rukh-khan-starrer-crosses-rs-2-crores-in-advance-sales-for-second-saturday-sells-over-80000-tickets/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "NDTV",
+     "title": "King Box Office Collection Day 8: Shah Rukh Khan's Film Retains Pace, Eyes Rs 450 Crore Globally",
+     "url": "https://www.ndtv.com/entertainment/king-box-office-collection-day-8-shah-rukh-khans-film-retains-pace-eyes-rs-450-crore-globally-12536926",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Cinema Express",
+     "title": "Hrithik Roshan praises Suhana Khan’s hard work for King's action sequences",
+     "url": "https://www.cinemaexpress.com/hindi/news/2027/Jan/01/hrithik-roshan-praises-suhana-khans-hard-work-for-kings-action-sequences",
+     "topic": "KING"
+    },
+    {
+     "outlet": "News18",
+     "title": "King Box Office Day 8: Shah Rukh Khan, Suhana Khan's Film Inches Towards Rs 450 Crore Worldwide",
+     "url": "https://www.news18.com/movies/bollywood/king-box-office-day-8-shah-rukh-khan-suhana-khans-film-inches-towards-rs-450-crore-worldwide-ws-t-10491361.html",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Mid-Day",
+     "title": "Shah Rukh Khan’s King 2 on the cards? Cinematographer reacts",
+     "url": "https://www.mid-day.com/text-shots/shah-rukh-khan-aryan-and-suhana-in-king-2-cinematographer-breaks-silence-23666053",
+     "topic": "KING"
+    },
+    {
+     "outlet": "KalingaTV",
+     "title": "Shah Rukh Khan’s King crosses Rs 432 crore worldwide on day 8",
+     "url": "https://kalingatv.com/entertainment/king-box-office-collection-day-8/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Koimoi",
+     "title": "King Box Office Day 9 Advance Booking & Prediction: SRK Begins 2027 With 2.1 Lakh Sold Tickets & 15 Houseful Shows Even Before The 1st Show!",
+     "url": "https://www.koimoi.com/box-office/king-box-office-day-9-advance-booking-prediction-srk-begins-2027-with-2-1-lakh-sold-tickets-15-houseful-shows-even-before-the-1st-show/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Koimoi",
+     "title": "King Box Office Day 8: Only 3.24 Crore Away From Surpassing Dunki's Lifetime Total - 5th Best Opening Week Of 2026!",
+     "url": "https://www.koimoi.com/box-office/king-box-office-day-8-only-3-24-crore-away-from-surpassing-dunkis-lifetime-total-5th-best-opening-week-of-2026/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "ThePrint",
+     "title": "King of luxury? Shah Rukh Khan’ D’YAVOL X sneaker collab vanished in a day",
+     "url": "https://theprint.in/entertainment/shah-rukh-khan-dyavol-golden-goose-king/3141670/",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Gulf News",
+     "title": "Suhana Khan’s intense action training for King: Inside her two-year kickboxing journey",
+     "url": "https://gulfnews.com/entertainment/bollywood/suhana-khans-intense-action-training-for-king-inside-her-two-year-kickboxing-journey-1.500802717",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Mid-Day",
+     "title": "Shah Rukh Khan`s King loses box-office momentum amid protests over Durga Puja scene",
+     "url": "https://www.mid-day.com/text-shots/king-40-per-cent-shows-cancelled-in-bengal-amid-protests-over-shah-rukh-khan-durga-puja-scene-23665934",
+     "topic": "Durga Puja scene row"
+    },
+    {
+     "outlet": "Sacnilk",
+     "title": "King Box Office Collection Day 8",
+     "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_8",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Bollywood Hungama",
+     "title": "King Advance Booking Day 11: Shah Rukh Khan starrer registers Rs. 1.72 crores in advance sales for second Sunday; sells over 73,000 tickets",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-advance-booking-day-11-shah-rukh-khan-starrer-registers-rs-1-72-crores-in-advance-sales-for-second-sunday-sells-over-73000-tickets/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "NDTV Profit",
+     "title": "King Box Office Collection Day 8: Slowdown Continues, SRK Starrer's Earnings Fall For Fourth Day In A Row",
+     "url": "https://www.ndtvprofit.com/entertainment/king-box-office-collection-day-8-slowdown-continues-srk-starrers-earnings-fall-for-fourth-day-in-a-row-12536781",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Pragativadi",
+     "title": "King Opening Week Box Office: SRK’s Action Thriller Grosses Rs 416 Cr Globally",
+     "url": "https://pragativadi.com/king-opening-week-box-office-collection-breakdown/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "India Today",
+     "title": "King box office Day 8: Rs 432 crore and counting for Shah Rukh Khan and Suhana",
+     "url": "https://www.indiatoday.in/movies/bollywood/story/king-box-office-day-8-rs-432-crore-and-counting-for-shah-rukh-khan-and-suhana-3072950-2027-01-01",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Gulf News",
+     "title": "King box office collection Day 8: Shah Rukh Khan's film crosses Rs 2.2 billion in India despite lowest day yet",
+     "url": "https://gulfnews.com/entertainment/king-box-office-collection-day-8-shah-rukh-khans-film-crosses-rs-22-billion-in-india-despite-lowest-day-yet-1.500802168",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Firstpost",
+     "title": "King box office collection Day 8: Film collects Rs 10.11 crore on New Year’s Eve, worldwide total crosses R...",
+     "url": "https://www.firstpost.com/lifestyle/king-box-office-collection-day-8-film-collects-rs-10-11-crore-on-new-years-eve-worldwide-total-crosses-rs-430-crore-14070324.html",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "DNA India",
+     "title": "King box office collection Day 8: What happened to Shah Rukh-Suhana's film on New Year's Eve?",
+     "url": "https://www.dnaindia.com/bollywood/report-king-box-office-collection-day-8-what-happened-to-shah-rukh-suhana-film-on-new-year-eve-3226255",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Outlook India",
+     "title": "King Box Office Collection Day 8: Shah Rukh Khan's Film Maintains Box Office Momentum, Crosses ₹220 Crore",
+     "url": "https://www.outlookindia.com/art-entertainment/king-box-office-collection-day-8-shah-rukh-khans-film-maintains-box-office-momentum-crosses-220-crore",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Business Today",
+     "title": "'King' box office collection day 8: Despite 14% drop on New Year's Eve, Shah Rukh Khan's movie nears ₹450 crore worldwide",
+     "url": "https://www.businesstoday.in/trending/box-office/story/king-box-office-collection-day-8-despite-14-drop-on-new-years-eve-shah-rukh-khans-movie-nears-rs450-crore-worldwide-576716-2027-01-01",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "IMDb",
+     "title": "King Box Office Day 8: Only 3.24 Crore Away From Surpassing Dunki’s Lifetime Total – 5th Best Opening Week Of 2026!",
+     "url": "https://www.imdb.com/news/ni66173685/?ref_\\u003dint_nwr_2",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Mid-Day",
+     "title": "Shah Rukh Khan`s King trailer pulled down amid growing controversies",
+     "url": "https://www.mid-day.com/text-shots/shah-rukh-khan-king-trailer-no-longer-available-on-official-handles-amid-durga-puja-and-burqa-scenes-row-23666006",
+     "topic": "KING"
+    },
+    {
+     "outlet": "NewsBytes",
+     "title": "Khan's 'King' earns ₹15 cr, overtakes 'Dunki' and 'Chennai Express'",
+     "url": "https://www.newsbytesapp.com/news/entertainment/khans-king-earns-rs15-cr-overtakes-dunki-and-chennai-express/tldr",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Bollywood Hungama",
+     "title": "All India Box Office – 31 December: New Years Eve collections rise 10% to Rs. 44.16 crores; Irandu Vaanam beats King while Jumanji opens at Rs. 7.57 crores",
+     "url": "https://www.bollywoodhungama.com/news/box-office-special-features/all-india-box-office-31-december-new-years-eve-collections-rise-10-to-rs-44-16-crores-irandu-vaanam-beats-king-while-jumanji-opens-at-rs-7-57-crores/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "title": "Hrithik Roshan goes ‘wow’ seeing Suhana Khan practise martial arts in intense action training for King | Bollywood",
+     "url": "https://www.hindustantimes.com/entertainment/bollywood/hrithik-roshan-goes-wow-seeing-suhana-khan-practise-martial-arts-in-intense-action-training-for-king-101798772042415.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "News18",
+     "title": "Hrithik Roshan Is Impressed By Suhana Khan's Intense Action Prep For King, Actress Calls Him 'The Kindest'",
+     "url": "https://www.news18.com/movies/bollywood/hrithik-roshan-is-impressed-by-suhana-khans-intense-action-prep-for-king-actress-calls-him-the-kindest-ws-t-10491510.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Times Now",
+     "title": "Shah Rukh Khan's New Year Wish From King Sets Is All About Love, Dreams, Madness In 2027, And HUGGING Suhana -",
+     "url": "https://www.timesnownews.com/entertainment-news/bollywood/shah-rukh-khan-new-year-wish-suhana-king-sets-about-hugs-2027-dreams-madness-photo-article-156748490",
+     "topic": "New Year and BTS picture"
+    },
+    {
+     "outlet": "Free Press Journal",
+     "title": "King Box Office Collection Day 8: Shah Rukh Khan And Suhana Khans Film Fails To See New Years Eve Boost,",
+     "url": "https://www.freepressjournal.in/entertainment/king-box-office-collection-day-8-shah-rukh-khan-and-suhana-khans-film-fails-to-see-new-years-eve-boost-mints-10-crore",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "India TV News",
+     "title": "King Box Office Collection Day 8: How much did Shah Rukh Khan and Suhana Khan's film earn on New Year's Eve?",
+     "url": "https://www.indiatvnews.com/entertainment/news/king-box-office-collection-day-8-how-much-did-shah-rukh-khan-and-suhana-khan-s-film-earn-on-new-year-s-eve-2027-01-01-1063338",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "www.malaysiasun.com",
+     "title": "To bigger dreams, wins: Shah Rukh Khan extends heartfelt New Year wishes, shares King BTS with Suhana",
+     "url": "https://www.malaysiasun.com/news/279537840/to-bigger-dreams-wins-shah-rukh-khan-extends-heartfelt-new-year-wishes-shares-king-bts-with-suhana",
+     "topic": "New Year and BTS picture"
+    },
+    {
+     "outlet": "Free Press Journal",
+     "title": "King Box Office Collection Day 6: Shah Rukh Khan And Suhana Khans Film Inches Towards ₹200 Crore In India",
+     "url": "https://www.freepressjournal.in/entertainment/king-box-office-collection-day-6-shah-rukh-khan-and-suhana-khans-film-inches-towards-200-crore-in-india-despite-further-dip",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "DNP India",
+     "title": "King Collection Day 8: Shah Rukh Khan and Suhana Khan Starrer Adds ₹10.11 Crore, Worldwide Total Soars",
+     "url": "https://www.dnpindia.in/entertainment/king-collection-day-8-shah-rukh-khan-and-suhana-khan-starrer-adds-rs10-11-crore-worldwide-total-soars/626560/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "The Daily Jagran",
+     "title": "King Box Office Collection Day 8: Shah Rukh Khan's Movie Nears ₹450 Crore Worldwide, Can New Year Holiday Push It Further?",
+     "url": "https://www.thedailyjagran.com/entertainment/news/king-box-office-collection-day-8-shah-rukh-khans-movie-nears-rs-450-crore-worldwide-can-new-year-holiday-push-it-further-10342096",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Newstrack English",
+     "title": "Hrithik Roshan Says 'Wow' to Suhana Khan's King Stunt Video; Coach Reveals 2-Year Martial Arts Prep",
+     "url": "https://english.newstrack.com/entertainment-news/hrithik-roshan-wow-suhana-khan-king-martial-arts-training-video-659486",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Sakshi Post",
+     "title": "King Box Office Collection: Shah Rukh Khan's Film Faces Weekday Drop After Strong Opening",
+     "url": "https://www.sakshipost.com/news/entertainment/king-box-office-collection-shah-rukh-khans-film-faces-weekday-drop-after-strong",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Readers Fusion",
+     "title": "King (2026) Movie: Cast, Trailer, Budget, Music and Release Date",
+     "url": "https://www.readersfusion.com/entertainment/king-2026-movie-shah-rukh-khan-cast-budget-music-release-date/",
+     "topic": "KING"
+    },
+    {
+     "outlet": "WE News English",
+     "title": "Why Has ‘King’ Sparked A Debate Over Intolerance In India?",
+     "url": "https://wenewsenglish.com/why-has-king-sparked-a-debate-over-intolerance-in-india/",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Bollywood Mascot",
+     "title": "King Box Office Collection Day 4: Shah Rukh Khan Film Crosses Rs 200 Crore in India, Rs 326 Crore Worldwide",
+     "url": "https://bollywoodmascot.com/daily-box-office-collection/king-box-office-collection-day-4",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Navbharat Live",
+     "title": "शाहरुख खान की 'किंग' का दुनियाभर में जलवा, फिल्म ने 8 दिन में पार किया 400 करोड़ का आंकड़ा",
+     "url": "https://navbharatlive.com/entertainment/king-day-8-box-office-collection-shah-rukh-khan-record-suj05",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "AajTak",
+     "title": "King box office collection: 450 करोड़ रुपये के पार शाहरुख की 'किंग', 8 दिन में तोड़ा हनुमान अंश का रिकॉर्ड",
+     "url": "https://www.aajtak.in/entertainment/bollywood-news/story/king-box-office-collection-shah-rukh-movie-crosses-455-crore-breaks-hauman-ansh-record-in-8-days-tmovg-dskc-2736365-2027-01-01",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Jansatta",
+     "title": "King Box Office Collection Day 8: न्यू ईयर ईव पर ‘किंग’ की सबसे कम कमाई फिर भी वर्ल्डवाइड कलेक्शन 430 करोड़ के पार",
+     "url": "https://www.jansatta.com/entertainment/king-box-office-collection-day-8-worldwide-collection-shah-rukh-khan-suhana-khan-deepika-padukone-movie/4837853/",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "ABP News",
+     "title": "नए साल पर किंग की छप्परफाड़ एडवांस बुकिंग, 1.82 लाख टिकट बिके, कमाई 5 करोड़ के करीब",
+     "url": "https://www.abplive.com/entertainment/bollywood/shah-rukh-khan-king-day-10-advance-booking-report-4-90-crore-rs-with-1-80-lakh-tickets-3234613",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "राष्ट्रीय बजरंग दल ने शाहरुख खान का पुतला जलाया: फिल्म ‘किंग’ के विरोध में मिलक में पुष्पेंद्र गंगवार और सर...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/rampur/simaria/news/milak-shahrukh-khan-king-film-protest-bajrang-dal-controversy-140144017.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "फाजिल्का में शिवसेना ने पेट्रोल डाल ‘किंग’ के पोस्टर जलाए: शाहरुख खान के पोस्टर पर जूते मारे, धार्मिक भावना...",
+     "url": "https://www.bhaskar.com/local/punjab/fazilka/news/fazilka-shah-rukh-khan-king-film-protest-shiv-sena-controversy-140124788.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "शाहरुख की किंग में अब बुर्के वाले सीन पर विवाद: मुस्लिम समुदाय की भावनाएं आहत करने के आरोप; 100 साल से भी प...",
+     "url": "https://www.bhaskar.com/g/entertainment/bollywood/news/shahrukh-khan-king-film-controversy-mumbai-police-complaint-140132182.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "‘किंग’ फिल्म के विरोध में शाहरुख खान का पुतला जलाया: लखनऊ के बख्शी का तालाब में संयुक्त उद्योग व्यापार मंडल...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/lucknow/kathwara/news/lucknow-bakshi-ka-talab-protest-shahrukh-khan-king-film-controversy-140114631.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "क्रिकेटर मोहम्मद शमी ने किया शाहरुख की किंग का सपोर्ट: बोले- हर चीज में एजेंडा लेकर खड़े हो जाते हैं, ये गं...",
+     "url": "https://www.bhaskar.com/g/entertainment/bollywood/news/mohammad-shami-supports-shah-rukh-khan-king-movie-controversy-140153363.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "बजरंग दल ने ‘किंग’ फिल्म के विरोध में प्रदर्शन किया: शाहरुख खान का पुतला जलाया, फिल्म पर रोक लगाने की मांग;...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/moradabad/majhola-ekta-colony/news/shahrukh-khan-king-film-protest-moradabad-bajrang-dal-controversy-140123253.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "नवादा में ‘किंग’ के विरोध में लोगों का प्रोटेस्ट: मां काली के अपमान का आरोप, फिल्म पर रोक और सेंसर बोर्ड से...",
+     "url": "https://www.bhaskar.com/local/bihar/nawada/news/nawada-shah-rukh-khan-king-film-protest-controversy-update-140135897.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "ABP News",
+     "title": "किंग ने 8वें दिन वर्ल्डवाइड किया बड़ा कमाल, बनी शाहरुख खान की चौथी हाईएस्ट ग्रॉसिंग",
+     "url": "https://www.abplive.com/entertainment/bollywood/king-box-office-collection-day-8-worldwide-shah-rukh-khan-film-eighth-day-collection-beat-chennai-express-globally-3234181",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "हिंदू महासभा ने शाहरुख खान का पुतला फूंका: बीसलपुर में फिल्म ‘किंग’ के विरोध में प्रदर्शन, विवादित दृश्य हट...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/pilibhit/bisalpur/news/bisalpur-protest-shah-rukh-khan-king-film-controversy-fir-demand-140123477.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Herzindagi",
+     "title": "रिलीज के 8वें दिन ही सुस्त पड़ी शाहरुख खान की 'King', गुरुवार की कमाई जानकर होंगे हैरान",
+     "url": "https://www.herzindagi.com/hindi/movies/king-box-office-collection-day-8-shah-rukh-khan-film-thursday-earning-drop-article-1074742",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Jagran",
+     "title": "New Year का जश्न भी नहीं रोक पाया King की रफ्तार, ग्लोबल बॉक्स ऑफिस पर शाह रुख की फिल्म का शॉकिंग कलेक्शन",
+     "url": "https://www.jagran.com/entertainment/box-office-king-movie-box-office-collection-worldwide-day-8-shah-rukh-khan-film-earning-on-31st-december-40487940.html",
+     "topic": "New Year and BTS picture"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "मेरठ में शाहरुख खान की फिल्म ‘किंग’ का विरोध: बजरंग दल कार्यकर्ताओं ने फूंका शाहरुख खान का पुतला, जूते-चप्प...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/meerut/news/meerut-shah-rukh-khan-king-film-protest-effigy-burning-controversy-140121676.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "मुरादाबाद में फिल्म ‘किंग’ के विरोध में प्रदर्शन: वेव सिनेमा के बाहर शाहरुख खान का पुतला फूंका, विवादित दृश...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/moradabad/ramganga-vihar-wave-green/news/moradabad-king-film-protest-shah-rukh-khan-effigy-burned-140117491.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "‘किंग’ को तमिल फिल्म ‘इरंडु वानम’ दे रही टक्कर: कम शोज के बावजूद 31 दिसंबर को ज्यादा इंडिया नेट कलेक्शन किय...",
+     "url": "https://www.bhaskar.com/g/entertainment/bollywood/news/shahrukh-khan-king-vs-irandu-vanam-box-office-collection-update-140163635.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "शाहपुरा में फिल्म ‘किंग’ के विरोध में प्रदर्शन: त्रिमूर्ति चौराहे पर शाहरुख खान का पुतला फूंका, श्रीराम टॉक...",
+     "url": "https://www.bhaskar.com/local/rajasthan/bhilwara/shahpura/news/shahpura-shahrukh-khan-effigy-burning-king-movie-protest-controversy-140116839.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "हिंदू संगठनों ने फिल्म ‘किंग’ के विरोध में किया प्रदर्शन: हाथरस शाहरुख खान का पुतला फूंका, देवी-देवताओं के ...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/hathras/news/hathras-protest-shah-rukh-khan-king-film-controversy-140135644.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "शाहरुख खान की फिल्म ‘किंग’ के विरोध में विहिप-बजरंग दल का प्रदर्शन, जलाए पोस्टर",
+     "url": "https://www.bhaskar.com/local/bihar/darbhanga/news/vhp-bajrang-dal-protest-against-shah-rukh-khan39s-film-39king39-burn-posters-dbp-140110845.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Amar Ujala",
+     "title": "Hathras News: फिल्म किंग के विरोध में फूंका शाहरुख खान का पुतला",
+     "url": "https://www.amarujala.com/uttar-pradesh/hathras/shah-rukh-khans-effigy-burnt-in-protest-against-the-film-king-hathras-news-c-56-1-sali1018-159242-2027-01-01",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "फूलबेहड़ में फिल्म ‘किंग’ के विरोध में पुतला फूंका: विहिप, बजरंग दल कार्यकर्ताओं ने शाहरुख खान का पुतला जला...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/lakhimpur-kheri/rajapur/news/phulbehad-vhp-bajrang-dal-protest-shah-rukh-khan-king-film-controversy-140146732.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "‘किंग’ को तमिल फिल्म ‘इरंडु वानम’ दे रही टक्कर: कम शोज के बावजूद 31 दिसंबर को ज्यादा इंडिया नेट कलेक्शन किया; लगातार दूसरे दिन पछाड़ा",
+     "url": "https://www.bhaskar.com/entertainment/bollywood/video/shahrukh-khan-king-vs-irandu-vanam-box-office-collection-update-140163635.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "विरोध के बाद रामनगर मॉल में ‘किंग’ के शो बंद: मदन जोशी ने फिल्म के दृश्यों पर आपत्ति जताई; सेंसर बोर्ड को प...",
+     "url": "https://www.bhaskar.com/local/uttarakhand/nainital/news/ramnagar-king-film-controversy-madan-joshi-shahrukh-khan-protest-140134714.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "मेरठ में फिल्म ‘किंग’ के दृश्य पर आपत्ति: एडवोकेट ने शाहरुख खान, गौरी खान के खिलाफ FIR की मांग की",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/meerut/kithore/news/meerut-advocate-files-complaint-shahrukh-khan-king-film-controversy-140143514.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "फिल्म ‘KING’ के दृश्यों के विरोध में प्रदर्शन: मुरादाबाद में हिंदू संगठनों ने शाहरुख खान का पुतला जलाया, हन...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/moradabad/jhanjhanpur-shivaji-nagar/news/moradabad-shahrukh-khan-king-film-protest-controversy-hindu-group-140115748.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "‘किंग’ को तमिल फिल्म ‘इरंडु वानम’ ने दी टक्कर: कम शोज के बावजूद 31 दिसंबर को ज्यादा इंडिया नेट कलेक्शन किया...",
+     "url": "https://www.bhaskar.com/amp/g/entertainment/bollywood/news/shahrukh-khan-king-vs-irandu-vanam-box-office-collection-update-140163635.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "गौ रक्षा हिंदू दल ने फिल्म ‘किंग’ का विरोध किया: केसर ग्राउंड से जुलूस निकालकर नारेबाजी की, गृह मंत्री अमित...",
+     "url": "https://www.bhaskar.com/local/uttar-pradesh/bareilly/baheri/news/baheri-gau-raksha-hindu-dal-protest-shah-rukh-khan-king-film-controversy-140134071.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "‘किंग’ फिल्म के विरोध में उतरे हिंदू संगठन, अभिनेता शाहरुख खान का पुतला जलाया",
+     "url": "https://www.bhaskar.com/local/mp/rajgarh/narsinghgarh/news/hindu-groups-protest-against-the-film-39king39-burn-effigy-of-actor-shah-rukh-khan-dbp-140160200.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Amar Ujala",
+     "title": "बॉक्स ऑफिस: 'किंग' की कमाई में उछाल, 'डूम्सडे' की रफ्तार पड़ी धीमी; साउथ की इस फिल्म ने चौंकाया; जानें कलेक्शन",
+     "url": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/box-office-collection-day-king-sees-growth-avengers-doomsday-slows-down-tamil-film-surprises-2027-01-01",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Dainik Bhaskar",
+     "title": "​शाहरुख की फिल्म 'किंग' के खिलाफ बजरंग सेना का प्रदर्शन: राजमंदिर और पिंक स्क्वायर के सामने आक्रोश दिखा, बो...",
+     "url": "https://www.bhaskar.com/local/rajasthan/jaipur/news/jaipur-bajrang-sena-protest-shahrukh-khan-king-film-controversy-140116789.html",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Inshorts",
+     "title": "शाहरुख की 'किंग' के मेकर्स ने दुर्गा पूजा वाले विवादित सीन को लेकर अखबारों में छापी माफी | CBFC ने बदलाव दर्ज कर फिल्म को दोबारा सर्टिफिकेट दे दिया है | Inshorts",
+     "url": "https://inshorts.com/hi/news/%E0%A4%B6-%E0%A4%B9%E0%A4%B0-%E0%A4%96-%E0%A4%95---%E0%A4%95--%E0%A4%97--%E0%A4%95--%E0%A4%AE-%E0%A4%95%E0%A4%B0-%E0%A4%B8-%E0%A4%A8--%E0%A4%A6-%E0%A4%B0-%E0%A4%97--%E0%A4%AA-%E0%A4%9C--%E0%A4%B5-%E0%A4%B2--%E0%A4%B5-%E0%A4%B5-%E0%A4%A6-%E0%A4%A4-%E0%A4%B8-%E0%A4%A8-%E0%A4%95--%E0%A4%B2-%E0%A4%95%E0%A4%B0-%E0%A4%85%E0%A4%96%E0%A4%AC-%E0%A4%B0---%E0%A4%AE---%E0%A4%9B-%E0%A4%AA--%E0%A4%AE-%E0%A4%AB--1798774379738",
+     "topic": "Durga Puja scene row"
+    },
+    {
+     "outlet": "Prabhat Khabar",
+     "title": "King Box Office Collection Day 9: नए साल की शुरुआत में बजा 'किंग' का डंका, जानें खाते में जुड़े कितने करोड़?",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObzVNclJKYnoxVlVpVVhtck1EWGl5dnFrdXVXZlZ4R2lDLWJsVGxvTXA1aWdGTU1JY1pRMDRMMk9rUVpjaG1KTldPeGlzNm5ud0lFSnFwVzE2Qm9OR044bXRVR2FKcERhdkprX0kzOUFNcmZRVkxNcGhFdTc3M0JfdEtSTjVmMHNsOWtzX0VKZS15bDZMWnUyaUNSbEIzNWJkM2wwb3dOOXFUTmhwNkppRV9CYnVMY3hhbDJ5MzVYODVienhHRklFaNIBzgFBVV95cUxQMlhWNlQ5dkhfMlRFeVVZanQ1VW41WmZpNGphSU5BVnhGMF9OQ0xodDdBaElZd0REUnBWMnZhUUFXX3JEUUlod0M3TkxBdmRQQTJWN3hXclBZSzM0RVlOdU52OTlSWTRweE93Mk1Db1E0LXdYUUhmdVNSWmFOYkJWRmE5ZV96cUlPakRnSXdDRFNleFEwYjRVaWhPT21hVW5kdjViOWsyc3lGSXRlVjNYNzNnQjZrWXp5cTRWZGZ3N2plXzRwZm1iekMyVU4tZw?oc=5",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "People's Update",
+     "title": "King Box Office Collection: शाहरुख खान की 'King' ने 8वें दिन भी की करोड़ों की कमाई, वर्ल्डवाइड कलेक्शन 432 करोड़ पार",
+     "url": "https://peoplesupdate.com/entertainment-shah-rukh-khan-king-box-office-collection-day-8-worldwide-120448",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Times Now Navbharat",
+     "title": "King: Suhana Khan की मेहनत देख Hrithik Roshan भी हुए फैन, शाहरुख खान की लाडली ने दिया ये जवाब",
+     "url": "https://www.timesnowhindi.com/entertainment/bollywood/suhana-khans-intense-action-prep-for-king-impresses-hrithik-roshan-heres-how-shah-rukh-khan-daughter-responded-article-156747829",
+     "topic": "KING"
+    },
+    {
+     "outlet": "Dainik Jagran MP CG",
+     "title": "King Box Office Collection Day 9: शाहरुख खान की फिल्म 'किंग' का 9वें दिन का कलेक्शन",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcVMzTUxHWjNNa2NnZUo0YzhHLUl2MFRoZDEyUl93Y0pFdDFaX3FVeEtaUmhBN1dudzJBa09hRmtPdFhtc1NNdHo2cjQzZUVxTHpJTUhHZVA1dG1yQlJBV0pVemlVNkNGSXhsN2NPWjRyN1hMcjI0dkk4MW9hellUak9aVEg5ZUg1MGhublNuc1hNbk1aQ1V1dTNYYkdzZTZiRXdBN0JxVDVGVWpDZDRnNg?oc=5",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Prabhat Khabar",
+     "title": "King Box Office Collection Day 8: औंधे मुंह गिरी शाहरुख खान की 'किंग', खाते में आए सिर्फ इतने करोड़",
+     "url": "https://www.prabhatkhabar.com/entertainment/bollywood/king-box-office-collection-day-8-shah-rukh-khan-lowest-earning-total-worldwide",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Times Now Navbharat",
+     "title": "King Box Office Day 8: साल के आखिरी दिन King को लगा जोरदार झटका, धड़ास से गिरी Shah Rukh Khan की फिल्म की कमाई",
+     "url": "https://www.timesnowhindi.com/entertainment/box-office/king-box-office-collection-day-8-shah-rukh-khan-film-earning-saw-a-decline-on-new-year-day-article-156746379",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Zee News",
+     "title": "नाम KING, पर कमाई में सुस्ती: 8 दिन बाद 220.56 करोड़ पर पहुंची शाहरुख खान की फिल्म, फैंस बोले- कमबैक लोडिंग!",
+     "url": "https://www.zeenews.com/entertainment/article-king-box-office-shah-rukh-khan-film-reaches-only-two-twenty-crore-after-eight-days-3433064",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Dailyhunt",
+     "title": "शाहरुख खान की 'किंग' ने बॉक्स ऑफिस पर मचाया धमाल, 8 दिन में 455 करोड़ पार; 'हनुमान अंश' का रिकॉर्ड तोड़ा",
+     "url": "https://m.dailyhunt.in/news/india/hindi/dynamite+news-epaper-dynamite/shaharukh+khan+ki+king+ne+boks+ophis+par+machaya+dhamal+8+din+me+455+karod+par+hanuman+ansh+ka+rikord+toda-newsid-n738345412",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Arth Parkash",
+     "title": "किंग बॉक्स ऑफिस: विरोध के बीच शाहरुख खान की फिल्म ने किया 400 करोड़ रु का आंकड़ा पार, जानें 7वें दिन का हाल",
+     "url": "https://www.arthparkash.com/king-box-office-collection-day-7-shah-rukh-khan-400-crore",
+     "topic": "Box office"
+    },
+    {
+     "outlet": "Moneycontrol Hindi",
+     "title": "King box office collection day 7: शाहरुख खान की फिल्म ने आठवें दिन सबसे कम कमाई की, सिर्फ 10.11 करोड़ का किया बिजनेस",
+     "url": "https://hindi.moneycontrol.com/entertainment/king-box-office-collection-day-7-shah-rukh-khan-film-did-a-business-of-only-1011-crore-article-2494953.html/amp",
+     "topic": "Box office"
+    }
+   ]
   }
  ]
 }
