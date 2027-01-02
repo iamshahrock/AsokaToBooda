@@ -2339,6 +2339,45 @@
      }
     }
    ]
+  },
+  {
+   "id": "king-newyear-srk-x-2027-01-01",
+   "release": "king-release-2026-12-24",
+   "title": "New Year message with a picture from the KING set (Shah Rukh Khan's post)",
+   "account": "@iamsrk",
+   "platform": "X",
+   "url": "https://x.com/iamsrk/status/2139050974694211633",
+   "posted_at": "2027-01-01T22:57:00+05:30",
+   "readings": [
+    {
+     "at": "2027-01-02T07:11:00+05:30",
+     "metrics": {
+      "views": 558300,
+      "replies": 1019,
+      "reposts": 3788,
+      "likes": 20654,
+      "bookmarks": 373
+     }
+    }
+   ]
+  },
+  {
+   "id": "king-tere-bina-piya-yt-2026-12-30",
+   "release": "king-tere-bina-piya-2026-12-30",
+   "title": "KING: Tere Bina Piya (song video, T-Series)",
+   "account": "T-Series",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=EJD51neM5Ko",
+   "posted_at": "2026-12-30T19:00:00+05:30",
+   "readings": [
+    {
+     "at": "2027-01-02T07:19:00+05:30",
+     "metrics": {
+      "views": 2609152,
+      "likes": 27302
+     }
+    }
+   ]
   }
  ]
 }

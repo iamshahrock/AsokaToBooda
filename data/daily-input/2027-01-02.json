@@ -1,0 +1,141 @@
+{
+ "date": "2027-01-02",
+ "record_id": "KING-2027-01-02",
+ "role": "DAILY UPDATE",
+ "metrics": [
+  {
+   "series_id": "king_title_reveal_views",
+   "value": 56836083,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E (KING (Title Reveal)), read 2027-01-02 07:19 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_date_announcement_views",
+   "value": 33984206,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=M3mfut2RdHk (KING (Date Announcement)), read 2027-01-02 07:19 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "doomsday_official_trailer_views",
+   "value": 98895257,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=irVNGjRFZGk (Avengers: Doomsday (Official Trailer)), read 2027-01-02 07:19 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_tu_mil_jaaye_views",
+   "value": 190207958,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=BPZkZpGMpXA (T-Series official video), read 2027-01-02 07:19 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_trailer_views",
+   "value": 143371484,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=ICA0FzFn1eE (KING | Official Trailer), read 2027-01-02 07:19 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_new_promo_views",
+   "value": 31509216,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=uLz8IfNR1AE (KING | New Promo), read 2027-01-02 07:19 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_daddy_cool_views",
+   "value": 76697024,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=2pIRdpQhvpU (Daddy Cool (KING Version), T-Series official video), read 2027-01-02 07:19 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "king_tere_bina_piya_views",
+   "value": 2609152,
+   "unit": "YouTube views",
+   "source": "https://www.youtube.com/watch?v=EJD51neM5Ko (KING: Tere Bina Piya (Song), T-Series official video), read 2027-01-02 07:19 IST from the public watch page",
+   "method": "exact viewCount from the public YouTube watch page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srk_instagram_posts",
+   "value": 7900000,
+   "unit": "Instagram #srk posts",
+   "source": "Instagram search box, read 07:06 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "srkking_instagram_posts",
+   "value": 139000,
+   "unit": "Instagram #srkking posts",
+   "source": "Instagram search box, read 07:06 IST",
+   "method": "post count as displayed by Instagram search (rounded)",
+   "confidence": "rounded public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "iamsrk_instagram_followers",
+   "value": 48652203,
+   "unit": "followers",
+   "source": "https://www.instagram.com/iamsrk/ read 07:05 IST",
+   "method": "exact follower count in the profile page",
+   "confidence": "exact public counter",
+   "status": "usable"
+  },
+  {
+   "series_id": "fan_ai_works_logged",
+   "value": null,
+   "unit": "fan-made AI works about KING",
+   "source": "Not re-read in this run",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "fan_ai_works_views",
+   "value": null,
+   "unit": "views",
+   "source": "Not re-read in this run",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  },
+  {
+   "series_id": "king_public_observable_posts",
+   "value": null,
+   "unit": "posts",
+   "source": "No verified 10 Dec total located",
+   "method": "not read",
+   "confidence": "unavailable",
+   "status": "missing"
+  }
+ ],
+ "topics": [
+  "Shah Rukh Khan's New Year message on X, 1 Jan 10:57 PM IST, with a picture from the KING set: 558.3K views by 07:11 IST on 2 Jan",
+  "KING's seven public official videos 535,215,123 views at 07:19 IST on 2 Jan; Tu Mil Jaaye 190,207,958",
+  "KING Day 9 (Fri 1 Jan, India): Rs 15.00 cr net (up 42.9% from day 8's revised Rs 10.50 cr), India net Rs 235.95 cr, gross Rs 282.89 cr, overseas Rs 180.00 cr, worldwide Rs 462.89 cr, footfalls 1,00,84,542, as reported by Sacnilk, updated 1 Jan 10:07 PM IST"
+ ],
+ "notes": [
+  "YouTube read from the public watch pages at 07:19 IST; Instagram in the signed-in browser. Google Analytics not read (Google asked for a fresh sign-in). Posts are not people. Tere Bina Piya (T-Series, 30 Dec) is counted from today; seven-video totals are not comparable with earlier six-video totals."
+ ]
+}
